@@ -1,5 +1,6 @@
 import { View, TouchableOpacity, FlatList, StyleSheet, SafeAreaView, Platform, StatusBar } from 'react-native';
 import AppText from '../components/AppText';
+import ReviewQuizCard from '../components/ReviewQuizCard';
 import { getDynasty, starsFor } from '../content/registry';
 
 export default function DynastyScreen({ route, navigation }) {
@@ -29,6 +30,7 @@ export default function DynastyScreen({ route, navigation }) {
             </TouchableOpacity>
             <AppText style={s.title}>{dynastyInfo.title}</AppText>
             <AppText style={s.period}>{periodOverride || dynastyInfo.period} · {kings.length}왕</AppText>
+            <ReviewQuizCard reviewId={`dynasty:${dynasty}${from ? `:${from}` : ''}`} navigation={navigation} />
             {crossLink && (
               <TouchableOpacity
                 style={s.crossLink}

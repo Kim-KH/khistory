@@ -1,0 +1,814 @@
+{
+  "questions": [
+    {
+      "id": "review-hugoguryeo-1",
+      "question": "후고구려를 세운 인물은?",
+      "choices": [
+        "궁예",
+        "견훤",
+        "온조",
+        "대조영"
+      ],
+      "answerIndex": 0,
+      "explanation": "궁예는 901년 후고구려를 세웠다.",
+      "relatedKings": [
+        {
+          "dynasty": "hugoguryeo",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hugoguryeo-2",
+      "question": "궁예가 904년에 사용한 국호는?",
+      "choices": [
+        "발해",
+        "마진",
+        "남부여",
+        "대한제국"
+      ],
+      "answerIndex": 1,
+      "explanation": "궁예는 904년 국호를 마진으로 바꾸고 911년에는 태봉으로 바꾸었다.",
+      "relatedKings": [
+        {
+          "dynasty": "hugoguryeo",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hugoguryeo-3",
+      "question": "궁예가 마진에 이어 911년에 바꾼 국호는?",
+      "choices": [
+        "신라",
+        "후백제",
+        "태봉",
+        "조선"
+      ],
+      "answerIndex": 2,
+      "explanation": "궁예는 후고구려의 국호를 마진, 태봉으로 차례로 바꾸었다.",
+      "relatedKings": [
+        {
+          "dynasty": "hugoguryeo",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hugoguryeo-4",
+      "question": "궁예가 스스로 내세운 종교적 존재는?",
+      "choices": [
+        "단군왕검",
+        "공자",
+        "산신 정견모주",
+        "미륵불"
+      ],
+      "answerIndex": 3,
+      "explanation": "궁예는 스스로 미륵불이라 칭하며 전제적 통치를 폈다.",
+      "relatedKings": [
+        {
+          "dynasty": "hugoguryeo",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hugoguryeo-5",
+      "question": "918년 궁예를 몰아내고 고려를 세운 인물은?",
+      "choices": [
+        "왕건",
+        "신검",
+        "김춘추",
+        "이성계"
+      ],
+      "answerIndex": 0,
+      "explanation": "궁예의 신하였던 왕건은 918년 정변으로 궁예를 축출하고 고려를 세웠다.",
+      "relatedKings": [
+        {
+          "dynasty": "hugoguryeo",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hubaekje-1",
+      "question": "900년 후백제를 세운 인물은?",
+      "choices": [
+        "궁예",
+        "견훤",
+        "왕건",
+        "주몽"
+      ],
+      "answerIndex": 1,
+      "explanation": "견훤은 900년 후백제를 세웠다.",
+      "relatedKings": [
+        {
+          "dynasty": "hubaekje",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hubaekje-2",
+      "question": "견훤이 후백제의 도읍으로 삼은 완산주는 지금의 어디인가?",
+      "choices": [
+        "공주",
+        "경주",
+        "전주",
+        "평양"
+      ],
+      "answerIndex": 2,
+      "explanation": "후백제는 완산주, 오늘날의 전주를 도읍으로 삼았다.",
+      "relatedKings": [
+        {
+          "dynasty": "hubaekje",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hubaekje-3",
+      "question": "신검의 정변으로 유폐된 견훤이 탈출한 뒤 의탁한 세력은?",
+      "choices": [
+        "신라 법흥왕",
+        "발해 대조영",
+        "고구려 장수왕",
+        "고려 왕건"
+      ],
+      "answerIndex": 3,
+      "explanation": "견훤은 금산사에서 탈출한 뒤 고려 왕건에게 투항했다.",
+      "relatedKings": [
+        {
+          "dynasty": "hubaekje",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-hubaekje-4",
+      "question": "아버지 견훤을 몰아내고 후백제의 마지막 왕이 된 인물은?",
+      "choices": [
+        "신검",
+        "금강",
+        "궁예",
+        "경순왕"
+      ],
+      "answerIndex": 0,
+      "explanation": "신검은 왕위 계승 갈등 끝에 정변을 일으켜 견훤을 금산사에 유폐하고 즉위했다.",
+      "relatedKings": [
+        {
+          "dynasty": "hubaekje",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-hubaekje-5",
+      "question": "936년 후백제가 고려에 패하면서 후삼국 통일로 이어진 전투는?",
+      "choices": [
+        "살수대첩",
+        "일리천 전투",
+        "귀주대첩",
+        "한산도대첩"
+      ],
+      "answerIndex": 1,
+      "explanation": "신검은 일리천 전투에서 고려군에 패해 항복했고 후삼국은 고려로 통일되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "hubaekje",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-geumgwangaya-1",
+      "question": "금관가야의 건국 시조로 전해지는 인물은?",
+      "choices": [
+        "이진아시왕",
+        "온조왕",
+        "수로왕",
+        "박혁거세"
+      ],
+      "answerIndex": 2,
+      "explanation": "수로왕은 김해 지역에 금관가야를 세운 시조로 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-geumgwangaya-2",
+      "question": "수로왕이 황금알에서 태어났다는 이야기는 어떻게 이해하는 것이 알맞은가?",
+      "choices": [
+        "현대의 과학 실험 기록",
+        "고려의 과거 시험 규정",
+        "조선의 토지 조사 문서",
+        "신화적 요소가 담긴 건국 설화"
+      ],
+      "answerIndex": 3,
+      "explanation": "황금알 탄생과 매우 긴 재위 기간은 신화적 요소가 섞인 전승으로 이해해야 한다.",
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-geumgwangaya-3",
+      "question": "금관가야가 주변국 및 왜와 교역하며 번영하는 데 중요했던 생산물은?",
+      "choices": [
+        "철",
+        "인삼 홍삼 제품",
+        "면직물",
+        "화약 무기"
+      ],
+      "answerIndex": 0,
+      "explanation": "금관가야는 낙동강 하류의 철 생산을 바탕으로 활발하게 교역했다.",
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "review-geumgwangaya-4",
+      "question": "금관가야의 구형왕이 532년 항복한 상대는?",
+      "choices": [
+        "신라 진흥왕",
+        "신라 법흥왕",
+        "고려 태조",
+        "백제 의자왕"
+      ],
+      "answerIndex": 1,
+      "explanation": "구형왕은 532년 신라 법흥왕에게 항복했다. 대가야의 멸망은 562년 진흥왕 때이다.",
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "id": "review-geumgwangaya-5",
+      "question": "금관가야 구형왕의 후손으로 신라의 삼국통일에 공을 세운 인물은?",
+      "choices": [
+        "을지문덕",
+        "강감찬",
+        "김유신",
+        "이순신"
+      ],
+      "answerIndex": 2,
+      "explanation": "구형왕의 왕족은 신라 귀족으로 편입되었으며 김유신은 구형왕의 증손자이다.",
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "id": "review-daegaya-1",
+      "question": "대가야의 건국 시조로 전해지는 인물은?",
+      "choices": [
+        "수로왕",
+        "동명성왕",
+        "온조왕",
+        "이진아시왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "대가야의 시조는 이진아시왕으로 전해지며 정확한 건국 연대는 알려져 있지 않다.",
+      "relatedKings": [
+        {
+          "dynasty": "daegaya",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-daegaya-2",
+      "question": "479년 대가야 하지왕이 사신을 보낸 중국 왕조는?",
+      "choices": [
+        "남제",
+        "수",
+        "원",
+        "청"
+      ],
+      "answerIndex": 0,
+      "explanation": "하지왕은 479년 남제에 사신을 보내 가라국왕으로 책봉받았다.",
+      "relatedKings": [
+        {
+          "dynasty": "daegaya",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-daegaya-3",
+      "question": "대가야 이뇌왕이 522년 혼인동맹을 맺은 나라는?",
+      "choices": [
+        "고려",
+        "신라",
+        "발해",
+        "후백제"
+      ],
+      "answerIndex": 1,
+      "explanation": "이뇌왕은 신라 법흥왕 때 신라 왕족 여성을 왕비로 맞아 혼인동맹을 맺었다.",
+      "relatedKings": [
+        {
+          "dynasty": "daegaya",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "review-daegaya-4",
+      "question": "562년 대가야를 병합한 신라의 왕은?",
+      "choices": [
+        "법흥왕",
+        "신문왕",
+        "진흥왕",
+        "경순왕"
+      ],
+      "answerIndex": 2,
+      "explanation": "대가야는 562년 진흥왕의 공격으로 멸망했다.",
+      "relatedKings": [
+        {
+          "dynasty": "daegaya",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "review-daegaya-5",
+      "question": "앱에서 설명한 대가야의 건국 연대에 대한 설명으로 알맞은 것은?",
+      "choices": [
+        "1392년으로 확정되어 있다",
+        "918년으로 확정되어 있다",
+        "1910년으로 확정되어 있다",
+        "정확한 연대가 전해지지 않는다"
+      ],
+      "answerIndex": 3,
+      "explanation": "대가야의 건국 시조에 관한 설화는 전하지만 정확한 건국 연대는 전해지지 않는다.",
+      "relatedKings": [
+        {
+          "dynasty": "daegaya",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-1",
+      "question": "구석기시대의 대표적인 도구는?",
+      "choices": [
+        "뗀석기",
+        "간석기",
+        "철제 농기구",
+        "청동 거울"
+      ],
+      "answerIndex": 0,
+      "explanation": "구석기시대에는 돌을 깨뜨려 만든 주먹도끼 등 뗀석기를 사용했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-2",
+      "question": "구석기시대의 생활 모습으로 알맞은 것은?",
+      "choices": [
+        "벼농사만으로 식량을 얻었다",
+        "사냥과 채집을 하며 이동했다",
+        "철제 농기구를 널리 사용했다",
+        "도시에 공장을 세웠다"
+      ],
+      "answerIndex": 1,
+      "explanation": "구석기 사람들은 사냥과 채집으로 먹거리를 구하며 이동 생활을 했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-3",
+      "question": "신석기시대에 곡식을 담아 저장하던 대표적인 토기는?",
+      "choices": [
+        "고려청자",
+        "분청사기",
+        "빗살무늬토기",
+        "조선백자"
+      ],
+      "answerIndex": 2,
+      "explanation": "신석기시대에는 빗살무늬토기를 사용했으며 농경과 정착 생활이 시작되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-4",
+      "question": "신석기시대에 나타나기 시작한 변화는?",
+      "choices": [
+        "과거제 실시",
+        "화폐의 전국적 유통",
+        "철도 개통",
+        "농경과 목축의 시작"
+      ],
+      "answerIndex": 3,
+      "explanation": "신석기시대에는 조·피 등의 농경과 목축이 시작되어 정착 생활이 나타났다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-5",
+      "question": "청동기시대 지배층의 권력을 보여주는 대표적인 무덤은?",
+      "choices": [
+        "고인돌",
+        "조선 왕릉",
+        "고려 왕릉",
+        "벽돌무덤인 무령왕릉"
+      ],
+      "answerIndex": 0,
+      "explanation": "고인돌 축조에는 많은 인력이 필요했으므로 지배층의 권력을 보여준다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-6",
+      "question": "청동기시대 청동기의 주요 용도로 알맞은 것은?",
+      "choices": [
+        "모든 농민의 일상 농기구",
+        "지배층의 무기와 제사 도구",
+        "종이를 만드는 원료",
+        "증기기관의 연료"
+      ],
+      "answerIndex": 1,
+      "explanation": "청동기는 주로 지배층의 무기와 제사 도구로 사용되었고 농기구에는 돌과 나무가 쓰였다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-7",
+      "question": "단군신화에서 전해지는 홍익인간의 뜻은?",
+      "choices": [
+        "군역을 모두 면제한다",
+        "수도를 남쪽으로 옮긴다",
+        "널리 인간을 이롭게 한다",
+        "외국과의 교역을 금지한다"
+      ],
+      "answerIndex": 2,
+      "explanation": "홍익인간은 널리 인간을 이롭게 한다는 뜻으로 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-8",
+      "question": "위만조선의 성장에 기여한 경제 활동은?",
+      "choices": [
+        "청과의 공무역",
+        "일본과의 개항장 무역",
+        "송과의 벽란도 무역",
+        "한반도 남부와 한 사이의 중계 무역"
+      ],
+      "answerIndex": 3,
+      "explanation": "위만조선은 철기 문화를 받아들이고 한반도 남부와 중국 한 사이의 중계 무역으로 성장했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-9",
+      "question": "고조선이 멸망한 기원전 108년의 상황으로 알맞은 것은?",
+      "choices": [
+        "한의 공격 끝에 왕검성이 함락되었다",
+        "신라가 삼국통일을 완성했다",
+        "고려가 후삼국을 통일했다",
+        "조선이 한양으로 천도했다"
+      ],
+      "answerIndex": 0,
+      "explanation": "우거왕은 한의 침입에 저항했으나 내부 분열 끝에 왕검성이 함락되어 고조선이 멸망했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "review-goguryeo-1",
+      "question": "고구려의 건국 시조로 전해지는 인물은?",
+      "choices": [
+        "온조",
+        "주몽",
+        "수로왕",
+        "박혁거세"
+      ],
+      "answerIndex": 1,
+      "explanation": "주몽은 고구려를 세운 시조 동명성왕으로 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-goguryeo-2",
+      "question": "고구려 장수왕이 남진 정책을 추진하며 옮긴 도읍은?",
+      "choices": [
+        "사비",
+        "웅진",
+        "평양",
+        "금성"
+      ],
+      "answerIndex": 2,
+      "explanation": "장수왕은 427년 평양으로 천도하여 남진 정책을 추진했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 20
+        }
+      ]
+    },
+    {
+      "id": "review-goguryeo-3",
+      "question": "광개토대왕의 업적을 기리기 위해 비석을 세운 왕은?",
+      "choices": [
+        "소수림왕",
+        "고국원왕",
+        "보장왕",
+        "장수왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "장수왕은 아버지 광개토대왕의 업적을 기리는 광개토대왕릉비를 세웠다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 19
+        }
+      ]
+    },
+    {
+      "id": "review-goguryeo-4",
+      "question": "고구려의 마지막 왕은?",
+      "choices": [
+        "보장왕",
+        "의자왕",
+        "경순왕",
+        "공양왕"
+      ],
+      "answerIndex": 0,
+      "explanation": "고구려는 보장왕 때인 668년 나당연합군의 공격으로 멸망했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 28
+        }
+      ]
+    },
+    {
+      "id": "review-baekje-1",
+      "question": "백제의 건국 시조로 전해지는 인물은?",
+      "choices": [
+        "주몽",
+        "온조",
+        "궁예",
+        "대조영"
+      ],
+      "answerIndex": 1,
+      "explanation": "온조는 한강 유역에 백제를 세운 시조로 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-baekje-2",
+      "question": "백제 무령왕이 지방 통제를 강화하기 위해 왕족을 파견한 행정 단위는?",
+      "choices": [
+        "5경",
+        "9주 5소경",
+        "22담로",
+        "8도"
+      ],
+      "answerIndex": 2,
+      "explanation": "무령왕은 22담로에 왕족을 파견하여 지방에 대한 왕실의 통제를 강화했다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 25
+        }
+      ]
+    },
+    {
+      "id": "review-baekje-3",
+      "question": "백제 성왕이 사비 천도와 함께 사용한 국호는?",
+      "choices": [
+        "태봉",
+        "마진",
+        "대한제국",
+        "남부여"
+      ],
+      "answerIndex": 3,
+      "explanation": "성왕은 538년 사비로 천도하면서 국호를 남부여로 바꾸었다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 26
+        }
+      ]
+    },
+    {
+      "id": "review-baekje-4",
+      "question": "백제 무왕 때 세워진 익산의 대표적인 사찰은?",
+      "choices": [
+        "미륵사",
+        "불국사",
+        "황룡사",
+        "해인사"
+      ],
+      "answerIndex": 0,
+      "explanation": "익산 미륵사는 백제 무왕 때 건립되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 30
+        }
+      ]
+    },
+    {
+      "id": "review-baekje-5",
+      "question": "660년 백제가 멸망할 때 재위한 마지막 왕은?",
+      "choices": [
+        "보장왕",
+        "의자왕",
+        "경순왕",
+        "대인선"
+      ],
+      "answerIndex": 1,
+      "explanation": "백제는 의자왕 때인 660년 나당연합군의 공격으로 멸망했다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 31
+        }
+      ]
+    },
+    {
+      "id": "review-balhae-1",
+      "question": "발해 무왕이 사용한 독자 연호는?",
+      "choices": [
+        "대흥",
+        "영락",
+        "인안",
+        "광무"
+      ],
+      "answerIndex": 2,
+      "explanation": "무왕은 인안이라는 독자 연호를 사용했다. 문왕은 대흥을 사용했다.",
+      "relatedKings": [
+        {
+          "dynasty": "balhae",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-balhae-2",
+      "question": "정혜공주와 정효공주의 아버지인 발해의 왕은?",
+      "choices": [
+        "무왕",
+        "선왕",
+        "대인선",
+        "문왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "문왕의 딸 정혜공주와 정효공주의 묘지석은 발해사 연구의 중요한 자료이다.",
+      "relatedKings": [
+        {
+          "dynasty": "balhae",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "review-balhae-3",
+      "question": "발해 선왕 때 완성된 지방 행정 체제는?",
+      "choices": [
+        "5경 15부 62주",
+        "9주 5소경",
+        "5도 양계",
+        "전국 8도"
+      ],
+      "answerIndex": 0,
+      "explanation": "선왕 때에는 5경 15부 62주의 지방 행정 체제가 완성되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "balhae",
+          "order": 10
+        }
+      ]
+    },
+    {
+      "id": "review-balhae-4",
+      "question": "926년 발해를 멸망시킨 세력은?",
+      "choices": [
+        "몽골",
+        "거란",
+        "왜",
+        "후백제"
+      ],
+      "answerIndex": 1,
+      "explanation": "대인선 때인 926년 거란의 공격으로 수도 상경용천부가 함락되어 발해가 멸망했다.",
+      "relatedKings": [
+        {
+          "dynasty": "balhae",
+          "order": 15
+        }
+      ]
+    },
+    {
+      "id": "review-silla-1",
+      "question": "927년 신라 경주를 공격해 경애왕을 죽음에 이르게 한 인물은?",
+      "choices": [
+        "궁예",
+        "대조영",
+        "견훤",
+        "이성계"
+      ],
+      "answerIndex": 2,
+      "explanation": "후백제 견훤은 927년 경주를 공격했고 이 과정에서 경애왕이 죽었다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 55
+        }
+      ]
+    },
+    {
+      "id": "review-silla-2",
+      "question": "935년 고려에 항복한 신라의 마지막 왕은?",
+      "choices": [
+        "경애왕",
+        "진성여왕",
+        "헌강왕",
+        "경순왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "경순왕은 935년 고려 왕건에게 항복했다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 56
+        }
+      ]
+    },
+    {
+      "id": "review-silla-3",
+      "question": "신라의 마지막 시기를 설명한 것으로 알맞은 것은?",
+      "choices": [
+        "고려에 항복한 뒤 이듬해 후백제도 멸망했다",
+        "발해를 병합한 뒤 고구려를 세웠다",
+        "몽골 침입을 피해 강화도로 옮겼다",
+        "한양으로 천도하고 조선을 세웠다"
+      ],
+      "answerIndex": 0,
+      "explanation": "신라는 935년 고려에 항복했고 936년 후백제도 멸망하여 후삼국 통일이 이루어졌다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 56
+        }
+      ]
+    }
+  ]
+}

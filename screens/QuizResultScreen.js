@@ -1,6 +1,7 @@
 import { View, TouchableOpacity, ScrollView, StyleSheet, SafeAreaView, Platform, StatusBar } from 'react-native';
 import AppText from '../components/AppText';
 import { getTopic, findKing } from '../content/registry';
+import { getReview } from '../content/reviewRegistry';
 
 function RelatedContentLinks({ question, navigation }) {
   const topics = (question.relatedTopics || []).map((id) => getTopic(id)).filter(Boolean);
@@ -38,12 +39,13 @@ function RelatedContentLinks({ question, navigation }) {
 }
 
 export default function QuizResultScreen({ route, navigation }) {
-  const { results, mode, level, timeUp } = route.params;
+  const { results, mode, level, timeUp, reviewId } = route.params;
+  const review = mode === 'review' ? getReview(reviewId) : null;
   const correctCount = results.filter((r) => r.correct).length;
   const total = results.length;
   const percent = total > 0 ? Math.round((correctCount / total) * 100) : 0;
   const badgeLabel =
-    mode === 'wrong' ? '📌 오답노트 다시 풀기' : mode === 'mock' ? `⏱ ${level} 모의고사` : `📝 ${level} 문제풀이`;
+    mode === 'review' ? `${review?.title || ''} 확인 문제` : mode === 'wrong' ? '📌 오답노트 다시 풀기' : mode === 'mock' ? `⏱ ${level} 모의고사` : `📝 ${level} 문제풀이`;
 
   return (
     <SafeAreaView style={s.safe}>
@@ -63,6 +65,7 @@ export default function QuizResultScreen({ route, navigation }) {
                 정답: {r.question.answerIndex + 1}. {r.question.choices[r.question.answerIndex]}
               </AppText>
             )}
+            {mode === 'review' && <AppText style={s.resultAnswer}>{r.question.explanation}</AppText>}
             <RelatedContentLinks question={r.question} navigation={navigation} />
           </View>
         ))}
@@ -70,14 +73,16 @@ export default function QuizResultScreen({ route, navigation }) {
         <View style={s.btnRow}>
           <TouchableOpacity
             style={s.btnSecondary}
-            onPress={() => navigation.navigate('QuizHome')}
+            onPress={() => mode === 'review' ? navigation.goBack() : navigation.navigate('QuizHome')}
           >
-            <AppText style={s.btnSecondaryText}>문제풀이 홈으로</AppText>
+            <AppText style={s.btnSecondaryText}>{mode === 'review' ? '학습으로 돌아가기' : '문제풀이 홈으로'}</AppText>
           </TouchableOpacity>
           <TouchableOpacity
             style={s.btnPrimary}
             onPress={() => {
-              if (mode === 'wrong') {
+              if (mode === 'review') {
+                navigation.replace('Quiz', { mode, reviewId });
+              } else if (mode === 'wrong') {
                 navigation.replace('Quiz', { mode: 'wrong' });
               } else if (mode === 'mock') {
                 navigation.replace('Quiz', { mode: 'mock', level });

@@ -1,5 +1,6 @@
 import { View, TouchableOpacity, FlatList, StyleSheet, SafeAreaView, Platform, StatusBar } from 'react-native';
 import AppText from '../components/AppText';
+import ReviewQuizCard from '../components/ReviewQuizCard';
 import { TOPIC_CATEGORIES, getTopicsByCategory, starsFor } from '../content/registry';
 
 export default function TopicListScreen({ route, navigation }) {
@@ -20,6 +21,7 @@ export default function TopicListScreen({ route, navigation }) {
             </TouchableOpacity>
             <AppText style={s.title}>{categoryInfo?.icon} {categoryInfo?.title}</AppText>
             <AppText style={s.period}>{topics.length}개 항목</AppText>
+            <ReviewQuizCard reviewId={`topic:${category}`} navigation={navigation} />
           </>
         }
         renderItem={({ item }) => (
