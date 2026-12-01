@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { View, TextInput, TouchableOpacity, FlatList, StyleSheet, SafeAreaView, Platform, StatusBar } from 'react-native';
 import AppText from '../components/AppText';
-import { CATALOG, TOPIC_CATEGORIES, getTopicsByCategory, searchEverything, starsFor, getGroupTotalKingCount } from '../content/registry';
+import { CATALOG, TOPIC_CATEGORIES, getTopicsByCategory, searchEverything, starsFor, getGroupTotalKingCount, formatYear } from '../content/registry';
 import { useHotCornerItems } from '../content/useHotCorner';
 
 export default function HomeScreen({ navigation }) {
@@ -147,7 +147,7 @@ export default function HomeScreen({ navigation }) {
                     {item.importance ? <AppText style={s.stars}>{starsFor(item.importance)}</AppText> : null}
                   </View>
                   <View style={s.metaRow}>
-                    <AppText style={s.kingYears}>{item.reignStart} ~ {item.reignEnd}</AppText>
+                    <AppText style={s.kingYears}>{formatYear(item.reignStart)} ~ {formatYear(item.reignEnd)}</AppText>
                     {item.keyword ? <AppText style={s.keywordTag}>{item.keyword}</AppText> : null}
                   </View>
                   <AppText style={s.kingOneLiner} numberOfLines={2}>{item.oneLiner}</AppText>
@@ -194,7 +194,7 @@ export default function HomeScreen({ navigation }) {
               {item.type === 'dynasty' && (
                 <View style={s.dynastyCountBadge}>
                   <AppText style={s.dynastyCountNum}>{item.data.kings.length}</AppText>
-                  <AppText style={s.dynastyCountLabel}>왕</AppText>
+                  <AppText style={s.dynastyCountLabel}>{item.key === 'prehistoric' ? '항목' : '왕'}</AppText>
                 </View>
               )}
               {item.type === 'group' && (

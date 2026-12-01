@@ -2,14 +2,15 @@ import { useEffect, useState } from 'react';
 import { View, TouchableOpacity, ScrollView, StyleSheet, SafeAreaView, Platform, StatusBar } from 'react-native';
 import AppText from '../components/AppText';
 import * as Speech from 'expo-speech';
-import { findKing, starsFor, getRelatedTopicsForKing, TOPIC_CATEGORIES } from '../content/registry';
+import { findKing, starsFor, formatYear, getRelatedTopicsForKing, TOPIC_CATEGORIES } from '../content/registry';
 
-function introText(king) {
-  const orderLabel = typeof king.order === 'number' ? `${king.order}대 ` : '';
-  return `${orderLabel}${king.name}. ${king.oneLiner} 재위 기간은 ${king.reignStart}년부터 ${king.reignEnd}년까지입니다.`;
+function introText(king, isEra) {
+  const orderLabel = !isEra && typeof king.order === 'number' ? `${king.order}대 ` : '';
+  const span = `${formatYear(king.reignStart)}년부터 ${formatYear(king.reignEnd)}년까지입니다.`;
+  return `${orderLabel}${king.name}. ${king.oneLiner} ${isEra ? '시기는' : '재위 기간은'} ${span}`;
 }
-function fullText(king) {
-  return [introText(king), ...king.keyFacts, `왕위 계승 배경. ${king.succession}`].join(' ');
+function fullText(king, isEra) {
+  return [introText(king, isEra), ...king.keyFacts, `${isEra ? '이어지는 흐름' : '왕위 계승 배경'}. ${king.succession}`].join(' ');
 }
 
 // 작은 스피커 버튼 하나 — 자기 담당 단락(segmentId)만 재생. 전체 듣기와 상태를 공유해서
@@ -26,6 +27,8 @@ function SegmentSpeaker({ segmentId, text, activeSegment, onPlay }) {
 export default function KingDetailScreen({ route, navigation }) {
   const { dynasty, order } = route.params;
   const king = findKing(dynasty, order);
+  // 선사시대·고조선은 왕이 아닌 시대 단계라 '제 N대', '재위', '왕위 계승' 대신 시대용 표현을 쓴다.
+  const isEra = dynasty === 'prehistoric';
   const [activeSegment, setActiveSegment] = useState(null); // null | 'all' | 'intro' | `fact-${i}` | 'succession'
 
   useEffect(() => {
@@ -65,7 +68,7 @@ export default function KingDetailScreen({ route, navigation }) {
           <AppText style={s.backText}>← 목록</AppText>
         </TouchableOpacity>
         <TouchableOpacity
-          onPress={() => playSegment('all', fullText(king))}
+          onPress={() => playSegment('all', fullText(king, isEra))}
           style={[s.listenBtn, activeSegment === 'all' && s.listenBtnActive]}
         >
           <AppText style={s.listenText}>{activeSegment === 'all' ? '⏹ 정지' : '🔊 전체 듣기'}</AppText>
@@ -74,11 +77,11 @@ export default function KingDetailScreen({ route, navigation }) {
 
       <ScrollView contentContainerStyle={s.scroll}>
         <View style={s.orderBadge}>
-          <AppText style={s.orderText}>{typeof king.order === 'number' ? `제 ${king.order}대` : '비공식 · 정식 왕대수 제외'}</AppText>
+          <AppText style={s.orderText}>{typeof king.order === 'number' ? (isEra ? `${king.order}단계` : `제 ${king.order}대`) : '비공식 · 정식 왕대수 제외'}</AppText>
         </View>
         <AppText style={s.name}>{king.name}</AppText>
         {king.personalName ? <AppText style={s.personalName}>본명 · {king.personalName}</AppText> : null}
-        <AppText style={s.years}>{king.reignStart}년 ~ {king.reignEnd}년 재위</AppText>
+        <AppText style={s.years}>{formatYear(king.reignStart)}년 ~ {formatYear(king.reignEnd)}년{isEra ? '' : ' 재위'}</AppText>
         {(king.importance || king.keyword) && (
           <View style={s.importanceRow}>
             {king.importance ? <AppText style={s.starsBig}>{starsFor(king.importance)}</AppText> : null}
@@ -88,7 +91,7 @@ export default function KingDetailScreen({ route, navigation }) {
 
         <View style={s.introRow}>
           <AppText style={s.oneLiner}>{king.oneLiner}</AppText>
-          <SegmentSpeaker segmentId="intro" text={introText(king)} activeSegment={activeSegment} onPlay={playSegment} />
+          <SegmentSpeaker segmentId="intro" text={introText(king, isEra)} activeSegment={activeSegment} onPlay={playSegment} />
         </View>
 
         <View style={s.divider} />
@@ -108,7 +111,7 @@ export default function KingDetailScreen({ route, navigation }) {
 
         <View style={s.introRow}>
           <View style={{ flex: 1 }}>
-            <AppText style={s.blockTitle}>왕위 계승</AppText>
+            <AppText style={s.blockTitle}>{isEra ? '이어지는 흐름' : '왕위 계승'}</AppText>
             <AppText style={s.successionText}>{king.succession}</AppText>
           </View>
           <SegmentSpeaker segmentId="succession" text={king.succession} activeSegment={activeSegment} onPlay={playSegment} />

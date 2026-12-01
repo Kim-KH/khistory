@@ -1,7 +1,7 @@
 import { View, TouchableOpacity, FlatList, StyleSheet, SafeAreaView, Platform, StatusBar } from 'react-native';
 import AppText from '../components/AppText';
 import ReviewQuizCard from '../components/ReviewQuizCard';
-import { getDynasty, starsFor } from '../content/registry';
+import { getDynasty, starsFor, formatYear } from '../content/registry';
 
 export default function DynastyScreen({ route, navigation }) {
   const { dynasty, from, periodOverride, crossLink } = route.params;
@@ -29,7 +29,7 @@ export default function DynastyScreen({ route, navigation }) {
               <AppText style={s.backText}>← 시대 목록</AppText>
             </TouchableOpacity>
             <AppText style={s.title}>{dynastyInfo.title}</AppText>
-            <AppText style={s.period}>{periodOverride || dynastyInfo.period} · {kings.length}왕</AppText>
+            <AppText style={s.period}>{periodOverride || dynastyInfo.period} · {kings.length}{dynasty === 'prehistoric' ? '개 항목' : '왕'}</AppText>
             <ReviewQuizCard reviewId={`dynasty:${dynasty}${from ? `:${from}` : ''}`} navigation={navigation} />
             {crossLink && (
               <TouchableOpacity
@@ -57,7 +57,7 @@ export default function DynastyScreen({ route, navigation }) {
                 {item.importance ? <AppText style={s.stars}>{starsFor(item.importance)}</AppText> : null}
               </View>
               <View style={s.metaRow}>
-                <AppText style={s.kingYears}>{item.reignStart} ~ {item.reignEnd}</AppText>
+                <AppText style={s.kingYears}>{formatYear(item.reignStart)} ~ {formatYear(item.reignEnd)}</AppText>
                 {item.keyword ? <AppText style={s.keywordTag}>{item.keyword}</AppText> : null}
               </View>
               <AppText style={s.kingOneLiner} numberOfLines={2}>{item.oneLiner}</AppText>

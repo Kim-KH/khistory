@@ -30,7 +30,7 @@ const DYNASTY_MAP = {
   balhae: { key: 'balhae', title: '발해', period: '698 ~ 926', data: balhaeData },
   geumgwangaya: { key: 'geumgwangaya', title: '금관가야', period: '42 ~ 532', data: geumgwangayaData },
   daegaya: { key: 'daegaya', title: '대가야', period: '? ~ 562', data: daegayaData },
-  prehistoric: { key: 'prehistoric', title: '선사시대·고조선', period: '기원전 70만년 ~ 기원전 108', data: prehistoricData },
+  prehistoric: { key: 'prehistoric', title: '선사시대·고조선', period: '기원전 70만년 ~ 기원후 3세기', data: prehistoricData },
 };
 
 // 홈 화면에 보이는 순서 (최근 시대 → 과거 시대)
@@ -99,6 +99,14 @@ export function getGroupTotalKingCount(group) {
 // 시험/교과서 비중 별점 표시 — importance 필드가 없는 왕(계보상 존재)은 빈 문자열 반환.
 // 이모지 별(⭐)은 항상 노란색으로 고정 렌더링되어 글자색 지정이 안 먹기 때문에,
 // 색 지정이 가능한 기호(★, U+2605)를 쓴다 — 실제 색은 각 화면에서 지정.
+// 연도 표시 — 음수는 "기원전 N"으로, 0은 "기원후 1"로 바꿔 보여준다(선사시대·고조선용). 양수는 그대로.
+export function formatYear(y) {
+  if (typeof y !== 'number') return String(y);
+  if (y < 0) return `기원전 ${Math.abs(y).toLocaleString('en-US')}`;
+  if (y === 0) return '기원후 1';
+  return String(y);
+}
+
 export function starsFor(importance) {
   if (!importance) return '';
   return '★'.repeat(importance);

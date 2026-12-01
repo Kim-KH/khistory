@@ -500,7 +500,7 @@
       "relatedKings": [
         {
           "dynasty": "prehistoric",
-          "order": 5
+          "order": 6
         }
       ]
     },
@@ -518,7 +518,7 @@
       "relatedKings": [
         {
           "dynasty": "prehistoric",
-          "order": 6
+          "order": 7
         }
       ]
     },
@@ -807,6 +807,348 @@
         {
           "dynasty": "silla",
           "order": 56
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-10",
+      "question": "연천 전곡리 유적에서 발견되어 구석기시대를 대표하는 도구는?",
+      "choices": [
+        "반달돌칼",
+        "주먹도끼",
+        "비파형동검",
+        "가락바퀴"
+      ],
+      "answerIndex": 1,
+      "explanation": "전곡리 유적에서는 주먹도끼가 발견되었으며, 구석기인들은 이런 뗀석기를 사냥과 채집에 사용했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-11",
+      "question": "신석기시대에 가락바퀴와 뼈바늘을 사용해 만든 것은?",
+      "choices": [
+        "철제 농기구",
+        "고인돌",
+        "옷",
+        "청동 거울"
+      ],
+      "answerIndex": 2,
+      "explanation": "신석기인들은 가락바퀴로 실을 뽑고 뼈바늘로 옷을 만들어 입었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-12",
+      "question": "자연물에 영혼이 있다고 믿는 신석기시대의 원시 신앙은?",
+      "choices": [
+        "불교",
+        "유교",
+        "도교",
+        "애니미즘"
+      ],
+      "answerIndex": 3,
+      "explanation": "신석기시대에는 애니미즘·토테미즘·샤머니즘 같은 원시 신앙이 나타났다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-13",
+      "question": "청동기시대에 곡식을 거둘 때 사용한 대표적인 농기구는?",
+      "choices": [
+        "반달돌칼",
+        "철제 낫",
+        "쟁기",
+        "호미"
+      ],
+      "answerIndex": 0,
+      "explanation": "청동기는 지배층의 무기·제사 도구로 쓰였고 농사에는 반달돌칼 같은 간석기를 사용했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-14",
+      "question": "청동기시대에 계급이 발생한 가장 직접적인 배경은?",
+      "choices": [
+        "과거제 실시",
+        "생산력이 늘고 사유재산이 생김",
+        "화폐 유통",
+        "불교 전래"
+      ],
+      "answerIndex": 1,
+      "explanation": "농업 생산력이 늘면서 잉여 생산물과 사유재산이 생겨 계급이 발생했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-15",
+      "question": "단군왕검의 의미로 알맞은 것은?",
+      "choices": [
+        "군사 지휘관과 외교관",
+        "농민과 상인",
+        "제사장(단군)과 정치적 지배자(왕검)를 겸함",
+        "승려와 학자"
+      ],
+      "answerIndex": 2,
+      "explanation": "단군은 제사장, 왕검은 정치적 지배자를 뜻해 제정일치 사회였음을 보여 준다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-16",
+      "question": "단군신화에서 곰을 숭배하던 부족이 환웅 부족에 흡수되었다는 이야기가 보여 주는 것은?",
+      "choices": [
+        "과거제의 시행",
+        "불교의 전래",
+        "화폐 경제의 발달",
+        "토테미즘과 부족의 결합"
+      ],
+      "answerIndex": 3,
+      "explanation": "곰과 호랑이 이야기는 토템 신앙을 가진 부족들이 환웅 부족과 결합하는 과정을 나타낸다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-17",
+      "question": "고조선의 8조법으로 알 수 있는 사회상이 아닌 것은?",
+      "choices": [
+        "모든 사람이 평등한 신분 제도",
+        "생명을 중시함",
+        "노동력을 중시함",
+        "사유재산을 보호함"
+      ],
+      "answerIndex": 0,
+      "explanation": "도둑질하면 노비로 삼는 규정으로 보아 노비가 있는 계급 사회였다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-18",
+      "question": "철기시대에 철제 농기구가 보급되면서 나타난 변화는?",
+      "choices": [
+        "구석기 도구가 널리 쓰였다",
+        "농업 생산력이 크게 늘었다",
+        "빗살무늬토기가 처음 만들어졌다",
+        "고인돌이 처음 만들어졌다"
+      ],
+      "answerIndex": 1,
+      "explanation": "철제 농기구의 보급으로 농업 생산력이 늘어 사회가 더욱 발전했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-19",
+      "question": "창원 다호리 유적에서 붓이 출토되어 알 수 있는 사실은?",
+      "choices": [
+        "한글을 사용했다",
+        "구석기 문화가 있었다",
+        "한자를 사용했다",
+        "불교가 전해졌다"
+      ],
+      "answerIndex": 2,
+      "explanation": "다호리 유적의 붓은 철기시대에 한자가 사용되었음을 보여 준다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-20",
+      "question": "위만이 기원전 194년 몰아낸 고조선의 왕은?",
+      "choices": [
+        "우거왕",
+        "단군왕검",
+        "기자",
+        "준왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "위만은 준왕의 신임을 받아 서쪽 변경을 지키다가 세력을 키워 준왕을 몰아내고 왕이 되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-21",
+      "question": "고조선이 멸망한 뒤 한이 설치한 군현으로 알맞은 것은?",
+      "choices": [
+        "낙랑군·진번군·임둔군·현도군",
+        "안동도호부·안서도호부",
+        "한성부·개성부",
+        "서경·동경"
+      ],
+      "answerIndex": 0,
+      "explanation": "한은 옛 고조선 땅에 낙랑·진번·임둔·현도의 4군(한사군)을 설치했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 7
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-22",
+      "question": "한사군 중 마지막까지 남았다가 313년 고구려에 의해 소멸한 군은?",
+      "choices": [
+        "진번군",
+        "낙랑군",
+        "임둔군",
+        "대방군"
+      ],
+      "answerIndex": 1,
+      "explanation": "낙랑군은 한사군 가운데 가장 오래 남았다가 313년 고구려 미천왕 때 소멸되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 7
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-23",
+      "question": "부여에서 12월에 열린 제천 행사는?",
+      "choices": [
+        "동맹",
+        "무천",
+        "영고",
+        "수릿날"
+      ],
+      "answerIndex": 2,
+      "explanation": "부여는 12월에 영고, 고구려는 10월에 동맹, 동예는 10월에 무천을 열었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-24",
+      "question": "동예에서 다른 부족의 영역을 침범하면 노비나 소·말로 갚게 한 풍습은?",
+      "choices": [
+        "서옥제",
+        "민며느리제",
+        "소도",
+        "책화"
+      ],
+      "answerIndex": 3,
+      "explanation": "동예는 부족 간 경계를 중시해 이를 침범하면 책화로 갚게 했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-25",
+      "question": "옥저의 혼인 풍습으로, 어린 여자아이가 남자 집에서 자라 성인이 되면 혼인하는 제도는?",
+      "choices": [
+        "민며느리제",
+        "서옥제",
+        "형사취수제",
+        "책화"
+      ],
+      "answerIndex": 0,
+      "explanation": "옥저에는 민며느리제와 가족 공동 무덤(골장제)의 풍습이 있었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-26",
+      "question": "삼한에서 제사장 천군이 다스리는 신성한 지역은?",
+      "choices": [
+        "사출도",
+        "소도",
+        "제가회의",
+        "읍락"
+      ],
+      "answerIndex": 1,
+      "explanation": "삼한에서는 천군이 소도를 다스렸으며, 소도에 죄인이 들어가도 함부로 잡아가지 못했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-27",
+      "question": "변한이 낙랑과 왜에 수출하며 번영한 물품은?",
+      "choices": [
+        "비단",
+        "인삼",
+        "철",
+        "소금"
+      ],
+      "answerIndex": 2,
+      "explanation": "변한은 철이 많이 나서 낙랑과 왜에 철을 수출했고 철을 화폐처럼 사용하기도 했다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 8
+        }
+      ]
+    },
+    {
+      "id": "review-prehistoric-28",
+      "question": "부여에서 왕 아래 마가·우가·저가·구가가 각각 다스린 지역은?",
+      "choices": [
+        "소도",
+        "5부",
+        "읍락",
+        "사출도"
+      ],
+      "answerIndex": 3,
+      "explanation": "부여는 왕 아래 가(加)들이 사출도를 각각 다스리는 연맹 왕국이었다.",
+      "relatedKings": [
+        {
+          "dynasty": "prehistoric",
+          "order": 8
         }
       ]
     }
