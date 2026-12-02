@@ -3,7 +3,7 @@
     "title": "문제 은행 (한국사능력검정시험 대비)",
     "description": "실제 기출문제를 그대로 복제하지 않고, 한능검 출제 유형과 난이도를 반영해 새로 제작한 예상문제입니다. 정답 해설에 오답 이유까지 포함합니다.",
     "verifiedBy": "AI 작성, 앱 내 이미 검증된 왕조/주제 콘텐츠의 사실관계를 그대로 기반으로 제작 (2026-09-01).",
-    "count": 774,
+    "count": 820,
     "factCheck": {
       "method": "WebSearch 기반 agent 배치 검증 (fork 3개 + wave1 fork 7개 + 자율 확장 22개 배치, 686개 전수)",
       "verifiedCount": 686,
@@ -33,8 +33,8 @@
     },
     "supplement": {
       "date": "2026-12-02",
-      "count": 88,
-      "note": "삼국·가야, 통일신라·발해·후삼국, 고려 점검에서 추가한 문항(q688~q775). 기존 factCheck 전수 검증 대상에는 포함되지 않았으나, 2026-12-02 보기·해설·정답·연결(왕·주제 항목) 전수 재검토를 마쳤고 오류를 찾지 못했다. 사실관계는 작성자 지식과 부분적 웹 검색으로 확인함."
+      "count": 134,
+      "note": "삼국·가야, 통일신라·발해·후삼국, 고려, 조선 점검에서 추가한 문항(q688~q821). 기존 factCheck 전수 검증 대상에는 포함되지 않았다. q688~q775는 2026-12-02 보기·해설·정답·연결 전수 재검토를 마쳤고 오류를 찾지 못했다. 조선 추가 문항(q776~)은 작성 후 같은 방식으로 재검토해야 한다. 사실관계는 작성자 지식과 부분적 웹 검색으로 확인함."
     }
   },
   "questions": [
@@ -583,7 +583,8 @@
       "relatedTopics": [
         "samjeong-munran",
         "honggyeongnae-rebellion",
-        "imsul-uprising"
+        "imsul-uprising",
+        "sedojeongchi"
       ]
     },
     {
@@ -970,6 +971,9 @@
           "dynasty": "joseon",
           "order": 15
         }
+      ],
+      "relatedTopics": [
+        "gwanghaegun-jungnip"
       ]
     },
     {
@@ -1007,6 +1011,9 @@
           "dynasty": "joseon",
           "order": 17
         }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak"
       ]
     },
     {
@@ -1101,6 +1108,9 @@
           "dynasty": "joseon",
           "order": 23
         }
+      ],
+      "relatedTopics": [
+        "sedojeongchi"
       ]
     },
     {
@@ -1141,6 +1151,9 @@
           "dynasty": "joseon",
           "order": 26
         }
+      ],
+      "relatedTopics": [
+        "heungseon-daewongun-reform"
       ]
     },
     {
@@ -1175,10 +1188,11 @@
         "남인·북인 분화 → 동인·서인 분화 → 노론·소론 분화"
       ],
       "answerIndex": 1,
-      "explanation": "선조 대 사림이 동인과 서인으로 갈라진 뒤, 동인은 정여립 모반 사건(기축옥사) 처리를 놓고 남인·북인으로, 서인은 훗날 숙종 대 환국을 거치며 노론·소론으로 다시 나뉘었다.",
+      "explanation": "선조 대 사림이 동인과 서인으로 갈라진 뒤, 동인은 기축옥사 이후 정철의 처벌 문제(건저의 사건, 1591)를 둘러싸고 온건파 남인과 강경파 북인으로, 서인은 숙종 대 환국을 거치며 노론·소론으로 다시 나뉘었다.",
       "relatedTopics": [
         "gichuk-oksa",
-        "hwanguk-jeongchi"
+        "hwanguk-jeongchi",
+        "bungdang-politics"
       ]
     },
     {
@@ -1320,7 +1334,8 @@
       "explanation": "탕평책은 영조·정조 대 정책으로, 세도정치기(19세기)와는 시기가 다르다. 세도정치기에는 오히려 소수 외척 가문이 권력을 독점하며 삼정이 극도로 문란해졌다.",
       "relatedTopics": [
         "gunyeok-4dae-pyehan",
-        "samjeong-munran"
+        "samjeong-munran",
+        "sedojeongchi"
       ]
     },
     {
@@ -1354,7 +1369,8 @@
       "answerIndex": 3,
       "explanation": "과거제는 고려 광종 7년(958)에 처음 도입됐으며, 조선은 이를 계승·발전시켰다. 조선 시대에 새로 만든 제도가 아니다.",
       "relatedTopics": [
-        "gwageo-system"
+        "gwageo-system",
+        "joseon-gwageo-gyoyuk"
       ]
     },
     {
@@ -1566,7 +1582,7 @@
       "id": "q084",
       "level": "심화",
       "era": "조선",
-      "question": "숙종 4년(1678)에 발행돼 조선 말까지 사용된 사실상 유일한 법정화폐는?",
+      "question": "숙종 4년(1678)에 발행돼 조선 후기 내내 널리 유통된 화폐는?",
       "choices": [
         "건원중보",
         "해동통보",
@@ -1574,7 +1590,7 @@
         "백동화"
       ],
       "answerIndex": 2,
-      "explanation": "상평통보는 1678년 숙종 대 발행돼 전국적으로 유통되며 조선 말까지 계속 쓰인 화폐다. 건원중보·해동통보는 고려의 화폐, 백동화는 대한제국 시기의 화폐다.",
+      "explanation": "상평통보는 1678년 숙종 대 발행돼 전국적으로 유통됐고 조선 후기의 대표적인 화폐로 쓰였다. 건원중보·해동통보는 고려의 화폐, 백동화는 19세기 말에 발행된 화폐다.",
       "relatedTopics": [
         "joseon-sangpyeongtongbo"
       ]
@@ -1849,7 +1865,8 @@
       "answerIndex": 1,
       "explanation": "사림파는 향촌에서 성장한 신진 세력으로, 중종 대 조광조를 중심으로 급진적 개혁(현량과 등)을 시도했으나 훈구파의 반격(기묘사화)으로 좌절됐다.",
       "relatedTopics": [
-        "joseon-sahwa"
+        "joseon-sahwa",
+        "hungu-sarim"
       ]
     },
     {
@@ -2326,7 +2343,8 @@
       "answerIndex": 0,
       "explanation": "한산도대첩(1592)은 이순신이 학익진(반원형 포위) 전법으로 왜 수군을 크게 격파해 제해권을 지킨 해전이다. 행주대첩(권율)·진주대첩(김시민)은 육상 전투다.",
       "relatedTopics": [
-        "imjin-war"
+        "imjin-war",
+        "imjin-daecheop-uibyeong"
       ]
     },
     {
@@ -2343,7 +2361,8 @@
       "answerIndex": 0,
       "explanation": "행주대첩(1593)은 권율이 행주산성에서 부녀자들까지 동원해(행주치마 일화) 왜군의 대규모 공격을 막아낸 전투다.",
       "relatedTopics": [
-        "imjin-war"
+        "imjin-war",
+        "imjin-daecheop-uibyeong"
       ]
     },
     {
@@ -2395,7 +2414,8 @@
       "answerIndex": 0,
       "explanation": "의병은 곽재우(홍의장군)·조헌·고경명 등 각지의 유생과 백성이 자발적으로 조직한 부대로, 향토 지리에 익숙해 게릴라식 전술로 왜군에 큰 타격을 줬다.",
       "relatedTopics": [
-        "imjin-war"
+        "imjin-war",
+        "imjin-daecheop-uibyeong"
       ]
     },
     {
@@ -2412,7 +2432,8 @@
       "answerIndex": 0,
       "explanation": "1575년(선조 8) 이조전랑 임명을 둘러싼 김효원(동인)과 심의겸(서인)의 갈등을 계기로 사림이 동인·서인으로 분화됐다.",
       "relatedTopics": [
-        "seongrihak-yiron"
+        "seongrihak-yiron",
+        "bungdang-politics"
       ]
     },
     {
@@ -2427,9 +2448,10 @@
         "훈구파와 사림파"
       ],
       "answerIndex": 0,
-      "explanation": "동인은 정여립 모반 사건(1589) 처리를 둘러싸고 온건파인 남인과 급진파인 북인으로 나뉘었다. 노론·소론은 서인이 갈라진 붕당이다.",
+      "explanation": "동인은 정철의 처벌 문제(건저의 사건, 1591)를 둘러싸고 온건파인 남인과 강경파인 북인으로 나뉘었다. 노론·소론은 서인이 갈라진 붕당이다.",
       "relatedTopics": [
-        "seongrihak-yiron"
+        "seongrihak-yiron",
+        "bungdang-politics"
       ]
     },
     {
@@ -2446,7 +2468,8 @@
       "answerIndex": 0,
       "explanation": "서인은 경신환국(1680) 이후 남인에 대한 처벌 수위를 둘러싸고 강경파인 노론과 온건파인 소론으로 나뉘었다.",
       "relatedTopics": [
-        "hwanguk-jeongchi"
+        "hwanguk-jeongchi",
+        "bungdang-politics"
       ]
     },
     {
@@ -2471,6 +2494,9 @@
           "dynasty": "joseon",
           "order": 22
         }
+      ],
+      "relatedTopics": [
+        "tangpyeong-jeongchi"
       ]
     },
     {
@@ -2647,7 +2673,7 @@
       "id": "q147",
       "level": "심화",
       "era": "조선",
-      "question": "세종 대 신기전과 함께 개발된, 화살 여러 개(신기전)를 연달아 발사할 수 있는 병기는?",
+      "question": "문종 대(1451) 개발된, 신기전 여러 발을 한꺼번에 장착해 연달아 발사할 수 있는 병기차는?",
       "choices": [
         "화차",
         "비격진천뢰",
@@ -2655,7 +2681,7 @@
         "조총"
       ],
       "answerIndex": 0,
-      "explanation": "화차는 신기전 여러 발을 동시에 장착해 연달아 발사할 수 있게 만든 병기차로, 세종 대 개발돼 이후 문종 대 더욱 개량됐다.",
+      "explanation": "화차는 신기전 여러 발을 동시에 장착해 연달아 발사할 수 있게 만든 병기차로, 문종 대(1451) 개발돼 임진왜란 행주대첩 등에서 쓰였다.",
       "relatedTopics": [
         "hwapo-singijeon"
       ]
@@ -2742,7 +2768,8 @@
       "answerIndex": 0,
       "explanation": "향약은 중종 대 조광조가 처음 보급을 시도한 이래 사림이 향촌 사회에 널리 퍼뜨린 자치 규약으로, '덕업상권·과실상규·예속상교·환난상휼'의 4대 강목을 통해 성리학적 질서를 향촌에 뿌리내리게 했다.",
       "relatedTopics": [
-        "yangcheonje-bansangje"
+        "yangcheonje-bansangje",
+        "seowon-hyangyak"
       ]
     },
     {
@@ -2844,7 +2871,8 @@
       "answerIndex": 0,
       "explanation": "호포제(1871)는 그동안 상민에게만 걷던 군포를 양반을 포함한 모든 가호에서 걷도록 해, 군정의 문란을 근본적으로 개혁하려 한 흥선대원군의 정책이다.",
       "relatedTopics": [
-        "gunyeok-4dae-pyehan"
+        "gunyeok-4dae-pyehan",
+        "heungseon-daewongun-reform"
       ]
     },
     {
@@ -2899,6 +2927,9 @@
           "dynasty": "joseon",
           "order": 17
         }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak"
       ]
     },
     {
@@ -2930,7 +2961,7 @@
         "계"
       ],
       "answerIndex": 0,
-      "explanation": "오가작통법은 다섯 가호를 하나의 통으로 묶어 서로 도망자·범죄를 감시하고 부조하게 한 제도로, 문종~세조 연간 정비되고 성종 16년(1485) 경국대전에 법제화된 뒤 이후에도 계속 활용됐다.",
+      "explanation": "오가작통법은 다섯 가호를 하나의 통으로 묶어 서로 도망자·범죄를 감시하고 부조하게 한 제도로, 세종 때부터 시행 기록이 있고 세조 대를 거쳐 정비돼 성종 16년(1485) 경국대전에 법제화된 뒤 이후에도 계속 활용됐다.",
       "relatedTopics": [
         "ogajaktong"
       ]
@@ -3100,7 +3131,7 @@
         "장영실"
       ],
       "answerIndex": 0,
-      "explanation": "허준은 선조의 명으로 동의보감 편찬을 시작해 광해군 2년(1610) 완성했으며, 그 공로로 통정대부에 오르는 등 의관으로서는 이례적인 대우를 받았다.",
+      "explanation": "허준은 선조의 명으로 동의보감 편찬을 시작해 광해군 2년(1610) 완성했으며, 임진왜란 때 선조를 끝까지 모신 공으로 당상관에 오르는 등 의관으로서는 이례적인 대우를 받았다.",
       "relatedTopics": [
         "heo-jun"
       ]
@@ -3174,6 +3205,9 @@
           "dynasty": "joseon",
           "order": 15
         }
+      ],
+      "relatedTopics": [
+        "gwanghaegun-jungnip"
       ]
     },
     {
@@ -3307,7 +3341,8 @@
       "answerIndex": 3,
       "explanation": "신해통공은 정조 대(1791)의 정책이다. 흥선대원군은 서원 철폐(전국 47개소만 존치), 경복궁 중건, 호포제 실시 등으로 왕권 강화와 민생 안정을 함께 추진했다.",
       "relatedTopics": [
-        "gunyeok-4dae-pyehan"
+        "gunyeok-4dae-pyehan",
+        "heungseon-daewongun-reform"
       ]
     },
     {
@@ -3435,7 +3470,8 @@
       "answerIndex": 0,
       "explanation": "계는 촌락민들이 관혼상제, 농사 등에서 서로 돕기 위해 자율적으로 조직한 협동 조직으로, 향약이 사림 주도의 교화 규약이라면 계는 훨씬 오래되고 더 폭넓은 민간의 상부상조 전통이다.",
       "relatedTopics": [
-        "yangcheonje-bansangje"
+        "yangcheonje-bansangje",
+        "seowon-hyangyak"
       ]
     },
     {
@@ -3452,7 +3488,8 @@
       "answerIndex": 0,
       "explanation": "서원은 사림이 지방에 세운 사설 교육 기관으로, 선현에 대한 제사와 성리학 교육을 함께 담당했다. 향교·성균관·4부 학당은 국가가 세운 관학이다. 흥선대원군은 서원이 면세·면역 특권을 남용하며 폐단이 커지자 대폭 철폐했다.",
       "relatedTopics": [
-        "seongrihak-yiron"
+        "seongrihak-yiron",
+        "seowon-hyangyak"
       ]
     },
     {
@@ -9992,7 +10029,8 @@
       "answerIndex": 0,
       "explanation": "방납은 공물을 대신 바치고 비싼 대가를 청구한 폐단으로 조선 중기에 크게 성행했으며, 대동법 시행(1608~)으로 개혁되었다.",
       "relatedTopics": [
-        "goryeo-gongnab-banggnab"
+        "goryeo-gongnab-banggnab",
+        "joseon-gongnab-gongan-banggnab"
       ]
     },
     {
@@ -14093,6 +14131,1115 @@
         {
           "dynasty": "goryeo",
           "order": 34
+        }
+      ]
+    },
+    {
+      "id": "q776",
+      "level": "기본",
+      "era": "조선",
+      "question": "1393년 새 왕조의 국호로 정해진 이름은?",
+      "choices": [
+        "조선",
+        "고려",
+        "발해",
+        "대한"
+      ],
+      "answerIndex": 0,
+      "explanation": "이성계는 1392년 즉위한 뒤 1393년 국호를 '조선'으로 정했고, 1394년 한양으로 도읍을 옮겼다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "joseon-geonguk-hanyang"
+      ]
+    },
+    {
+      "id": "q777",
+      "level": "심화",
+      "era": "조선",
+      "question": "조선 건국 초 한양의 시설에 대한 설명으로 옳지 않은 것은?",
+      "choices": [
+        "경복궁을 정궁(법궁)으로 지었다",
+        "궁궐 오른쪽에 종묘, 왼쪽에 사직을 세웠다",
+        "흥인지문·돈의문·숭례문·숙정문 등 4대문을 두었다",
+        "도성을 쌓아 한양을 에워쌌다"
+      ],
+      "answerIndex": 1,
+      "explanation": "조선은 궁궐 왼쪽에 종묘, 오른쪽에 사직을 두는 좌묘우사의 원칙을 따랐다. 설명은 좌우가 반대로 되어 있다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "joseon-geonguk-hanyang"
+      ]
+    },
+    {
+      "id": "q778",
+      "level": "기본",
+      "era": "조선",
+      "question": "훈구파에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "길재의 학통을 이은 지방 중소 지주 출신이다",
+        "서원과 향약을 통해 향촌에서 성장했다",
+        "세조의 즉위를 도운 공신 세력으로 중앙의 높은 관직과 많은 토지를 차지했다",
+        "왕도 정치와 도덕성을 내세워 3사의 언관직에 주로 진출했다"
+      ],
+      "answerIndex": 2,
+      "explanation": "훈구파는 계유정난·세조 즉위에 공을 세운 공신 세력이다. 나머지 보기는 사림파의 특징이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 7
+        },
+        {
+          "dynasty": "joseon",
+          "order": 9
+        }
+      ],
+      "relatedTopics": [
+        "hungu-sarim"
+      ]
+    },
+    {
+      "id": "q779",
+      "level": "심화",
+      "era": "조선",
+      "question": "1550년 이황의 건의로 사액을 받아 최초의 사액서원이 된 '소수서원'의 원래 이름은?",
+      "choices": [
+        "도산서원",
+        "옥산서원",
+        "도동서원",
+        "백운동서원"
+      ],
+      "answerIndex": 3,
+      "explanation": "1543년 주세붕이 풍기에 세운 백운동서원이 1550년 이황의 건의로 소수서원이라는 이름을 하사받았다(최초의 사액서원).",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 11
+        },
+        {
+          "dynasty": "joseon",
+          "order": 13
+        }
+      ],
+      "relatedTopics": [
+        "seowon-hyangyak"
+      ]
+    },
+    {
+      "id": "q780",
+      "level": "기본",
+      "era": "조선",
+      "question": "향약의 4대 강목에 해당하지 않는 것은?",
+      "choices": [
+        "문무겸전",
+        "덕업상권",
+        "과실상규",
+        "환난상휼"
+      ],
+      "answerIndex": 0,
+      "explanation": "향약의 4대 강목은 덕업상권·과실상규·예속상교·환난상휼이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 11
+        }
+      ],
+      "relatedTopics": [
+        "seowon-hyangyak"
+      ]
+    },
+    {
+      "id": "q781",
+      "level": "심화",
+      "era": "조선",
+      "question": "광해군 때 정권을 잡은 붕당은?",
+      "choices": [
+        "남인",
+        "북인",
+        "노론",
+        "소론"
+      ],
+      "answerIndex": 1,
+      "explanation": "선조 때 동인에서 갈라진 북인이 광해군 때 집권했다. 인조반정(1623)으로 북인은 몰락하고 서인이 집권했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 15
+        }
+      ],
+      "relatedTopics": [
+        "bungdang-politics"
+      ]
+    },
+    {
+      "id": "q782",
+      "level": "심화",
+      "era": "조선",
+      "question": "숙종 이전 붕당 정치의 모습으로 옳은 것은?",
+      "choices": [
+        "환국으로 집권 붕당이 급격히 바뀌었다",
+        "탕평책으로 붕당이 모두 사라졌다",
+        "한 붕당이 권력을 독점하지 않고 서로 견제·비판하며 공존하는 모습이 나타났다",
+        "외척 가문이 권력을 독점했다"
+      ],
+      "answerIndex": 2,
+      "explanation": "인조반정 이후 서인이 집권하면서도 남인 일부와 서로 견제하며 공존했다. 환국으로 한 붕당이 권력을 독점하는 경향은 숙종 때 강해졌다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 16
+        },
+        {
+          "dynasty": "joseon",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "bungdang-politics"
+      ]
+    },
+    {
+      "id": "q783",
+      "level": "심화",
+      "era": "조선",
+      "question": "숙종 때 환국이 반복되면서 나타난 변화로 옳은 것은?",
+      "choices": [
+        "붕당 정치가 처음 시작됐다",
+        "서인과 남인이 힘을 합쳐 공존했다",
+        "성균관 앞에 탕평비가 세워졌다",
+        "한 붕당이 정권을 독점하는 경향이 강해지고 붕당 정치가 변질됐다"
+      ],
+      "answerIndex": 3,
+      "explanation": "숙종은 환국으로 집권 붕당을 급격히 바꿔 왕권을 강화했으나, 붕당 간 보복이 거듭되며 붕당 정치가 변질됐다. 탕평비는 영조 때(1742) 세워졌다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "bungdang-politics",
+        "hwanguk-jeongchi"
+      ]
+    },
+    {
+      "id": "q784",
+      "level": "기본",
+      "era": "조선",
+      "question": "영조가 1742년 성균관 앞에 세운, 탕평 정책의 의지를 새긴 비석은?",
+      "choices": [
+        "탕평비",
+        "척화비",
+        "백두산정계비",
+        "충주 고구려비"
+      ],
+      "answerIndex": 0,
+      "explanation": "영조는 이인좌의 난 이후 탕평책을 강력히 추진하며 1742년 성균관 앞에 탕평비를 세웠다. 척화비는 흥선대원군이 세웠다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 21
+        }
+      ],
+      "relatedTopics": [
+        "tangpyeong-jeongchi"
+      ]
+    },
+    {
+      "id": "q785",
+      "level": "심화",
+      "era": "조선",
+      "question": "영조와 정조의 탕평책을 비교한 설명으로 옳은 것은?",
+      "choices": [
+        "영조는 준론탕평, 정조는 완론탕평을 폈다",
+        "영조는 각 붕당의 온건파를 고루 쓰는 완론탕평, 정조는 옳고 그름을 분명히 하는 준론탕평을 폈다",
+        "둘 다 환국으로 집권 붕당을 교체했다",
+        "정조는 특정 붕당만 등용했다"
+      ],
+      "answerIndex": 1,
+      "explanation": "영조는 붕당의 온건파를 고루 등용한 완론탕평을, 정조는 시비를 분명히 하되 인재를 고루 쓰는 준론탕평을 폈다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 21
+        },
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
+      "relatedTopics": [
+        "tangpyeong-jeongchi"
+      ]
+    },
+    {
+      "id": "q786",
+      "level": "심화",
+      "era": "조선",
+      "question": "영조 때 경국대전 이후의 법령을 정리해 편찬한 법전은?",
+      "choices": [
+        "대전통편",
+        "대전회통",
+        "속대전",
+        "경제육전"
+      ],
+      "answerIndex": 2,
+      "explanation": "영조는 1746년 『속대전』을 편찬했다. 『대전통편』은 정조(1785), 『대전회통』은 고종(1865) 때 편찬됐고 『경제육전』은 태조 때 편찬됐다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 21
+        }
+      ],
+      "relatedTopics": [
+        "joseon-beopjeon"
+      ]
+    },
+    {
+      "id": "q787",
+      "level": "심화",
+      "era": "조선",
+      "question": "조선 시대 법전을 편찬된 순서대로 옳게 나열한 것은?",
+      "choices": [
+        "속대전 → 경국대전 → 대전통편 → 대전회통",
+        "경국대전 → 대전통편 → 속대전 → 대전회통",
+        "경국대전 → 속대전 → 대전회통 → 대전통편",
+        "경국대전 → 속대전 → 대전통편 → 대전회통"
+      ],
+      "answerIndex": 3,
+      "explanation": "경국대전(1485, 성종) → 속대전(1746, 영조) → 대전통편(1785, 정조) → 대전회통(1865, 고종) 순으로 편찬됐다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 9
+        },
+        {
+          "dynasty": "joseon",
+          "order": 21
+        },
+        {
+          "dynasty": "joseon",
+          "order": 22
+        },
+        {
+          "dynasty": "joseon",
+          "order": 26
+        }
+      ],
+      "relatedTopics": [
+        "joseon-beopjeon"
+      ]
+    },
+    {
+      "id": "q788",
+      "level": "심화",
+      "era": "조선",
+      "question": "헌종 때 세도 정치를 주도한 가문은?",
+      "choices": [
+        "풍양 조씨",
+        "안동 김씨",
+        "파평 윤씨",
+        "여흥 민씨"
+      ],
+      "answerIndex": 0,
+      "explanation": "순조 때와 철종 때는 안동 김씨가, 헌종 때는 풍양 조씨가 세도 정치를 주도했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "sedojeongchi"
+      ]
+    },
+    {
+      "id": "q789",
+      "level": "기본",
+      "era": "조선",
+      "question": "세도 정치기에 세도 가문이 권력을 장악하는 통로가 된 기구는?",
+      "choices": [
+        "집현전",
+        "비변사",
+        "의금부",
+        "성균관"
+      ],
+      "answerIndex": 1,
+      "explanation": "세도 가문은 국정 전반을 총괄하던 비변사의 요직을 독점해 권력을 휘둘렀다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 23
+        },
+        {
+          "dynasty": "joseon",
+          "order": 25
+        }
+      ],
+      "relatedTopics": [
+        "sedojeongchi",
+        "joseon-bibyeonsa"
+      ]
+    },
+    {
+      "id": "q790",
+      "level": "심화",
+      "era": "조선",
+      "question": "흥선대원군의 경복궁 중건 과정에서 나타난 결과로 옳은 것은?",
+      "choices": [
+        "대동법이 폐지됐다",
+        "서원이 크게 늘어났다",
+        "원납전 강제 징수와 당백전 발행으로 물가가 오르고 민심이 나빠졌다",
+        "양반에게는 군포가 면제됐다"
+      ],
+      "answerIndex": 2,
+      "explanation": "경복궁 중건 비용을 마련하려 원납전을 걷고 당백전을 발행해 백성의 부담과 물가 상승을 불러 민심을 잃었다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 26
+        }
+      ],
+      "relatedTopics": [
+        "heungseon-daewongun-reform"
+      ]
+    },
+    {
+      "id": "q791",
+      "level": "기본",
+      "era": "조선",
+      "question": "흥선대원군이 환곡의 폐단을 줄이려 마을 단위로 곡식을 관리하게 한 제도는?",
+      "choices": [
+        "의창",
+        "상평창",
+        "대동법",
+        "사창제"
+      ],
+      "answerIndex": 3,
+      "explanation": "흥선대원군은 환곡의 폐단을 줄이기 위해 마을(향촌) 단위로 운영하는 사창제를 실시했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 26
+        }
+      ],
+      "relatedTopics": [
+        "heungseon-daewongun-reform",
+        "hwangok-gaenyeom"
+      ]
+    },
+    {
+      "id": "q792",
+      "level": "기본",
+      "era": "조선",
+      "question": "세종 때 최윤덕이 압록강 상류 지역에 설치한 것은?",
+      "choices": [
+        "4군",
+        "6진",
+        "동북 9성",
+        "강동 6주"
+      ],
+      "answerIndex": 0,
+      "explanation": "최윤덕이 압록강 유역에 여연·자성·무창·우예의 4군을 설치했고, 김종서는 두만강 유역에 6진을 설치했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 4
+        }
+      ],
+      "relatedTopics": [
+        "sejong-yeongto-daemado"
+      ]
+    },
+    {
+      "id": "q793",
+      "level": "심화",
+      "era": "조선",
+      "question": "김종서가 두만강 유역에 설치한 6진에 해당하지 않는 것은?",
+      "choices": [
+        "종성",
+        "여연",
+        "회령",
+        "경흥"
+      ],
+      "answerIndex": 1,
+      "explanation": "6진은 종성·온성·회령·경원·경흥·부령이다. 여연은 압록강 유역의 4군에 속한다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 4
+        }
+      ],
+      "relatedTopics": [
+        "sejong-yeongto-daemado"
+      ]
+    },
+    {
+      "id": "q794",
+      "level": "심화",
+      "era": "조선",
+      "question": "1419년 세종 때 대마도를 정벌한 장수는?",
+      "choices": [
+        "최윤덕",
+        "김종서",
+        "이종무",
+        "권율"
+      ],
+      "answerIndex": 2,
+      "explanation": "세종 즉위 직후인 1419년 이종무가 대마도를 정벌해 왜구의 근거지를 정리했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 4
+        }
+      ],
+      "relatedTopics": [
+        "sejong-yeongto-daemado"
+      ]
+    },
+    {
+      "id": "q795",
+      "level": "심화",
+      "era": "조선",
+      "question": "세종 때 일본과 맺어 무역 조건을 정한 조약은?",
+      "choices": [
+        "기유약조",
+        "임신약조",
+        "강화도조약",
+        "계해약조"
+      ],
+      "answerIndex": 3,
+      "explanation": "1443년 계해약조로 일본과의 무역 조건을 정했다. 임신약조(1512)는 삼포왜란 뒤, 기유약조(1609)는 임진왜란 뒤에 맺은 조약이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 4
+        },
+        {
+          "dynasty": "joseon",
+          "order": 11
+        },
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "sadae-gyorin"
+      ]
+    },
+    {
+      "id": "q796",
+      "level": "기본",
+      "era": "조선",
+      "question": "임진왜란 3대 대첩에 해당하지 않는 것은?",
+      "choices": [
+        "명량대첩",
+        "한산도대첩",
+        "진주대첩",
+        "행주대첩"
+      ],
+      "answerIndex": 0,
+      "explanation": "임진왜란 3대 대첩은 한산도대첩·진주대첩·행주대첩이다. 명량해전은 정유재란(1597) 때의 승리다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "imjin-daecheop-uibyeong"
+      ]
+    },
+    {
+      "id": "q797",
+      "level": "기본",
+      "era": "조선",
+      "question": "1592년 김시민이 진주성에서 일본군을 막아낸 전투는?",
+      "choices": [
+        "행주대첩",
+        "진주대첩",
+        "한산도대첩",
+        "명량해전"
+      ],
+      "answerIndex": 1,
+      "explanation": "김시민은 1592년 진주성에서 일본군의 대규모 공격을 막아냈다. 행주대첩은 권율의 승리(1593)다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "imjin-daecheop-uibyeong"
+      ]
+    },
+    {
+      "id": "q798",
+      "level": "심화",
+      "era": "조선",
+      "question": "임진왜란 때 승병을 이끈 인물을 옳게 짝지은 것은?",
+      "choices": [
+        "곽재우와 고경명",
+        "김시민과 권율",
+        "휴정(서산대사)과 유정(사명대사)",
+        "이순신과 원균"
+      ],
+      "answerIndex": 2,
+      "explanation": "휴정(서산대사)과 유정(사명대사)이 승병을 이끌었다. 곽재우·고경명은 양반 의병장이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "imjin-daecheop-uibyeong"
+      ]
+    },
+    {
+      "id": "q799",
+      "level": "심화",
+      "era": "조선",
+      "question": "명의 요청으로 조선군이 파견된 사르후 전투(1619)에서 강홍립이 취한 행동은?",
+      "choices": [
+        "끝까지 싸워 후금군을 격파했다",
+        "명군과 합세해 승리를 거두었다",
+        "일본과 연합해 싸웠다",
+        "형세를 보아 후금에 투항했다"
+      ],
+      "answerIndex": 3,
+      "explanation": "광해군은 후금과의 충돌을 피하려 강홍립에게 형세를 보아 행동하라 일렀고, 강홍립은 후금에 투항했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 15
+        }
+      ],
+      "relatedTopics": [
+        "gwanghaegun-jungnip"
+      ]
+    },
+    {
+      "id": "q800",
+      "level": "심화",
+      "era": "조선",
+      "question": "소현세자에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "청의 볼모로 심양에 머물며 서양 문물을 접했으나 귀국 두 달여 만에 사망했다",
+        "북벌을 추진한 임금이었다",
+        "광해군의 아들이었다",
+        "임진왜란 때 분조를 이끌었다"
+      ],
+      "answerIndex": 0,
+      "explanation": "소현세자는 병자호란 뒤 심양에서 볼모 생활을 하며 서양 문물에 관심을 가졌고, 귀국 두 달여 만에 사망해 봉림대군(효종)이 세자가 되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 16
+        },
+        {
+          "dynasty": "joseon",
+          "order": 17
+        }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak"
+      ]
+    },
+    {
+      "id": "q801",
+      "level": "기본",
+      "era": "조선",
+      "question": "북벌론과 달리 청의 선진 문물을 배우자고 18세기 후반에 주장한 사상은?",
+      "choices": [
+        "위정척사론",
+        "북학론",
+        "동도서기론",
+        "양명학"
+      ],
+      "answerIndex": 1,
+      "explanation": "홍대용·박지원·박제가 등 북학파는 청의 선진 문물과 상공업을 배우자는 북학론을 주장했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak"
+      ]
+    },
+    {
+      "id": "q802",
+      "level": "심화",
+      "era": "조선",
+      "question": "박지원이 청에 다녀온 경험을 바탕으로 쓴 기행문은?",
+      "choices": [
+        "북학의",
+        "의산문답",
+        "열하일기",
+        "목민심서"
+      ],
+      "answerIndex": 2,
+      "explanation": "박지원은 1780년 청 사행 경험을 『열하일기』에 담았다. 『북학의』는 박제가, 『의산문답』은 홍대용의 저술이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak"
+      ]
+    },
+    {
+      "id": "q803",
+      "level": "심화",
+      "era": "조선",
+      "question": "지전설과 무한우주론을 주장한 『의산문답』의 저자는?",
+      "choices": [
+        "박지원",
+        "박제가",
+        "유형원",
+        "홍대용"
+      ],
+      "answerIndex": 3,
+      "explanation": "홍대용은 『의산문답』에서 지구가 스스로 돈다는 지전설과 무한우주론을 주장했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak",
+        "silhak-gwahakgisul"
+      ]
+    },
+    {
+      "id": "q804",
+      "level": "기본",
+      "era": "조선",
+      "question": "한양 도성의 4대문에 해당하지 않는 것은?",
+      "choices": [
+        "광화문",
+        "흥인지문",
+        "돈의문",
+        "숭례문"
+      ],
+      "answerIndex": 0,
+      "explanation": "한양 도성의 4대문은 흥인지문(동)·돈의문(서)·숭례문(남)·숙정문(북)이다. 광화문은 경복궁의 정문이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "joseon-geonguk-hanyang"
+      ]
+    },
+    {
+      "id": "q805",
+      "level": "심화",
+      "era": "조선",
+      "question": "문종 때 정인지·김종서 등이 편찬한 고려 시대 역사서는?",
+      "choices": [
+        "삼국사기",
+        "고려사",
+        "동국통감",
+        "삼국유사"
+      ],
+      "answerIndex": 1,
+      "explanation": "『고려사』는 문종 1년(1451) 정인지·김종서 등이 완성한 고려 시대 역사서다. 『동국통감』은 성종 때 편찬됐다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 5
+        }
+      ],
+      "relatedTopics": [
+        "joseon-jeongi-pyeonchan"
+      ]
+    },
+    {
+      "id": "q806",
+      "level": "심화",
+      "era": "조선",
+      "question": "성종 때 서거정 등이 편찬한, 단군부터 고려 말까지의 역사를 정리한 통사는?",
+      "choices": [
+        "동사강목",
+        "고려사절요",
+        "동국통감",
+        "해동역사"
+      ],
+      "answerIndex": 2,
+      "explanation": "『동국통감』(1485)은 성종 때 서거정 등이 편찬했다. 『동사강목』과 『해동역사』는 조선 후기의 역사서다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 9
+        }
+      ],
+      "relatedTopics": [
+        "joseon-jeongi-pyeonchan"
+      ]
+    },
+    {
+      "id": "q807",
+      "level": "기본",
+      "era": "조선",
+      "question": "조선 성종 때 편찬된 전국 지리지는?",
+      "choices": [
+        "대동여지도",
+        "곤여만국전도",
+        "혼일강리역대국도지도",
+        "동국여지승람"
+      ],
+      "answerIndex": 3,
+      "explanation": "『동국여지승람』은 성종 12년(1481)에 편찬된 지리지다. 대동여지도는 철종 때(1861) 만든 지도다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 9
+        }
+      ],
+      "relatedTopics": [
+        "joseon-jeongi-pyeonchan"
+      ]
+    },
+    {
+      "id": "q808",
+      "level": "심화",
+      "era": "조선",
+      "question": "조선 시대 문과(대과)에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "3년마다 치르는 식년시가 기본이었고 최종 합격자는 33명이었다",
+        "매년 정기적으로 치렀고 합격자는 300명이었다",
+        "서얼도 제한 없이 응시할 수 있었다",
+        "음서 출신만 응시할 수 있었다"
+      ],
+      "answerIndex": 0,
+      "explanation": "문과는 3년마다 식년시를 열고 33명을 뽑는 것이 기본이었다. 서얼은 문과 응시가 제한됐다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 3
+        },
+        {
+          "dynasty": "joseon",
+          "order": 4
+        }
+      ],
+      "relatedTopics": [
+        "joseon-gwageo-gyoyuk"
+      ]
+    },
+    {
+      "id": "q809",
+      "level": "기본",
+      "era": "조선",
+      "question": "조선의 최고 국립 교육 기관은?",
+      "choices": [
+        "향교",
+        "성균관",
+        "서원",
+        "4부 학당"
+      ],
+      "answerIndex": 1,
+      "explanation": "성균관은 조선의 최고 국립 교육 기관이다. 향교·4부 학당도 국립이지만 성균관보다 낮은 단계였고, 서원은 사림이 세운 사학이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 3
+        }
+      ],
+      "relatedTopics": [
+        "joseon-gwageo-gyoyuk"
+      ]
+    },
+    {
+      "id": "q810",
+      "level": "심화",
+      "era": "조선",
+      "question": "잡과에 해당하지 않는 것은?",
+      "choices": [
+        "역과",
+        "의과",
+        "생원과",
+        "율과"
+      ],
+      "answerIndex": 2,
+      "explanation": "잡과는 역과·의과·음양과·율과로 나뉜다. 생원과(생원시)는 소과에 속한다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 3
+        }
+      ],
+      "relatedTopics": [
+        "joseon-gwageo-gyoyuk"
+      ]
+    },
+    {
+      "id": "q811",
+      "level": "심화",
+      "era": "조선",
+      "question": "허균이 지은 것으로 알려진, 최초의 한글소설로 평가되는 작품은?",
+      "choices": [
+        "구운몽",
+        "춘향전",
+        "금오신화",
+        "홍길동전"
+      ],
+      "answerIndex": 3,
+      "explanation": "『홍길동전』은 허균의 작품으로 알려진 최초의 한글소설이다(작가에 대한 논쟁도 있다). 『금오신화』는 김시습의 한문소설이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 15
+        }
+      ],
+      "relatedTopics": [
+        "joseon-munhak"
+      ]
+    },
+    {
+      "id": "q812",
+      "level": "기본",
+      "era": "조선",
+      "question": "김시습이 지은, 우리나라 최초의 한문소설로 꼽히는 작품은?",
+      "choices": [
+        "금오신화",
+        "홍길동전",
+        "사씨남정기",
+        "열하일기"
+      ],
+      "answerIndex": 0,
+      "explanation": "『금오신화』는 15세기 김시습이 지은 한문소설이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 7
+        },
+        {
+          "dynasty": "joseon",
+          "order": 9
+        }
+      ],
+      "relatedTopics": [
+        "joseon-munhak"
+      ]
+    },
+    {
+      "id": "q813",
+      "level": "심화",
+      "era": "조선",
+      "question": "『양반전』·『허생전』을 지어 양반 사회를 풍자한 인물은?",
+      "choices": [
+        "허균",
+        "박지원",
+        "김만중",
+        "정약용"
+      ],
+      "answerIndex": 1,
+      "explanation": "박지원은 『양반전』·『허생전』·『호질』 등 한문소설로 양반 사회를 풍자했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
+      "relatedTopics": [
+        "joseon-munhak"
+      ]
+    },
+    {
+      "id": "q814",
+      "level": "심화",
+      "era": "조선",
+      "question": "조선 전기와 후기의 가족 제도 변화로 옳은 것은?",
+      "choices": [
+        "전기에는 장자만 재산을 상속했으나 후기에는 균분 상속이 일반화됐다",
+        "전기부터 신부가 시댁으로 가는 친영이 일반적이었다",
+        "전기에는 아들딸에게 재산을 고르게 나눴으나 후기에는 장자 중심의 상속과 제사가 자리 잡았다",
+        "후기에 남귀여가혼이 일반화됐다"
+      ],
+      "answerIndex": 2,
+      "explanation": "조선 전기에는 균분 상속과 윤회봉사가 일반적이었으나 성리학 예법이 정착한 17세기 이후 장자 중심의 상속·제사와 친영이 자리 잡았다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "joseon-gajok-yeoseong"
+      ]
+    },
+    {
+      "id": "q815",
+      "level": "기본",
+      "era": "조선",
+      "question": "흥선대원군이 철폐하고 남긴 서원의 수는?",
+      "choices": [
+        "27개소",
+        "87개소",
+        "107개소",
+        "47개소"
+      ],
+      "answerIndex": 3,
+      "explanation": "흥선대원군은 1871년 전국의 서원을 47개소만 남기고 철폐했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 26
+        }
+      ],
+      "relatedTopics": [
+        "seowon-hyangyak",
+        "heungseon-daewongun-reform"
+      ]
+    },
+    {
+      "id": "q816",
+      "level": "기본",
+      "era": "조선",
+      "question": "순조 때(1827~1830) 대리청정하며 왕권 회복을 시도한 인물은?",
+      "choices": [
+        "효명세자",
+        "사도세자",
+        "소현세자",
+        "양녕대군"
+      ],
+      "answerIndex": 0,
+      "explanation": "효명세자는 순조를 대신해 대리청정하며 세도 가문을 견제하려 했으나 일찍 세상을 떠났다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 23
+        }
+      ],
+      "relatedTopics": [
+        "sedojeongchi"
+      ]
+    },
+    {
+      "id": "q817",
+      "level": "심화",
+      "era": "조선",
+      "question": "철종 2년(1851) 서얼의 청요직 진출 제한을 크게 풀어준 조치는?",
+      "choices": [
+        "신해통공",
+        "신해허통",
+        "노비종모법",
+        "공노비 해방"
+      ],
+      "answerIndex": 1,
+      "explanation": "1851년 신해허통으로 서얼의 청요직 진출 제한이 크게 완화됐다. 신해통공(1791)은 정조 때의 상업 개혁이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 25
+        }
+      ],
+      "relatedTopics": [
+        "seoeol-discrimination"
+      ]
+    },
+    {
+      "id": "q818",
+      "level": "기본",
+      "era": "조선",
+      "question": "숙종 때 울릉도와 독도에서 일본 어민을 막고 영유권을 주장한 인물은?",
+      "choices": [
+        "이순신",
+        "장보고",
+        "안용복",
+        "이사부"
+      ],
+      "answerIndex": 2,
+      "explanation": "안용복은 1693년과 1696년 울릉도·독도 일대에서 일본 어민을 막고 우리 영토임을 주장했다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 19
+        }
+      ]
+    },
+    {
+      "id": "q819",
+      "level": "심화",
+      "era": "조선",
+      "question": "1682년 설치되어 5군영 체제를 완성시킨 군영은?",
+      "choices": [
+        "훈련도감",
+        "어영청",
+        "총융청",
+        "금위영"
+      ],
+      "answerIndex": 3,
+      "explanation": "훈련도감(1593)·어영청·총융청·수어청에 이어 숙종 때인 1682년 금위영이 설치되어 5군영 체제가 완성됐다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "ogunyeong"
+      ]
+    },
+    {
+      "id": "q820",
+      "level": "기본",
+      "era": "조선",
+      "question": "조선이 일본 에도 막부에 파견한 외교 사절단은?",
+      "choices": [
+        "통신사",
+        "연행사",
+        "영선사",
+        "보빙사"
+      ],
+      "answerIndex": 0,
+      "explanation": "조선은 1607년부터 1811년까지 일본에 통신사를 12회 파견했다. 연행사는 청에 보낸 사신이다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "sadae-gyorin"
+      ]
+    },
+    {
+      "id": "q821",
+      "level": "심화",
+      "era": "조선",
+      "question": "제주도 유배 중 「세한도」를 그린 인물은?",
+      "choices": [
+        "정선",
+        "김정희",
+        "김홍도",
+        "안견"
+      ],
+      "answerIndex": 1,
+      "explanation": "김정희는 헌종 때 제주도에 유배되어(1840~1848) 「세한도」(1844)를 그렸다.",
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 24
         }
       ]
     }
