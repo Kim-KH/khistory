@@ -3,7 +3,7 @@
     "title": "문제 은행 (한국사능력검정시험 대비)",
     "description": "실제 기출문제를 그대로 복제하지 않고, 한능검 출제 유형과 난이도를 반영해 새로 제작한 예상문제입니다. 정답 해설에 오답 이유까지 포함합니다.",
     "verifiedBy": "AI 작성, 앱 내 이미 검증된 왕조/주제 콘텐츠의 사실관계를 그대로 기반으로 제작 (2026-09-01).",
-    "count": 919,
+    "count": 927,
     "factCheck": {
       "method": "WebSearch 기반 agent 배치 검증 (fork 3개 + wave1 fork 7개 + 자율 확장 22개 배치, 686개 전수)",
       "verifiedCount": 686,
@@ -33,8 +33,8 @@
     },
     "supplement": {
       "date": "2026-12-02",
-      "count": 233,
-      "note": "삼국·가야~현대 전 시대 점검에서 추가한 문항(q688~q921). 기존 factCheck 전수 검증 대상에는 포함되지 않았으나, 작성 직후 보기·해설·정답·연결(왕·주제 항목)을 모두 다시 읽어 확인했고 오류를 찾지 못했다. 사실관계는 작성자 지식과 부분적 웹 검색으로 확인함."
+      "count": 241,
+      "note": "삼국·가야~현대 전 시대 점검과 주제 항목(기전체) 점검에서 추가한 문항(q688~q929). 기존 factCheck 전수 검증 대상에는 포함되지 않았으나, 작성 직후 보기·해설·정답·연결(왕·주제 항목)을 모두 다시 읽어 확인했고 오류를 찾지 못했다. 사실관계는 작성자 지식과 부분적 웹 검색으로 확인함."
     }
   },
   "questions": [
@@ -721,8 +721,7 @@
       "answerIndex": 1,
       "explanation": "1950년 6월 북한의 기습 남침으로 전쟁이 시작돼 국군이 낙동강까지 밀렸으나, 9월 인천상륙작전으로 전세를 뒤집었다. 이후 10월 중국군이 참전해 다시 밀렸고(1·4후퇴), 1953년 7월 정전협정이 체결됐다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -7164,8 +7163,7 @@
       "answerIndex": 0,
       "explanation": "인천상륙작전(1950.9)으로 서울을 되찾고 전세를 역전시켰으나, 중국군의 대규모 개입으로 다시 서울을 내주는 1·4후퇴(1951.1)를 겪었다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8001,8 +7999,7 @@
       "answerIndex": 0,
       "explanation": "흥남철수작전(1950.12)은 중국군의 대규모 개입으로 전세가 불리해지자 국군·유엔군과 수많은 피난민이 흥남항을 통해 함께 철수한 작전이다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8019,8 +8016,7 @@
       "answerIndex": 0,
       "explanation": "정전협정은 1953년 7월 27일 판문점에서 체결됐으며, 전쟁은 종전이 아닌 정전(휴전) 상태로 지금까지 이어지고 있다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8640,7 +8636,7 @@
       "explanation": "이승만 정부는 1953년 6월 정전 협상이 마무리 단계에 있을 때 반공포로를 독자적으로 석방해, 정전에 반대하는 입장을 행동으로 보여주며 미국으로부터 한미상호방위조약 체결 약속을 이끌어냈다.",
       "relatedTopics": [
         "hanmi-sangho-bangwi-jouyak",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8657,8 +8653,7 @@
       "answerIndex": 0,
       "explanation": "정전 협상은 처음 개성에서 시작됐다가 이후 판문점으로 장소를 옮겨 계속됐으며, 1953년 7월 27일 판문점에서 정전협정이 최종 체결됐다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8963,8 +8958,7 @@
       "answerIndex": 0,
       "explanation": "유엔 안전보장이사회는 소련이 불참한 상황에서 북한의 남침을 침략 행위로 규정하고 유엔군 파병을 결의해, 미국을 비롯한 16개국이 참전하는 유엔군이 조직됐다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8981,8 +8975,7 @@
       "answerIndex": 0,
       "explanation": "다부동 전투(1950.8)는 낙동강 방어선의 요충지 다부동(경북 칠곡)에서 국군이 북한군의 총공세를 막아낸 격전으로, 인천상륙작전을 위한 시간을 벌어준 것으로 평가된다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -8999,8 +8992,7 @@
       "answerIndex": 0,
       "explanation": "장진호 전투(1950.11-12)는 중국군에 포위된 미 해병 1사단이 혹한 속에서 포위망을 뚫고 철수한 전투로, 이 철수는 곧이어 흥남철수작전(1950.12)으로 이어졌다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -9017,8 +9009,7 @@
       "answerIndex": 0,
       "explanation": "백마고지 전투(1952)는 정전 협상이 지지부진하게 이어지던 시기, 철원 지역 고지를 두고 국군과 중국군이 열흘간 주인이 여러 차례 바뀔 만큼 치열하게 싸운 대표적 고지전이다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -9630,8 +9621,7 @@
       "answerIndex": 0,
       "explanation": "6·25전쟁은 1950년 6월 25일 새벽 북한군의 기습 남침으로 시작됐으며, 1953년 7월 27일 정전협정 체결로 전투가 멈췄다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -9936,8 +9926,7 @@
       "answerIndex": 0,
       "explanation": "국민방위군 사건(1951)은 후방으로 이동하던 국민방위군 장정들에게 지급돼야 할 물자와 예산을 간부들이 횡령해 수많은 아사자·병사자가 발생한 참혹한 사건이다.",
       "relatedTopics": [
-        "korean-war",
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -16939,7 +16928,7 @@
       "answerIndex": 1,
       "explanation": "정전협정은 유엔군 사령관, 북한군 사령관, 중국인민지원군 사령관이 서명했고 이승만 정부는 정전에 반대해 서명하지 않았다.",
       "relatedTopics": [
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -16956,7 +16945,7 @@
       "answerIndex": 2,
       "explanation": "휴전 회담은 군사분계선과 포로 송환 문제 등을 둘러싼 대립으로 2년 넘게 이어졌다.",
       "relatedTopics": [
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -16973,7 +16962,7 @@
       "answerIndex": 3,
       "explanation": "1950년 10월 중국군이 참전하면서 국군과 유엔군은 다시 밀렸고, 1951년 1월 서울을 다시 내주었다(1·4후퇴).",
       "relatedTopics": [
-        "korean-war-jeongae"
+        "korean-war"
       ]
     },
     {
@@ -17332,6 +17321,142 @@
       "explanation": "1973년과 1979년 두 차례의 석유 파동은 한국 경제에 큰 타격을 주었고, 정부는 중동 건설 진출 등으로 이를 극복하려 했다.",
       "relatedTopics": [
         "junghwahak-pohang"
+      ]
+    },
+    {
+      "id": "q922",
+      "level": "기본",
+      "era": "신라",
+      "question": "한강 하류 지역을 차지하고 대가야를 정복했으며 여러 순수비를 세운 신라의 왕은?",
+      "choices": [
+        "법흥왕",
+        "진흥왕",
+        "지증왕",
+        "문무왕"
+      ],
+      "answerIndex": 1,
+      "explanation": "진흥왕은 한강 유역(553)과 대가야(562)를 차지하고 북한산비·창녕비·황초령비·마운령비 등 순수비를 세웠다.",
+      "relatedTopics": [
+        "jinheung-wang"
+      ]
+    },
+    {
+      "id": "q923",
+      "level": "심화",
+      "era": "신라",
+      "question": "진흥왕 순수비에 해당하지 않는 것은?",
+      "choices": [
+        "북한산비",
+        "창녕비",
+        "충주 고구려비",
+        "마운령비"
+      ],
+      "answerIndex": 2,
+      "explanation": "진흥왕 순수비는 북한산비·창녕비·황초령비·마운령비다. 충주 고구려비는 고구려가 세운 비석이다.",
+      "relatedTopics": [
+        "jinheung-wang"
+      ]
+    },
+    {
+      "id": "q924",
+      "level": "기본",
+      "era": "신라",
+      "question": "황룡사 9층 목탑(645)이 세워질 때의 신라 왕으로, 신라 최초의 여왕은?",
+      "choices": [
+        "진덕여왕",
+        "진성여왕",
+        "진평왕",
+        "선덕여왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "선덕여왕은 신라 최초의 여왕으로 분황사(634)와 황룡사 9층 목탑(645)을 세웠고, 첨성대도 이 무렵 세워진 것으로 본다.",
+      "relatedTopics": [
+        "seondeok-yeowang"
+      ]
+    },
+    {
+      "id": "q925",
+      "level": "심화",
+      "era": "신라",
+      "question": "당과의 동맹을 이끌어 삼국 통일의 기틀을 마련한 신라 최초의 진골 출신 왕은?",
+      "choices": [
+        "김춘추(태종 무열왕)",
+        "김유신",
+        "문무왕",
+        "신문왕"
+      ],
+      "answerIndex": 0,
+      "explanation": "김춘추는 648년 당과 군사 동맹을 맺었고, 654년 진골 출신으로 처음 왕위에 올랐다(태종 무열왕).",
+      "relatedTopics": [
+        "kim-chunchu"
+      ]
+    },
+    {
+      "id": "q926",
+      "level": "기본",
+      "era": "조선",
+      "question": "『성학십도』를 지어 선조에게 올리고 영남학파의 기초를 닦은 성리학자는?",
+      "choices": [
+        "이이",
+        "이황",
+        "조광조",
+        "송시열"
+      ],
+      "answerIndex": 1,
+      "explanation": "이황(퇴계)은 『성학십도』를 지어 올렸고 주리론으로 영남학파의 기초를 닦았다. 이이는 기호학파의 기초를 닦았다.",
+      "relatedTopics": [
+        "yi-hwang"
+      ]
+    },
+    {
+      "id": "q927",
+      "level": "기본",
+      "era": "조선",
+      "question": "『성학집요』·『격몽요결』을 저술하고 공물을 쌀로 걷자는 수미법을 건의한 기호학파의 학자는?",
+      "choices": [
+        "이황",
+        "정약용",
+        "이이",
+        "서경덕"
+      ],
+      "answerIndex": 2,
+      "explanation": "이이(율곡)는 『성학집요』·『격몽요결』을 저술하고 수미법을 건의했다.",
+      "relatedTopics": [
+        "yi-i"
+      ]
+    },
+    {
+      "id": "q928",
+      "level": "기본",
+      "era": "조선",
+      "question": "중종 때 현량과 실시와 위훈 삭제를 추진하다 기묘사화로 사사된 사림 인물은?",
+      "choices": [
+        "김종직",
+        "김일손",
+        "윤원형",
+        "조광조"
+      ],
+      "answerIndex": 3,
+      "explanation": "조광조는 현량과 실시, 소격서 폐지 주장, 위훈 삭제 등을 추진하다 1519년 기묘사화로 죽임을 당했다.",
+      "relatedTopics": [
+        "jo-gwang-jo"
+      ]
+    },
+    {
+      "id": "q929",
+      "level": "심화",
+      "era": "조선",
+      "question": "북한산비가 진흥왕 순수비임을 고증하고 추사체를 완성한 학자는?",
+      "choices": [
+        "김정희",
+        "정선",
+        "김홍도",
+        "정약용"
+      ],
+      "answerIndex": 0,
+      "explanation": "김정희는 금석학으로 북한산비가 진흥왕 순수비임을 밝혔고 추사체를 완성했으며 「세한도」를 그렸다.",
+      "relatedTopics": [
+        "kim-jeong-hui"
       ]
     }
   ]

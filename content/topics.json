@@ -3,7 +3,7 @@
     "title": "주제로 보기 (기전체 레이어)",
     "description": "왕 목록(편년체)과 별개로, 전쟁·사건·제도·경제·사회신분·군사제도·종교사상·과학기술·문화·예술건축·인물을 카테고리별로 모은 것. 각 항목은 관련된 왕 페이지로 바로 연결된다. 삼국시대~조선(개항기 이전) 범위는 11개 카테고리 전부 완결. 근현대(1876~) 배치는 '사건'→'전쟁'→'제도'→'경제'→'사회신분'→'군사제도'→'종교/사상'→'과학/기술'→'문화'→'예술/건축'→'인물'(16개, 유관순 재포함 포함)까지 전부 완료 — 11개 카테고리 근현대 배치 전부 완결.",
     "verifiedBy": "AI 초안, 잘 알려진 표준적 사실 위주 (2026-08-31). 사용자 검토 예정. 근현대 배치는 개항기~정부수립(1876~1948)을 기본 범위로 하되, 헌법 전문·국가기념일 지정 등으로 이견 없이 공식 인정된 이후 사실은 선별 포함(4·19혁명·5·16군사정변·유신체제·5·18민주화운동·6월 민주항쟁, 그리고 베트남전쟁 파병처럼 정치적 논쟁보다 사실 자체가 중요한 항목) — 5·16·유신·12·12군사반란처럼 평가가 갈리는 사안은 날짜·법적 사실관계만 담백하게 서술하고 정치적 평가는 배제함(12·12는 1997년 대법원이 군사반란으로 확정판결한 사실관계만 명시). 병인양요·신미양요는 이미 '전쟁' 카테고리(yangyo-1866-1871, 1866/1871)에 있어 중복 등록하지 않음. '봉오동전투와 청산리전투'는 애초 '사건'에 넣었으나, '전쟁은 외부세력과의 무력충돌' 기준에 맞게 '전쟁' 카테고리로 재배치함(콘텐츠는 그대로, 카테고리 필드만 수정). 안중근 의거는 '인물' 카테고리에서 다룰 예정(사건에서는 제외). 국채보상운동은 '경제' 카테고리에 포함됨. 독립신문은 처음엔 근현대 원칙에 따라 제외했었지만, '문화' 카테고리의 근현대 배치에서 '독립신문과 근대 언론의 발달'(한성순보~대한매일신보)로 다시 포함시킴. 갑오개혁은 동학농민운동~을미사변으로 이어지는 정치적 흐름 관점에서 '사건'에 포함했고, 그 구체적 제도 변화(신분제 폐지 등)는 향후 '제도'·'사회신분' 카테고리의 근현대 배치에서 별도로 더 다룰 수 있음(중복 아닌 深度 분담). 제주 4·3사건은 2003년 정부 진상조사·공식 사과, 2014년 국가기념일 지정 사실을 명시. 그 외 기존 항목: 예송논쟁은 '사건'과 '종교/사상'에, 대동여지도는 '종교/사상'과 '과학/기술'에, 팔만대장경은 '문화'와 '과학/기술'에 각각 다른 관점의 별도 항목으로 존재 — 의도된 것으로 중복 아님. 미술·건축 성격의 주제는 '예술/건축' 카테고리로 모음. 삼국의 군사제도(5부·5방·6부) 항목에서 신라 쪽은 '3성6부'가 아닌 '6부'로 정정해 서술함. 민정문서의 정확한 작성 연대는 학계에서도 이견이 있어 대략적 연도(750)로만 anchoring함.",
-    "count": 470
+    "count": 477
   },
   "topics": [
     {
@@ -783,16 +783,17 @@
     {
       "id": "korean-war",
       "category": "전쟁",
-      "title": "6·25전쟁",
+      "title": "6·25전쟁의 전개와 정전협정",
       "era": "현대",
       "yearStart": 1950,
       "yearEnd": 1953,
-      "oneLiner": "3년간 한반도를 초토화시킨 동족상잔의 전쟁 — 끝내 승자 없이 휴전선만 남긴 채 멈췄다.",
+      "oneLiner": "개전부터 낙동강 방어선, 인천상륙작전, 중국군 참전, 고지전, 정전협정까지 — 승자 없이 휴전선만 남긴 3년의 전쟁.",
       "keyFacts": [
-        "1950년 6월 25일 북한이 소련·중국의 지원 속에 38선을 넘어 남침하면서 전쟁이 시작돼, 국군은 낙동강 방어선까지 밀렸다.",
-        "유엔은 안전보장이사회 결의로 유엔군 파병을 결정했고, 인천상륙작전(1950.9, 맥아더)의 성공으로 전세를 뒤집어 압록강 유역까지 진격했다.",
-        "그러나 중국군이 대규모로 참전(1950.10)하면서 다시 밀려나 서울을 다시 빼앗기는 등(1·4후퇴) 전선이 요동쳤고, 이후 38선 부근에서 밀고 밀리는 공방이 계속됐다.",
-        "1953년 7월 27일 판문점에서 정전협정이 체결돼 전투는 멈췄지만 평화협정으로 이어지지 못했고, 지금까지도 휴전 상태가 이어지고 있다."
+        "1950년 6월 25일 북한이 남침해 사흘 만에 서울을 점령했고, 유엔 안전보장이사회가 군사 지원을 결의해 16개국이 유엔군으로 참전했다.",
+        "국군과 유엔군은 낙동강 방어선(다부동 전투 등)에서 버텼고, 1950년 9월 15일 인천상륙작전으로 전세를 뒤집어 서울을 되찾고(9.28) 압록강 방면으로 진격했다.",
+        "1950년 10월 중국군이 참전하자 흥남철수작전(12월)을 거쳐 1951년 1월 4일 서울을 다시 내주었다(1·4후퇴). 이후 38도선 일대에서 백마고지 전투 같은 고지전이 이어졌다.",
+        "1951년 7월 휴전회담이 시작됐으나 포로 송환 문제 등으로 길어졌고, 1953년 6월 이승만이 반공포로를 석방했다.",
+        "1953년 7월 27일 판문점에서 유엔군·북한군·중국군 사령관이 정전협정에 서명했고(한국은 서명하지 않았다), 이어 10월 한미상호방위조약이 체결됐다."
       ],
       "relatedKings": [],
       "importance": 3,
@@ -801,7 +802,12 @@
         "development": "1950년 6월 25일 북한이 소련·중국의 지원 속에 38선을 넘어 기습 남침하면서 전쟁이 시작됐고, 준비가 안 된 국군은 낙동강 방어선까지 밀려났다. 유엔이 안전보장이사회 결의로 유엔군 파병을 결정했고, 인천상륙작전(1950.9, 맥아더)의 성공으로 전세를 완전히 뒤집어 압록강 유역까지 진격했다.",
         "crisis": "그러나 중국군이 대규모로 참전(1950.10)하면서 전세가 다시 뒤집혀 서울을 재차 빼앗기는 등(1·4후퇴), 전선이 38선 부근에서 밀고 밀리는 치열한 공방으로 이어졌다.",
         "conclusion": "3년에 걸친 소모전 끝에 1953년 7월 27일 판문점에서 정전협정이 체결돼 전투는 멈췄지만, 평화협정으로는 이어지지 못한 채 지금까지도 휴전 상태가 계속되고 있다."
-      }
+      },
+      "relatedTopics": [
+        "hanmi-sangho-bangwi-jouyak",
+        "wonjo-gyeongje-sambaek",
+        "isungman-jeongbu"
+      ]
     },
     {
       "id": "vietnam-war-troops",
@@ -3138,6 +3144,10 @@
         {
           "dynasty": "silla",
           "order": 31
+        },
+        {
+          "dynasty": "silla",
+          "order": 51
         }
       ],
       "importance": 2
@@ -5168,7 +5178,10 @@
         }
       ],
       "relatedTopics": [
-        "samguk-yullyeong"
+        "samguk-yullyeong",
+        "joyongjo-gibonppyeodae",
+        "samguk-tongilsilla-segeum-buggwa",
+        "yeok-yiran-samguk"
       ],
       "importance": 2
     },
@@ -5192,7 +5205,8 @@
         }
       ],
       "relatedTopics": [
-        "tongilsilla-nogeup-reform"
+        "tongilsilla-nogeup-reform",
+        "gaenyeom-nogeup-sikeup"
       ],
       "importance": 2
     },
@@ -5225,7 +5239,8 @@
         }
       ],
       "relatedTopics": [
-        "silla-nogeup-sikeup"
+        "silla-nogeup-sikeup",
+        "gaenyeom-nogeup-sikeup"
       ],
       "importance": 3
     },
@@ -5353,7 +5368,9 @@
       ],
       "relatedTopics": [
         "goryeo-nongjang-gwonnong",
-        "joseon-jikjeonbeop"
+        "joseon-jikjeonbeop",
+        "joseon-gwajeonbeop-gaenyeom",
+        "joseon-gwajeonbeop-jose"
       ],
       "importance": 2
     },
@@ -5378,7 +5395,8 @@
       ],
       "relatedTopics": [
         "jindaebeop",
-        "goryeo-nongjang-gwonnong"
+        "goryeo-nongjang-gwonnong",
+        "hwangok-gaenyeom"
       ],
       "importance": 2
     },
@@ -5406,7 +5424,9 @@
         }
       ],
       "relatedTopics": [
-        "daedongbeop"
+        "daedongbeop",
+        "joseon-gongbeop-1444",
+        "joseon-gongnab-gongan-banggnab"
       ],
       "importance": 3
     },
@@ -5458,7 +5478,8 @@
         }
       ],
       "relatedTopics": [
-        "land-system"
+        "land-system",
+        "jikjeon-gwansu-jihyo"
       ],
       "importance": 2
     },
@@ -5488,7 +5509,8 @@
       "relatedTopics": [
         "joseon-gongbeop-bangnap",
         "joseon-yeongjeongbeop",
-        "joseon-gyunyeokbeop"
+        "joseon-gyunyeokbeop",
+        "daedongbeop-gaenyeom"
       ],
       "importance": 2
     },
@@ -5513,7 +5535,8 @@
       ],
       "relatedTopics": [
         "daedongbeop",
-        "joseon-gyunyeokbeop"
+        "joseon-gyunyeokbeop",
+        "yeongjeongbeop-gaenyeom"
       ],
       "importance": 3
     },
@@ -5538,7 +5561,9 @@
       ],
       "relatedTopics": [
         "daedongbeop",
-        "joseon-yeongjeongbeop"
+        "joseon-yeongjeongbeop",
+        "gyunyeokbeop-gaenyeom",
+        "gyunyeokbeop-gyeoljak"
       ],
       "importance": 3
     },
@@ -5579,7 +5604,20 @@
         "노동력이 절약되면서 한 농가가 훨씬 넓은 땅을 경작하는 광작이 가능해져, 일부 농민은 부농으로 성장했다.",
         "반면 땅을 잃고 소작조차 구하지 못한 농민들은 도시나 광산으로 흘러들어 임노동자가 되는 등, 농촌 사회의 빈부 격차가 커지는 계기가 됐다."
       ],
-      "relatedKings": [],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 19
+        },
+        {
+          "dynasty": "joseon",
+          "order": 21
+        },
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
       "importance": 2
     },
     {
@@ -5595,7 +5633,20 @@
         "시전 상인의 독점을 벗어나 자유롭게 장사한 사상(개성의 송상, 의주의 만상, 동래의 내상 등)이 전국·국제 무역까지 활발히 벌였다.",
         "15세기 후반 등장한 장시(정기시장)는 18세기 무렵 전국에 1000곳 안팎으로 늘어나며 지방 상업의 거점이 됐다."
       ],
-      "relatedKings": [],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 19
+        },
+        {
+          "dynasty": "joseon",
+          "order": 21
+        },
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
       "relatedTopics": [
         "daedongbeop",
         "joseon-sijeon-yugyukjeon",
@@ -5773,7 +5824,9 @@
       ],
       "relatedKings": [],
       "relatedTopics": [
-        "joseon-chongdokbu-mudan"
+        "joseon-chongdokbu-mudan",
+        "toji-josa-baekseong",
+        "ilje-jise-jeungjing"
       ],
       "importance": 3
     },
@@ -5846,7 +5899,10 @@
         "이 개혁으로 오랫동안 이어져 온 지주-소작 관계가 사실상 해체되고 자영농 중심의 농촌 사회가 자리 잡았으며, 북한이 이미 실시한 무상몰수·무상분배식 토지개혁(1946)에 대응하는 성격도 있었다."
       ],
       "relatedKings": [],
-      "importance": 3
+      "importance": 3,
+      "relatedTopics": [
+        "nongji-gaehyeok-nae-ttang"
+      ]
     },
     {
       "id": "wonjo-gyeongje-sambaek",
@@ -6715,7 +6771,9 @@
       ],
       "relatedTopics": [
         "joseon-gyunyeokbeop",
-        "jingwan-jeseungbangnyak"
+        "jingwan-jeseungbangnyak",
+        "gunjeoksupoje-gaenyeom",
+        "daerip-banggunsupo"
       ],
       "importance": 3
     },
@@ -8054,7 +8112,8 @@
       ],
       "relatedTopics": [
         "silla-nogeup-sikeup",
-        "tongilsilla-nogeup-jedo-baekseong"
+        "tongilsilla-nogeup-jedo-baekseong",
+        "tongilsilla-nogeup-reform"
       ],
       "importance": 2
     },
@@ -8200,7 +8259,8 @@
       ],
       "relatedTopics": [
         "land-system",
-        "wihwado-hoegun"
+        "wihwado-hoegun",
+        "joseon-gwajeonbeop-jose"
       ],
       "importance": 3
     },
@@ -8281,7 +8341,8 @@
       "relatedKings": [],
       "relatedTopics": [
         "toji-josa-saeop",
-        "joseon-chongdokbu-mudan"
+        "joseon-chongdokbu-mudan",
+        "ilje-jise-jeungjing"
       ],
       "importance": 3
     },
@@ -8335,7 +8396,9 @@
         }
       ],
       "relatedTopics": [
-        "samguk-jo-yong-jo"
+        "samguk-jo-yong-jo",
+        "joyongjo-gibonppyeodae",
+        "samguk-tongilsilla-segeum-buggwa"
       ],
       "importance": 2
     },
@@ -8417,7 +8480,8 @@
       ],
       "relatedTopics": [
         "gunjeoksupoje-gaenyeom",
-        "jingwan-jeseungbangnyak"
+        "jingwan-jeseungbangnyak",
+        "gunjeoksupoje"
       ],
       "importance": 2
     },
@@ -8473,7 +8537,8 @@
       ],
       "relatedTopics": [
         "joseon-gyunyeokbeop",
-        "gunjeoksupoje-gaenyeom"
+        "gunjeoksupoje-gaenyeom",
+        "gyunyeokbeop-gyeoljak"
       ],
       "importance": 3
     },
@@ -8534,7 +8599,8 @@
       ],
       "relatedTopics": [
         "samguk-jo-yong-jo",
-        "yeok-yiran-samguk"
+        "yeok-yiran-samguk",
+        "samguk-tongilsilla-segeum-buggwa"
       ],
       "importance": 3
     },
@@ -8548,7 +8614,7 @@
       "oneLiner": "개인 재산이 아니라 '집(호)'을 등급으로 나눠 세금을 매겼다 — 부자 동네 가난한 동네가 아니라, 한 집 한 집의 재산과 사람 수를 따진 것이다.",
       "keyFacts": [
         "삼국~통일신라는 사람 개개인이 아니라 '호(戶, 집)' 단위로 세금을 매겼다. 그 집에 사람이 몇 명인지, 소·말은 몇 마리인지, 뽕나무·잣나무 같은 재산 나무는 몇 그루인지까지 따져 등급(호등)을 매기고, 그 등급에 따라 곡물세·특산물·노동력 부담을 차등 부과했다.",
-        "이런 세밀한 조사 실태는 신라 민정문서(8세기, 신라 촌락문서)에 그대로 남아있다 — 서원경(청주) 부근 4개 촌락의 인구·토지·가축 수까지 3년마다 기록해뒀을 정도로, 국가가 백성의 살림살이를 촘촘히 파악하고 있었다.",
+        "이런 세밀한 조사 실태는 신라 민정문서(신라 촌락문서, 작성 연대는 695·755·815년설이 있다)에 그대로 남아있다 — 서원경(청주) 부근 4개 촌락의 인구·토지·가축 수까지 3년마다 기록해뒀을 정도로, 국가가 백성의 살림살이를 촘촘히 파악하고 있었다.",
         "백성 입장에서 이는 양날의 검이었다 — 형편에 따라 차등 부과한다는 점에서는 무작정 똑같이 걷는 것보다 합리적이었지만, 동시에 국가가 개인의 재산까지 낱낱이 파악해 세금을 최대한 빠짐없이 걷으려 했다는 뜻이기도 하다.",
         "통일신라 후기로 갈수록 귀족의 녹읍 부활과 맞물려, 국가가 정한 세율과 별개로 귀족이 별도로 부담을 지우는 이중 부담 구조가 심해졌고, 이는 결국 원종·애노의 난 같은 농민 봉기로 이어졌다."
       ],
@@ -8560,7 +8626,10 @@
       ],
       "relatedTopics": [
         "minjeongmunseo",
-        "wonjong-aeno-rebellion"
+        "wonjong-aeno-rebellion",
+        "joyongjo-gibonppyeodae",
+        "yeok-yiran-samguk",
+        "samguk-jo-yong-jo"
       ],
       "importance": 2
     },
@@ -8690,7 +8759,8 @@
       ],
       "relatedTopics": [
         "joseon-gwajeonbeop-gaenyeom",
-        "joseon-gongbeop-1444"
+        "joseon-gongbeop-1444",
+        "land-system"
       ],
       "importance": 2
     },
@@ -8716,7 +8786,8 @@
       ],
       "relatedTopics": [
         "joseon-gongbeop-bangnap",
-        "joseon-gwajeonbeop-jose"
+        "joseon-gwajeonbeop-jose",
+        "joseon-gongnab-gongan-banggnab"
       ],
       "importance": 3
     },
@@ -8746,7 +8817,9 @@
       ],
       "relatedTopics": [
         "goryeo-gongnab-banggnab",
-        "daedongbeop-gaenyeom"
+        "daedongbeop-gaenyeom",
+        "joseon-gongbeop-bangnap",
+        "joseon-gongbeop-1444"
       ],
       "importance": 3
     },
@@ -8828,7 +8901,8 @@
       ],
       "relatedTopics": [
         "gyunyeokbeop-gaenyeom",
-        "yeongjeongbeop-gaenyeom"
+        "yeongjeongbeop-gaenyeom",
+        "joseon-gyunyeokbeop"
       ],
       "importance": 3
     },
@@ -8881,7 +8955,8 @@
       ],
       "relatedTopics": [
         "jindaebeop",
-        "samjeong-munran"
+        "samjeong-munran",
+        "joseon-joun-sachang-hwangok"
       ],
       "importance": 3
     },
@@ -9112,7 +9187,17 @@
         "geumgwangaya-surrender",
         "daegaya-fall"
       ],
-      "importance": 2
+      "importance": 2,
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        },
+        {
+          "dynasty": "daegaya",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "gaya-iron-trade",
@@ -9131,7 +9216,13 @@
         "gaya-armor",
         "gaya-federation-system"
       ],
-      "importance": 2
+      "importance": 2,
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "gaya-armor",
@@ -9149,7 +9240,17 @@
       "relatedTopics": [
         "gaya-iron-trade"
       ],
-      "importance": 1
+      "importance": 1,
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        },
+        {
+          "dynasty": "daegaya",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "gaya-tumuli",
@@ -9168,7 +9269,17 @@
         "gimsuro-wang",
         "gaya-armor"
       ],
-      "importance": 2
+      "importance": 2,
+      "relatedKings": [
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        },
+        {
+          "dynasty": "daegaya",
+          "order": 1
+        }
+      ]
     },
     {
       "id": "geunchogo-wang",
@@ -10045,7 +10156,16 @@
         "이승휴의 『제왕운기』(1287)는 중국과 우리 역사를 시로 읊은 역사서로, 단군부터 고려까지 서술했고 발해를 우리 역사에 포함했다.",
         "삼국유사(1281년경)와 함께 단군을 우리 민족의 시작으로 보는 인식을 보여 준다."
       ],
-      "relatedKings": [],
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 19
+        },
+        {
+          "dynasty": "goryeo",
+          "order": 25
+        }
+      ],
       "relatedTopics": [
         "samgukyusa",
         "samguksagi"
@@ -11563,29 +11683,6 @@
       "importance": 3
     },
     {
-      "id": "korean-war-jeongae",
-      "category": "전쟁",
-      "title": "6·25전쟁의 전개와 정전협정",
-      "era": "현대",
-      "yearStart": 1950,
-      "yearEnd": 1953,
-      "oneLiner": "개전부터 낙동강 방어선, 인천상륙작전, 중국군 참전, 고지전, 정전협정까지 전쟁의 흐름.",
-      "keyFacts": [
-        "1950년 6월 25일 북한이 남침해 사흘 만에 서울을 점령했고, 유엔 안전보장이사회가 군사 지원을 결의해 16개국이 유엔군으로 참전했다.",
-        "국군과 유엔군은 낙동강 방어선(다부동 전투 등)에서 버텼고, 1950년 9월 15일 인천상륙작전으로 전세를 뒤집어 서울을 되찾고(9.28) 압록강 방면으로 진격했다.",
-        "1950년 10월 중국군이 참전하자 흥남철수작전(12월)을 거쳐 1951년 1월 4일 서울을 다시 내주었다(1·4후퇴). 이후 38도선 일대에서 백마고지 전투 같은 고지전이 이어졌다.",
-        "1951년 7월 휴전회담이 시작됐으나 포로 송환 문제 등으로 길어졌고, 1953년 6월 이승만이 반공포로를 석방했다.",
-        "1953년 7월 27일 판문점에서 유엔군·북한군·중국군 사령관이 정전협정에 서명했고(한국은 서명하지 않았다), 이어 10월 한미상호방위조약이 체결됐다."
-      ],
-      "relatedTopics": [
-        "korean-war",
-        "hanmi-sangho-bangwi-jouyak",
-        "wonjo-gyeongje-sambaek",
-        "isungman-jeongbu"
-      ],
-      "importance": 3
-    },
-    {
       "id": "isungman-jeongbu",
       "category": "사건",
       "title": "이승만 정부의 정치 — 개헌에서 3·15부정선거까지",
@@ -11647,7 +11744,7 @@
       "relatedTopics": [
         "kim-daejung-jeongbu",
         "noh-taewoo-bukbang",
-        "korean-war-jeongae"
+        "korean-war"
       ],
       "importance": 3
     },
@@ -11914,6 +12011,234 @@
         "kim-daejung-jeongbu",
         "nambuk-gwangye-jeongae",
         "imf-crisis"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "jinheung-wang",
+      "category": "인물",
+      "title": "진흥왕",
+      "era": "신라",
+      "yearStart": 534,
+      "yearEnd": 576,
+      "oneLiner": "한강 유역을 차지하고 대가야를 정복해 신라의 영토를 크게 넓힌 6세기의 정복 군주.",
+      "keyFacts": [
+        "7세 어린 나이에 즉위해 처음에는 왕태후가 섭정했다.",
+        "거칠부에게 『국사』를 편찬하게 했고(545), 화랑도를 국가 조직으로 정비했다.",
+        "553년 한강 하류 지역을 차지했고(관산성 전투는 554), 562년 대가야를 정복했다.",
+        "새로 넓힌 땅을 돌아보고 북한산비·창녕비·황초령비·마운령비 등 순수비를 세웠다.",
+        "황룡사를 짓는 등 불교를 크게 진흥했다."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "han-river-contest",
+        "daegaya-fall",
+        "hwarangdo",
+        "kim-jeong-hui"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "seondeok-yeowang",
+      "category": "인물",
+      "title": "선덕여왕",
+      "era": "신라",
+      "yearStart": 599,
+      "yearEnd": 647,
+      "oneLiner": "신라 최초의 여왕으로, 백제의 공격과 내부 반란 속에서 당과의 외교를 강화한 왕.",
+      "keyFacts": [
+        "632년 신라 최초의 여왕으로 즉위했다(성골 출신).",
+        "분황사(634)를 세웠고, 645년 자장의 건의로 황룡사 9층 목탑을 세웠다. 첨성대도 이 시기에 세워졌다고 본다.",
+        "642년 백제가 대야성을 함락하자 김춘추가 고구려에 도움을 청했으나 실패하고, 이후 당과의 외교를 강화했다.",
+        "647년 상대등 비담이 '여왕은 나라를 다스릴 수 없다'며 난을 일으켰다(비담의 난)."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 27
+        }
+      ],
+      "relatedTopics": [
+        "bidam-rebellion",
+        "cheomseongdae",
+        "kim-chunchu"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "kim-chunchu",
+      "category": "인물",
+      "title": "김춘추(태종 무열왕)",
+      "era": "신라",
+      "yearStart": 604,
+      "yearEnd": 661,
+      "oneLiner": "당과의 동맹을 이끌어 삼국 통일의 기틀을 마련한 신라 최초의 진골 출신 왕.",
+      "keyFacts": [
+        "642년 대야성이 함락된 뒤 고구려에 도움을 청했으나 실패했고, 648년 당에 가서 군사 동맹을 맺었다.",
+        "654년 진덕여왕이 죽자 진골 출신으로 처음 왕위에 올랐다(태종 무열왕).",
+        "660년 나당 연합군이 백제를 멸망시켰다.",
+        "661년 세상을 떠나 아들 문무왕이 뒤를 이었다."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 29
+        }
+      ],
+      "relatedTopics": [
+        "silla-unification-process",
+        "seondeok-yeowang"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "yi-hwang",
+      "category": "인물",
+      "title": "이황",
+      "era": "조선",
+      "yearStart": 1501,
+      "yearEnd": 1570,
+      "oneLiner": "이(理)를 중시하는 주리론을 세워 영남학파의 기초를 닦은 조선의 대표적 성리학자.",
+      "keyFacts": [
+        "호는 퇴계이며, 이(理)가 기(氣)를 이끈다는 이기호발설과 주리론을 내세웠다.",
+        "기대승과 8년에 걸쳐 사단칠정 논쟁(1559~1566)을 벌였다.",
+        "1568년 어린 선조에게 『성학십도』를 지어 올렸고, 1550년 백운동서원의 사액을 건의했다.",
+        "그의 학풍은 영남학파로 이어져 훗날 남인의 사상적 기반이 됐다. 제자들이 도산서원(1574)을 세웠다."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 13
+        },
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "seongrihak-yiron",
+        "seowon-hyangyak",
+        "yi-i"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "yi-i",
+      "category": "인물",
+      "title": "이이",
+      "era": "조선",
+      "yearStart": 1536,
+      "yearEnd": 1584,
+      "oneLiner": "기(氣)를 강조하는 주기론을 세워 기호학파의 기초를 닦고 현실 개혁을 주장한 학자.",
+      "keyFacts": [
+        "호는 율곡이며, 신사임당의 아들이다. 과거에서 아홉 번 장원급제했다고 전해진다.",
+        "『성학집요』(1575)와 『격몽요결』(1577)을 저술했고, 공물을 쌀로 걷자는 수미법을 건의(1569)했다.",
+        "그의 학풍은 기호학파로 이어져 훗날 서인의 사상적 기반이 됐다.",
+        "일본의 침입에 대비해 군사 10만을 길러야 한다는 10만 양병설을 주장했다고 전해진다(사료상 논란이 있다)."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 13
+        },
+        {
+          "dynasty": "joseon",
+          "order": 14
+        }
+      ],
+      "relatedTopics": [
+        "seongrihak-yiron",
+        "sinsaimdang",
+        "yi-hwang",
+        "joseon-gongbeop-bangnap"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "jo-gwang-jo",
+      "category": "인물",
+      "title": "조광조",
+      "era": "조선",
+      "yearStart": 1482,
+      "yearEnd": 1519,
+      "oneLiner": "중종 때 사림을 이끌며 급진적인 개혁 정치를 펴다 기묘사화로 죽임을 당한 인물.",
+      "keyFacts": [
+        "중종의 신임을 받아 유교 정치와 도덕 정치를 내세웠다.",
+        "인재를 천거로 뽑는 현량과를 실시하고 도교 기관인 소격서의 폐지를 주장했다.",
+        "향약 보급을 시도했고, 중종반정 공신 가운데 지나치게 공을 인정받은 사람들의 공훈을 삭제하려(위훈 삭제) 했다.",
+        "훈구파의 반격으로 1519년 기묘사화가 일어나 사사됐다."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 11
+        }
+      ],
+      "relatedTopics": [
+        "joseon-sahwa",
+        "hungu-sarim",
+        "seowon-hyangyak"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "bak-ji-won",
+      "category": "인물",
+      "title": "박지원",
+      "era": "조선 후기",
+      "yearStart": 1737,
+      "yearEnd": 1805,
+      "oneLiner": "청의 문물을 배우자는 북학을 대표하며 풍자 소설로 양반 사회를 비판한 실학자.",
+      "keyFacts": [
+        "호는 연암이며, 1780년 청에 다녀온 경험을 『열하일기』에 담았다.",
+        "수레·벽돌 등 청의 기술을 받아들여 생활을 이롭게 하자는 이용후생을 강조했다.",
+        "『양반전』·『허생전』·『호질』 등 한문소설로 양반의 허위의식을 풍자했다."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 22
+        }
+      ],
+      "relatedTopics": [
+        "bukbeol-bukhak",
+        "silhak-rise",
+        "joseon-munhak"
+      ],
+      "importance": 3
+    },
+    {
+      "id": "kim-jeong-hui",
+      "category": "인물",
+      "title": "김정희",
+      "era": "조선 후기",
+      "yearStart": 1786,
+      "yearEnd": 1856,
+      "oneLiner": "청의 고증학과 금석학을 받아들여 추사체를 완성하고 「세한도」를 남긴 학자이자 서예가.",
+      "keyFacts": [
+        "호는 추사이며, 청의 고증학과 금석학을 배워 학문에 접목했다.",
+        "북한산비가 무학대사의 비가 아니라 진흥왕 순수비임을 고증했다.",
+        "개성 있는 서체인 추사체를 완성했다.",
+        "헌종 때 제주도에 유배(1840~1848)되어 「세한도」(1844)를 그렸다."
+      ],
+      "relatedKings": [
+        {
+          "dynasty": "joseon",
+          "order": 23
+        },
+        {
+          "dynasty": "joseon",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "joseon-gukhak",
+        "jinheung-wang"
       ],
       "importance": 3
     }
