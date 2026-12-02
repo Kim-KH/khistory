@@ -3,7 +3,7 @@
     "title": "문제 은행 (한국사능력검정시험 대비)",
     "description": "실제 기출문제를 그대로 복제하지 않고, 한능검 출제 유형과 난이도를 반영해 새로 제작한 예상문제입니다. 정답 해설에 오답 이유까지 포함합니다.",
     "verifiedBy": "AI 작성, 앱 내 이미 검증된 왕조/주제 콘텐츠의 사실관계를 그대로 기반으로 제작 (2026-09-01).",
-    "count": 742,
+    "count": 774,
     "factCheck": {
       "method": "WebSearch 기반 agent 배치 검증 (fork 3개 + wave1 fork 7개 + 자율 확장 22개 배치, 686개 전수)",
       "verifiedCount": 686,
@@ -33,7 +33,7 @@
     },
     "supplement": {
       "date": "2026-12-02",
-      "count": 56,
+      "count": 88,
       "note": "삼국·가야 점검에서 추가한 문항. 기존 factCheck 전수 검증 대상에는 포함되지 않았고, 작성자 지식과 부분적 웹 검색으로 확인함."
     }
   },
@@ -9981,16 +9981,16 @@
     {
       "id": "q578",
       "level": "심화",
-      "era": "고려",
-      "question": "고려 시대 공납을 대신 내주고 그 대가로 원래 값의 몇 배를 백성에게 뜯어간 폐단을 가리키는 것은?",
+      "era": "조선",
+      "question": "조선 시대 공납에서, 백성이 직접 마련하기 어려운 공물을 상인이 대신 바치고 그 대가를 원래 값의 몇 배로 백성에게 청구한 폐단은?",
       "choices": [
         "방납",
-        "전시과",
-        "공음전",
-        "녹읍"
+        "대동법",
+        "균역법",
+        "환곡"
       ],
       "answerIndex": 0,
-      "explanation": "방납은 백성이 직접 마련하기 어려운 공물을 상인이 대신 사서 바치고 그 대가를 청구하는 것으로, 실제 물건값보다 훨씬 비싸게 요구하는 폐단이 성행해 고려에서 조선까지 백성을 오랫동안 괴롭혔다.",
+      "explanation": "방납은 공물을 대신 바치고 비싼 대가를 청구한 폐단으로 조선 중기에 크게 성행했으며, 대동법 시행(1608~)으로 개혁되었다.",
       "relatedTopics": [
         "goryeo-gongnab-banggnab"
       ]
@@ -13385,6 +13385,715 @@
       ],
       "relatedTopics": [
         "hyangga-goryeogayo"
+      ]
+    },
+    {
+      "id": "q744",
+      "level": "기본",
+      "era": "고려",
+      "question": "호족의 자제를 개경에 머물게 해 호족을 견제한 태조의 제도는?",
+      "choices": [
+        "사심관 제도",
+        "노비안검법",
+        "기인 제도",
+        "음서제"
+      ],
+      "answerIndex": 2,
+      "explanation": "기인 제도는 호족의 자제를 개경에 머물게 해 호족을 견제하고 통제하는 제도였다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "taejo-hojok-policy"
+      ]
+    },
+    {
+      "id": "q745",
+      "level": "기본",
+      "era": "고려",
+      "question": "중앙 관리를 출신 지방의 책임자로 삼아 그 지방을 통제하고 연대 책임을 지게 한 태조의 제도는?",
+      "choices": [
+        "기인 제도",
+        "과거제",
+        "전시과",
+        "사심관 제도"
+      ],
+      "answerIndex": 3,
+      "explanation": "사심관 제도는 중앙 관리를 출신 지방의 사심관으로 삼아 호족을 통제한 제도로, 신라 경순왕이 경주의 사심관이 된 것이 시초로 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "taejo-hojok-policy"
+      ]
+    },
+    {
+      "id": "q746",
+      "level": "심화",
+      "era": "고려",
+      "question": "태조가 서경(평양)을 중시하며 북쪽으로 영토를 넓히려 한 정책은?",
+      "choices": [
+        "북진 정책",
+        "사대 정책",
+        "쇄국 정책",
+        "문벌 정책"
+      ],
+      "answerIndex": 0,
+      "explanation": "태조는 고구려 계승을 내세워 국호를 고려라 하고 서경을 중시하며 북진 정책을 폈다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "taejo-hojok-policy"
+      ]
+    },
+    {
+      "id": "q747",
+      "level": "기본",
+      "era": "고려",
+      "question": "태조 왕건이 후대 왕들에게 불교 숭상, 서경 중시, 거란 경계 등을 당부한 글은?",
+      "choices": [
+        "시무 28조",
+        "훈요 10조",
+        "봉사 10조",
+        "시무 10조"
+      ],
+      "answerIndex": 1,
+      "explanation": "훈요 10조는 태조가 남긴 유훈이고, 시무 28조는 성종 때 최승로가 올린 글이다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "taejo-hojok-policy"
+      ]
+    },
+    {
+      "id": "q748",
+      "level": "기본",
+      "era": "고려",
+      "question": "982년 성종에게 시무 28조를 올려 유교 정치 이념의 도입을 건의한 인물은?",
+      "choices": [
+        "서희",
+        "강감찬",
+        "최승로",
+        "윤관"
+      ],
+      "answerIndex": 2,
+      "explanation": "최승로는 성종에게 시무 28조를 올려 유교 정치 이념에 따른 통치 체제 정비를 건의했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 6
+        }
+      ],
+      "relatedTopics": [
+        "seongjong-reform"
+      ]
+    },
+    {
+      "id": "q749",
+      "level": "심화",
+      "era": "고려",
+      "question": "성종이 992년 설립한 고려의 최고 교육기관은?",
+      "choices": [
+        "성균관",
+        "태학",
+        "주자감",
+        "국자감"
+      ],
+      "answerIndex": 3,
+      "explanation": "성종은 국자감을 세워 유학 교육을 장려했다. 태학은 고구려, 주자감은 발해, 성균관은 고려 말·조선의 교육기관이다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 6
+        }
+      ],
+      "relatedTopics": [
+        "seongjong-reform"
+      ]
+    },
+    {
+      "id": "q750",
+      "level": "기본",
+      "era": "고려",
+      "question": "고려 문벌귀족 가문과 대표 인물을 옳게 짝지은 것은?",
+      "choices": [
+        "경원 이씨 - 이자겸",
+        "해주 최씨 - 김부식",
+        "경주 김씨 - 최충",
+        "파평 윤씨 - 이자겸"
+      ],
+      "answerIndex": 0,
+      "explanation": "경원 이씨의 이자겸, 경주 김씨의 김부식, 해주 최씨의 최충, 파평 윤씨의 윤관이 대표적이다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 17
+        }
+      ],
+      "relatedTopics": [
+        "mungbeol-gwijok"
+      ]
+    },
+    {
+      "id": "q751",
+      "level": "심화",
+      "era": "고려",
+      "question": "고려 문벌귀족이 대대로 세력을 유지한 방법으로 옳은 것은?",
+      "choices": [
+        "과거제를 없앴다",
+        "음서와 공음전, 왕실과의 혼인",
+        "노비 해방을 추진했다",
+        "군사 쿠데타를 일으켰다"
+      ],
+      "answerIndex": 1,
+      "explanation": "문벌귀족은 음서와 공음전 같은 특권과 왕실과의 혼인으로 지위를 대물림했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 11
+        }
+      ],
+      "relatedTopics": [
+        "mungbeol-gwijok"
+      ]
+    },
+    {
+      "id": "q752",
+      "level": "심화",
+      "era": "고려",
+      "question": "경대승이 처음 만들고 최충헌이 확대한 무신정권의 사병 기구는?",
+      "choices": [
+        "정방",
+        "서방",
+        "도방",
+        "삼별초"
+      ],
+      "answerIndex": 2,
+      "explanation": "도방은 무신 집권자의 신변을 경호하고 권력을 뒷받침한 사병 기구였다. 정방은 인사, 서방은 문신 포섭 기구다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 20
+        }
+      ],
+      "relatedTopics": [
+        "choi-regime-organs"
+      ]
+    },
+    {
+      "id": "q753",
+      "level": "심화",
+      "era": "고려",
+      "question": "최우가 만든 야별초에서 비롯되어 최씨 정권을 뒷받침하다 몽골에 맞선 부대는?",
+      "choices": [
+        "별무반",
+        "광군",
+        "2군 6위",
+        "삼별초"
+      ],
+      "answerIndex": 3,
+      "explanation": "삼별초는 야별초가 좌별초·우별초로 나뉘고 신의군이 더해져 만들어졌다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 23
+        }
+      ],
+      "relatedTopics": [
+        "choi-regime-organs",
+        "sambyeolcho"
+      ]
+    },
+    {
+      "id": "q754",
+      "level": "기본",
+      "era": "고려",
+      "question": "1176년 공주 명학소에서 일어난 농민 봉기는?",
+      "choices": [
+        "망이·망소이의 난",
+        "만적의 난",
+        "김사미·효심의 난",
+        "조위총의 난"
+      ],
+      "answerIndex": 0,
+      "explanation": "망이·망소이의 난은 소(所) 주민에 대한 차별과 수탈에 맞서 일어났다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "nongmin-bonggi"
+      ]
+    },
+    {
+      "id": "q755",
+      "level": "심화",
+      "era": "고려",
+      "question": "망이·망소이의 난이 일어난 배경으로 옳은 것은?",
+      "choices": [
+        "거란의 침입",
+        "소(所) 주민에 대한 차별과 과중한 부담",
+        "몽골의 일본 원정 요구",
+        "과거제의 폐지"
+      ],
+      "answerIndex": 1,
+      "explanation": "명학소 주민들은 일반 군현민보다 무거운 부담과 차별을 받았고 이에 봉기했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "nongmin-bonggi",
+        "hyang-so-bugok"
+      ]
+    },
+    {
+      "id": "q756",
+      "level": "심화",
+      "era": "고려",
+      "question": "1193년 경상도 운문·초전에서 일어난 농민 봉기는?",
+      "choices": [
+        "망이·망소이의 난",
+        "만적의 난",
+        "김사미·효심의 난",
+        "이자겸의 난"
+      ],
+      "answerIndex": 2,
+      "explanation": "김사미와 효심은 무신집권기 경상도에서 봉기를 일으켰다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "nongmin-bonggi"
+      ]
+    },
+    {
+      "id": "q757",
+      "level": "기본",
+      "era": "고려",
+      "question": "원 간섭기에 일본 원정을 위해 설치됐다가 내정 간섭 기구로 남은 기구는?",
+      "choices": [
+        "도평의사사",
+        "교정도감",
+        "화통도감",
+        "정동행성"
+      ],
+      "answerIndex": 3,
+      "explanation": "정동행성은 1280년 일본 원정을 위해 설치됐고 이후 원이 고려를 간섭하는 기구로 남았다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 25
+        }
+      ],
+      "relatedTopics": [
+        "won-gansup-era"
+      ]
+    },
+    {
+      "id": "q758",
+      "level": "심화",
+      "era": "고려",
+      "question": "원이 철령 이북 화주 일대에 두었다가 공민왕 때 되찾은 기구는?",
+      "choices": [
+        "쌍성총관부",
+        "동녕부",
+        "탐라총관부",
+        "안동도호부"
+      ],
+      "answerIndex": 0,
+      "explanation": "원이 설치한 쌍성총관부는 1356년 공민왕의 반원 정책으로 수복되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 33
+        }
+      ],
+      "relatedTopics": [
+        "won-gansup-era",
+        "gongminwang"
+      ]
+    },
+    {
+      "id": "q759",
+      "level": "기본",
+      "era": "고려",
+      "question": "원 간섭기에 고려가 원에 바쳐야 했던 여성을 가리키는 말은?",
+      "choices": [
+        "화척",
+        "공녀",
+        "부곡",
+        "향도"
+      ],
+      "answerIndex": 1,
+      "explanation": "원 간섭기에는 공녀와 환관 등을 원에 바쳐야 하는 부담이 있었다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 25
+        }
+      ],
+      "relatedTopics": [
+        "won-gansup-era"
+      ]
+    },
+    {
+      "id": "q760",
+      "level": "심화",
+      "era": "고려",
+      "question": "원 간섭기 고려 왕실에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "왕이 스스로 황제를 칭했다",
+        "원 황제가 고려 왕위를 세습했다",
+        "왕이 원 공주와 혼인했고 왕호에 충(忠)이 붙었다",
+        "왕호에 조·종을 그대로 썼다"
+      ],
+      "answerIndex": 2,
+      "explanation": "충렬왕부터 왕이 원 공주와 혼인하고 왕호에 충(忠)이 붙으며 고려는 부마국이 되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 25
+        }
+      ],
+      "relatedTopics": [
+        "won-gansup-era"
+      ]
+    },
+    {
+      "id": "q761",
+      "level": "기본",
+      "era": "고려",
+      "question": "권문세족에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "과거로만 관직에 나갔다",
+        "성리학을 받아들여 불교를 비판했다",
+        "무신정변을 일으켰다",
+        "원 간섭기에 친원 세력으로 성장해 대농장을 늘렸다"
+      ],
+      "answerIndex": 3,
+      "explanation": "권문세족은 원과 가까운 세력으로 도평의사사를 장악하고 대농장을 늘렸다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 33
+        }
+      ],
+      "relatedTopics": [
+        "gwonmun-sinjin"
+      ]
+    },
+    {
+      "id": "q762",
+      "level": "심화",
+      "era": "고려",
+      "question": "신진사대부에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "지방 중소지주·향리 출신으로 과거로 진출하고 성리학을 받아들였다",
+        "대농장을 소유한 친원 세력이었다",
+        "음서로만 관직에 나갔다",
+        "불교계를 이끈 지배층이었다"
+      ],
+      "answerIndex": 0,
+      "explanation": "신진사대부는 성리학을 수용해 개혁을 주장했고, 일부는 조선 건국을 주도했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 33
+        }
+      ],
+      "relatedTopics": [
+        "gwonmun-sinjin"
+      ]
+    },
+    {
+      "id": "q763",
+      "level": "심화",
+      "era": "고려",
+      "question": "공민왕이 1356년 단행한 반원 정책으로 옳은 것은?",
+      "choices": [
+        "도평의사사를 새로 설치했다",
+        "기철 등 친원 세력을 숙청하고 정동행성 이문소를 폐지했다",
+        "일본 원정에 군사를 보냈다",
+        "정방을 설치했다"
+      ],
+      "answerIndex": 1,
+      "explanation": "공민왕은 친원 세력을 숙청하고 정동행성 이문소를 폐지하는 등 반원 정책을 폈다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 33
+        }
+      ],
+      "relatedTopics": [
+        "gongminwang"
+      ]
+    },
+    {
+      "id": "q764",
+      "level": "심화",
+      "era": "고려",
+      "question": "공민왕이 1367년 인재 양성을 위해 다시 세운 교육기관은?",
+      "choices": [
+        "국자감",
+        "태학",
+        "성균관",
+        "주자감"
+      ],
+      "answerIndex": 2,
+      "explanation": "공민왕은 성균관을 다시 세워 신진사대부를 길렀다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 33
+        }
+      ],
+      "relatedTopics": [
+        "gongminwang"
+      ]
+    },
+    {
+      "id": "q765",
+      "level": "심화",
+      "era": "고려",
+      "question": "공민왕의 개혁이 한계에 부딪힌 이유로 옳은 것은?",
+      "choices": [
+        "원의 적극적인 지원",
+        "삼별초의 반란",
+        "거란의 침입",
+        "권문세족의 반발과 신돈의 실각"
+      ],
+      "answerIndex": 3,
+      "explanation": "권문세족의 반발, 신돈의 실각, 홍건적·왜구 침입 등으로 개혁은 뜻을 이루지 못했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 33
+        }
+      ],
+      "relatedTopics": [
+        "gongminwang"
+      ]
+    },
+    {
+      "id": "q766",
+      "level": "심화",
+      "era": "고려",
+      "question": "고려 시대 호적에 자녀를 기록하는 방식으로 옳은 것은?",
+      "choices": [
+        "아들딸 구분 없이 태어난 순서대로 적었다",
+        "아들만 적었다",
+        "딸을 먼저 적었다",
+        "노비만 적었다"
+      ],
+      "answerIndex": 0,
+      "explanation": "고려는 호적에 아들딸 구분 없이 태어난 순서대로 자녀를 기록했다.",
+      "relatedTopics": [
+        "goryeo-family-women"
+      ]
+    },
+    {
+      "id": "q767",
+      "level": "심화",
+      "era": "고려",
+      "question": "고려의 혼인 풍속으로 옳은 것은?",
+      "choices": [
+        "여성의 재혼이 법으로 금지되었다",
+        "혼인 후 남자가 처가에서 사는 경우가 많았다",
+        "일부다처가 법제화되었다",
+        "여성이 시집살이를 반드시 해야 했다"
+      ],
+      "answerIndex": 1,
+      "explanation": "고려에서는 혼인 후 처가에서 사는 경우가 많았고 여성의 재혼도 비교적 자유로웠다.",
+      "relatedTopics": [
+        "goryeo-family-women"
+      ]
+    },
+    {
+      "id": "q768",
+      "level": "기본",
+      "era": "고려",
+      "question": "고려의 향·소·부곡 가운데 수공업·광업 물품을 생산한 곳은?",
+      "choices": [
+        "향",
+        "부곡",
+        "소",
+        "진"
+      ],
+      "answerIndex": 2,
+      "explanation": "소는 수공업·광업 물품 생산에, 향·부곡은 주로 농업에 종사했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "hyang-so-bugok"
+      ]
+    },
+    {
+      "id": "q769",
+      "level": "심화",
+      "era": "고려",
+      "question": "고려 향리에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "중앙에서 파견된 최고 관리였다",
+        "노비 신분이었다",
+        "무신으로만 구성되었다",
+        "지방 군현의 행정 실무를 맡았고 호장·부호장 등으로 구성되었다"
+      ],
+      "answerIndex": 3,
+      "explanation": "향리는 수령이 파견되지 않는 곳에서 실제 행정 실무를 맡았다.",
+      "relatedTopics": [
+        "hyang-so-bugok"
+      ]
+    },
+    {
+      "id": "q770",
+      "level": "심화",
+      "era": "고려",
+      "question": "이승휴가 단군부터 고려까지 시로 쓴 역사서로, 발해를 우리 역사에 포함한 책은?",
+      "choices": [
+        "제왕운기",
+        "삼국유사",
+        "삼국사기",
+        "동국통감"
+      ],
+      "answerIndex": 0,
+      "explanation": "이승휴의 제왕운기는 중국과 우리 역사를 시로 읊은 역사서로 발해를 우리 역사에 포함했다.",
+      "relatedTopics": [
+        "jewang-ungi-dongmyeongwangpyeon"
+      ]
+    },
+    {
+      "id": "q771",
+      "level": "기본",
+      "era": "고려",
+      "question": "고려 시대 빈민에게 곡식을 빌려주었다가 거두어들인 구휼 기관은?",
+      "choices": [
+        "상평창",
+        "의창",
+        "혜민국",
+        "제위보"
+      ],
+      "answerIndex": 1,
+      "explanation": "의창은 흑창을 성종 때 고친 것으로 봄에 곡식을 빌려주고 가을에 거두었다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 6
+        }
+      ],
+      "relatedTopics": [
+        "goryeo-uichang-sangpyeongchang"
+      ]
+    },
+    {
+      "id": "q772",
+      "level": "심화",
+      "era": "고려",
+      "question": "고려 상평창의 기능으로 옳은 것은?",
+      "choices": [
+        "의료로 백성을 도왔다",
+        "학생들을 가르쳤다",
+        "풍년에 곡식을 사들이고 흉년에 풀어 물가를 조절했다",
+        "무기를 만들었다"
+      ],
+      "answerIndex": 2,
+      "explanation": "상평창은 곡식 값의 변동을 막아 물가를 조절하는 기관이었다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 6
+        }
+      ],
+      "relatedTopics": [
+        "goryeo-uichang-sangpyeongchang"
+      ]
+    },
+    {
+      "id": "q773",
+      "level": "심화",
+      "era": "고려",
+      "question": "고려 사심관 제도의 시초로 전해지며 태조가 경주의 사심관에 임명한 인물은?",
+      "choices": [
+        "견훤",
+        "궁예",
+        "신검",
+        "신라 경순왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "태조는 신라 경순왕을 경주의 사심관으로 삼았다고 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "taejo-hojok-policy"
+      ]
+    },
+    {
+      "id": "q774",
+      "level": "심화",
+      "era": "고려",
+      "question": "광종이 스스로 황제를 칭하며 사용한 독자적인 연호는?",
+      "choices": [
+        "광덕·준풍",
+        "건원",
+        "인안",
+        "영락"
+      ],
+      "answerIndex": 0,
+      "explanation": "광종은 광덕·준풍 등의 연호를 썼다. 건원은 신라 법흥왕, 인안은 발해 무왕, 영락은 광개토대왕의 연호다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "q775",
+      "level": "기본",
+      "era": "고려",
+      "question": "고려 공양왕이 1391년 시행한 토지 개혁은?",
+      "choices": [
+        "전시과",
+        "과전법",
+        "직전법",
+        "녹읍"
+      ],
+      "answerIndex": 1,
+      "explanation": "공양왕은 1391년 과전법을 시행해 고려 말 토지 개혁을 마무리했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goryeo",
+          "order": 34
+        }
       ]
     }
   ]
