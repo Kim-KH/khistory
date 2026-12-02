@@ -3,7 +3,7 @@
     "title": "문제 은행 (한국사능력검정시험 대비)",
     "description": "실제 기출문제를 그대로 복제하지 않고, 한능검 출제 유형과 난이도를 반영해 새로 제작한 예상문제입니다. 정답 해설에 오답 이유까지 포함합니다.",
     "verifiedBy": "AI 작성, 앱 내 이미 검증된 왕조/주제 콘텐츠의 사실관계를 그대로 기반으로 제작 (2026-09-01).",
-    "count": 686,
+    "count": 718,
     "factCheck": {
       "method": "WebSearch 기반 agent 배치 검증 (fork 3개 + wave1 fork 7개 + 자율 확장 22개 배치, 686개 전수)",
       "verifiedCount": 686,
@@ -30,6 +30,11 @@
         "q163"
       ],
       "note": "686개 전수 검증 완료. 발견된 오류(연도 착오, 세력관계 오서술, 질문-해설 모순, 사건 혼동, 정답 인덱스 오류 등) 전부 수정 완료."
+    },
+    "supplement": {
+      "date": "2026-12-02",
+      "count": 32,
+      "note": "삼국·가야 점검에서 추가한 문항. 기존 factCheck 전수 검증 대상에는 포함되지 않았고, 작성자 지식과 부분적 웹 검색으로 확인함."
     }
   },
   "questions": [
@@ -12073,6 +12078,758 @@
       "relatedTopics": [
         "hwarangdo",
         "gyebaek"
+      ]
+    },
+    {
+      "id": "q688",
+      "level": "기본",
+      "era": "백제",
+      "question": "백제 근초고왕의 업적으로 옳지 않은 것은?",
+      "choices": [
+        "웅진(공주)으로 도읍을 옮겼다",
+        "고구려 평양성을 공격해 고국원왕을 전사시켰다",
+        "박사 고흥에게 역사서 서기를 쓰게 했다",
+        "마한의 남은 세력을 정복했다"
+      ],
+      "answerIndex": 0,
+      "explanation": "웅진 천도는 475년 문주왕 때의 일이다. 근초고왕은 마한 정복, 평양성 공격(371), 서기 편찬 등으로 백제의 전성기를 이끌었다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 13
+        }
+      ],
+      "relatedTopics": [
+        "geunchogo-wang"
+      ]
+    },
+    {
+      "id": "q689",
+      "level": "기본",
+      "era": "백제",
+      "question": "백제에서 왕위의 부자 상속을 확립한 왕은?",
+      "choices": [
+        "고이왕",
+        "근초고왕",
+        "성왕",
+        "무령왕"
+      ],
+      "answerIndex": 1,
+      "explanation": "근초고왕은 왕위의 부자 상속을 확립하고 마한 정복, 고구려 평양성 공격 등으로 백제의 전성기를 열었다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 13
+        }
+      ],
+      "relatedTopics": [
+        "geunchogo-wang"
+      ]
+    },
+    {
+      "id": "q690",
+      "level": "심화",
+      "era": "백제",
+      "question": "근초고왕 때 백제가 왜왕에게 보낸 것으로 전해지며, 일본 이소노카미 신궁에 보관된 칼 모양 유물은?",
+      "choices": [
+        "호우명 그릇",
+        "금동대향로",
+        "칠지도",
+        "광개토대왕릉비"
+      ],
+      "answerIndex": 2,
+      "explanation": "칠지도는 일곱 갈래로 가지가 뻗은 칼로, 4세기 백제와 왜의 교류를 보여 주는 유물이다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 13
+        }
+      ],
+      "relatedTopics": [
+        "samguk-geumseokmun",
+        "geunchogo-wang"
+      ]
+    },
+    {
+      "id": "q691",
+      "level": "기본",
+      "era": "백제",
+      "question": "백제 성왕의 정책으로 옳은 것은?",
+      "choices": [
+        "지방에 22담로를 두고 왕족을 파견했다",
+        "6좌평과 16관등제를 마련했다",
+        "익산에 미륵사를 세웠다",
+        "사비로 천도하고 중앙 관청을 22부로 정비했다"
+      ],
+      "answerIndex": 3,
+      "explanation": "성왕은 538년 사비로 천도하고 국호를 남부여로 고쳤으며 22부 등 통치 체제를 정비했다. 22담로는 무령왕, 6좌평·16관등은 고이왕, 미륵사는 무왕 때의 일이다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 26
+        }
+      ],
+      "relatedTopics": [
+        "seongwang"
+      ]
+    },
+    {
+      "id": "q692",
+      "level": "심화",
+      "era": "삼국",
+      "question": "433년 백제 비유왕과 신라 눌지왕이 동맹을 맺게 된 가장 직접적인 배경은?",
+      "choices": [
+        "고구려 장수왕의 남진 정책",
+        "수나라의 침입",
+        "왜의 대규모 침입",
+        "당나라의 간섭"
+      ],
+      "answerIndex": 0,
+      "explanation": "장수왕이 평양으로 천도하고 남쪽으로 진출하려 하자 백제와 신라가 함께 맞서기 위해 나제동맹을 맺었다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 20
+        },
+        {
+          "dynasty": "silla",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "nje-alliance-gwansanseong"
+      ]
+    },
+    {
+      "id": "q693",
+      "level": "심화",
+      "era": "백제",
+      "question": "554년 관산성 전투의 결과로 옳은 것은?",
+      "choices": [
+        "백제가 한강 유역을 모두 되찾았다",
+        "백제 성왕이 전사하고 나제동맹이 완전히 깨졌다",
+        "신라가 고구려를 멸망시켰다",
+        "고구려가 백제의 도읍 사비를 함락했다"
+      ],
+      "answerIndex": 1,
+      "explanation": "성왕은 신라가 한강 하류를 빼앗은 데 반발해 관산성을 공격했다가 전사했고, 이후 두 나라의 동맹은 완전히 깨졌다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 26
+        },
+        {
+          "dynasty": "silla",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "nje-alliance-gwansanseong",
+        "seongwang"
+      ]
+    },
+    {
+      "id": "q694",
+      "level": "심화",
+      "era": "삼국",
+      "question": "551년 백제와 신라가 연합해 고구려를 공격한 결과로 옳은 것은?",
+      "choices": [
+        "고구려가 멸망했다",
+        "백제가 한강 유역 전체를 차지했다",
+        "백제는 한강 하류, 신라는 한강 상류를 차지했다",
+        "신라가 평양성을 차지했다"
+      ],
+      "answerIndex": 2,
+      "explanation": "551년 연합군은 고구려를 몰아내고 백제가 한강 하류, 신라가 상류를 차지했다. 이후 553년 신라가 하류까지 빼앗았다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 26
+        },
+        {
+          "dynasty": "silla",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "han-river-contest"
+      ]
+    },
+    {
+      "id": "q695",
+      "level": "심화",
+      "era": "신라",
+      "question": "신라 진흥왕이 553년 한강 하류를 차지해 얻은 이점으로 옳은 것은?",
+      "choices": [
+        "일본과 동맹을 맺게 되었다",
+        "마한을 정복하게 되었다",
+        "고구려의 수도 평양을 차지하게 되었다",
+        "서해를 통해 중국과 직접 교류할 수 있게 되었다"
+      ],
+      "answerIndex": 3,
+      "explanation": "한강 하류를 확보해 서해로 나가는 길을 얻어 중국과 직접 교류할 수 있게 되었고, 이는 신라 발전의 바탕이 되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "han-river-contest"
+      ]
+    },
+    {
+      "id": "q696",
+      "level": "기본",
+      "era": "삼국",
+      "question": "충주 고구려비에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "5세기 고구려가 남한강 유역까지 세력을 넓혔음을 보여 준다",
+        "진흥왕이 한강 유역을 차지한 것을 기념해 세웠다",
+        "백제 무령왕의 업적을 기록했다",
+        "발해의 건국 과정을 기록했다"
+      ],
+      "answerIndex": 0,
+      "explanation": "충주 고구려비는 남한 지역에 있는 유일한 고구려 비석으로, 고구려가 남한강 유역까지 진출하고 신라에 영향력을 미쳤음을 보여 준다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 20
+        }
+      ],
+      "relatedTopics": [
+        "samguk-geumseokmun"
+      ]
+    },
+    {
+      "id": "q697",
+      "level": "기본",
+      "era": "신라",
+      "question": "다음 비석 중 신라 진흥왕이 영토 확장을 기념해 세운 순수비가 아닌 것은?",
+      "choices": [
+        "북한산비",
+        "광개토대왕릉비",
+        "창녕비",
+        "마운령비"
+      ],
+      "answerIndex": 1,
+      "explanation": "광개토대왕릉비는 고구려 장수왕이 세운 비석이다. 진흥왕 순수비로는 북한산비·창녕비·황초령비·마운령비가 있다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 24
+        },
+        {
+          "dynasty": "goguryeo",
+          "order": 19
+        }
+      ],
+      "relatedTopics": [
+        "samguk-geumseokmun"
+      ]
+    },
+    {
+      "id": "q698",
+      "level": "기본",
+      "era": "신라",
+      "question": "법흥왕 때 불교 공인을 위해 순교한 인물은?",
+      "choices": [
+        "원광",
+        "거칠부",
+        "이차돈",
+        "이사부"
+      ],
+      "answerIndex": 2,
+      "explanation": "이차돈은 법흥왕의 불교 공인을 돕기 위해 527년 순교했고, 이를 계기로 신라가 불교를 공인했다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 23
+        }
+      ],
+      "relatedTopics": [
+        "ichadon-martyrdom"
+      ]
+    },
+    {
+      "id": "q699",
+      "level": "심화",
+      "era": "신라",
+      "question": "신라가 삼국 중 가장 늦게 불교를 공인한 이유로 알맞은 것은?",
+      "choices": [
+        "불교가 전해지지 않았다",
+        "왕이 불교를 금지했다",
+        "중국과 교류가 없었다",
+        "토착 신앙을 믿던 귀족 세력의 반발이 컸다"
+      ],
+      "answerIndex": 3,
+      "explanation": "신라는 귀족 세력의 반발이 커서 이차돈의 순교 같은 극적인 사건을 거쳐서야 불교를 공인할 수 있었다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 23
+        }
+      ],
+      "relatedTopics": [
+        "ichadon-martyrdom"
+      ]
+    },
+    {
+      "id": "q700",
+      "level": "기본",
+      "era": "삼국",
+      "question": "다음 사건을 일어난 순서대로 옳게 나열한 것은? ㄱ. 백제 멸망, ㄴ. 나당 군사 동맹 체결, ㄷ. 매소성 전투, ㄹ. 고구려 멸망",
+      "choices": [
+        "ㄴ → ㄱ → ㄹ → ㄷ",
+        "ㄱ → ㄴ → ㄹ → ㄷ",
+        "ㄴ → ㄹ → ㄱ → ㄷ",
+        "ㄱ → ㄹ → ㄴ → ㄷ"
+      ],
+      "answerIndex": 0,
+      "explanation": "나당 군사 동맹(648) → 백제 멸망(660) → 고구려 멸망(668) → 매소성 전투(675) 순이다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 29
+        },
+        {
+          "dynasty": "silla",
+          "order": 30
+        }
+      ],
+      "relatedTopics": [
+        "silla-unification-process"
+      ]
+    },
+    {
+      "id": "q701",
+      "level": "심화",
+      "era": "신라",
+      "question": "김춘추가 648년 당에 가서 군사 동맹을 맺게 된 배경으로 옳은 것은?",
+      "choices": [
+        "고구려와 연합해 당을 공격하려 했다",
+        "백제에 대야성을 빼앗기고 고구려에서도 원병을 얻지 못했다",
+        "수나라가 멸망해 외교가 필요 없어졌다",
+        "발해가 신라를 공격했다"
+      ],
+      "answerIndex": 1,
+      "explanation": "642년 대야성 함락 이후 신라는 고구려의 도움도 얻지 못해 당과의 군사 동맹을 추진했다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 28
+        },
+        {
+          "dynasty": "silla",
+          "order": 29
+        }
+      ],
+      "relatedTopics": [
+        "silla-unification-process"
+      ]
+    },
+    {
+      "id": "q702",
+      "level": "심화",
+      "era": "삼국",
+      "question": "고구려 멸망 후 부흥운동 세력이 왕으로 세웠고, 신라가 고구려왕으로 삼은 인물은?",
+      "choices": [
+        "검모잠",
+        "흑치상지",
+        "안승",
+        "복신"
+      ],
+      "answerIndex": 2,
+      "explanation": "검모잠 등이 안승을 왕으로 세웠고, 신라는 670년 안승을 고구려왕으로 삼아 부흥운동 세력과 연합했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 28
+        },
+        {
+          "dynasty": "silla",
+          "order": 30
+        }
+      ],
+      "relatedTopics": [
+        "baekje-goguryeo-revival"
+      ]
+    },
+    {
+      "id": "q703",
+      "level": "기본",
+      "era": "백제",
+      "question": "백제 멸망 후 부흥운동을 이끈 인물이 아닌 사람은?",
+      "choices": [
+        "복신",
+        "도침",
+        "흑치상지",
+        "계백"
+      ],
+      "answerIndex": 3,
+      "explanation": "계백은 660년 황산벌에서 전사했다. 복신·도침·흑치상지는 백제 멸망 후 부흥운동에 참여했다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 31
+        }
+      ],
+      "relatedTopics": [
+        "baekje-goguryeo-revival"
+      ]
+    },
+    {
+      "id": "q704",
+      "level": "심화",
+      "era": "백제",
+      "question": "663년 백강 전투에서 백제 부흥군과 함께 싸우다 나당연합군에 패한 외국 군대는?",
+      "choices": [
+        "왜(일본)",
+        "거란",
+        "돌궐",
+        "말갈"
+      ],
+      "answerIndex": 0,
+      "explanation": "백제 부흥운동 세력은 왜의 지원군과 함께 백강에서 싸웠으나 크게 패해 부흥운동이 사실상 끝났다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 31
+        }
+      ],
+      "relatedTopics": [
+        "baekje-goguryeo-revival"
+      ]
+    },
+    {
+      "id": "q705",
+      "level": "기본",
+      "era": "고구려",
+      "question": "호동왕자와 낙랑공주 이야기에서 낙랑공주가 찢었다는 북은?",
+      "choices": [
+        "신라의 에밀레종",
+        "자명고",
+        "백제의 금동대향로",
+        "고구려의 삼족오"
+      ],
+      "answerIndex": 1,
+      "explanation": "낙랑공주가 적이 오면 저절로 울린다는 자명고를 찢어 고구려가 낙랑을 공격하도록 도왔다는 설화가 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "q706",
+      "level": "심화",
+      "era": "고구려",
+      "question": "위나라 관구검의 침입으로 환도성이 함락됐을 때 동천왕을 도운 고구려의 인물은?",
+      "choices": [
+        "을지문덕",
+        "명림답부",
+        "밀우·유유",
+        "을파소"
+      ],
+      "answerIndex": 2,
+      "explanation": "동천왕은 관구검의 침입으로 쫓겼으나 밀우·유유 등의 활약으로 위기를 넘겼다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 11
+        }
+      ]
+    },
+    {
+      "id": "q707",
+      "level": "기본",
+      "era": "고구려",
+      "question": "영양왕 때 이문진이 편찬한 고구려의 역사서는?",
+      "choices": [
+        "유기 100권",
+        "서기",
+        "삼국사기",
+        "신집 5권"
+      ],
+      "answerIndex": 3,
+      "explanation": "이문진은 600년 영양왕의 명으로 『신집』 5권을 편찬했다. 서기는 백제 고흥이 쓴 역사서다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 26
+        }
+      ]
+    },
+    {
+      "id": "q708",
+      "level": "심화",
+      "era": "고구려",
+      "question": "고구려 영류왕 때 당의 침입에 대비해 연개소문이 감독하며 쌓은 방어 시설은?",
+      "choices": [
+        "천리장성",
+        "만리장성",
+        "나성",
+        "동북 9성"
+      ],
+      "answerIndex": 0,
+      "explanation": "고구려는 631년부터 16년에 걸쳐 천리장성을 쌓아 당의 침입에 대비했다.",
+      "relatedKings": [
+        {
+          "dynasty": "goguryeo",
+          "order": 27
+        }
+      ]
+    },
+    {
+      "id": "q709",
+      "level": "기본",
+      "era": "백제",
+      "question": "642년 백제 의자왕이 함락시켜 김춘추가 외교에 나서는 계기가 된 신라의 성은?",
+      "choices": [
+        "관산성",
+        "대야성",
+        "매소성",
+        "안시성"
+      ],
+      "answerIndex": 1,
+      "explanation": "의자왕은 642년 신라 대야성 등을 빼앗았고, 이에 김춘추가 고구려와 당에 원병을 청했다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 31
+        }
+      ],
+      "relatedTopics": [
+        "silla-unification-process"
+      ]
+    },
+    {
+      "id": "q710",
+      "level": "심화",
+      "era": "백제",
+      "question": "백제 멸망 직전 의자왕에게 나라가 위태롭다고 충고하다 옥에 갇혀 죽은 충신은?",
+      "choices": [
+        "흥수",
+        "계백",
+        "성충",
+        "복신"
+      ],
+      "answerIndex": 2,
+      "explanation": "성충은 옥중에서도 의자왕에게 대비책을 건의했으나 받아들여지지 않았다고 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 31
+        }
+      ]
+    },
+    {
+      "id": "q711",
+      "level": "기본",
+      "era": "신라",
+      "question": "눌지왕 때 고구려와 왜에 볼모로 가 있던 동생들을 구출하러 간 충신은?",
+      "choices": [
+        "이사부",
+        "거칠부",
+        "김유신",
+        "박제상"
+      ],
+      "answerIndex": 3,
+      "explanation": "박제상은 눌지왕의 동생들을 구출하기 위해 고구려와 왜에 갔고, 왜에서 순국했다고 전해진다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 19
+        }
+      ]
+    },
+    {
+      "id": "q712",
+      "level": "기본",
+      "era": "신라",
+      "question": "신라 지증왕이 502년 금지시킨 장례 풍습은?",
+      "choices": [
+        "순장",
+        "화장",
+        "풍장",
+        "이장"
+      ],
+      "answerIndex": 0,
+      "explanation": "지증왕은 502년 순장을 금지하고 우경을 장려하는 등 여러 개혁을 폈다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 22
+        }
+      ]
+    },
+    {
+      "id": "q713",
+      "level": "심화",
+      "era": "신라",
+      "question": "법흥왕 때 설치되어 군사 업무를 맡은 중앙 관청은?",
+      "choices": [
+        "집사부",
+        "병부",
+        "위화부",
+        "화백회의"
+      ],
+      "answerIndex": 1,
+      "explanation": "법흥왕은 517년 병부를 설치하고 531년 상대등을 두는 등 통치 체제를 정비했다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 23
+        }
+      ]
+    },
+    {
+      "id": "q714",
+      "level": "심화",
+      "era": "신라",
+      "question": "진덕여왕 때 설치된 왕명 출납 기구로, 이후 왕권 강화에 기여한 관청은?",
+      "choices": [
+        "병부",
+        "위화부",
+        "집사부",
+        "국학"
+      ],
+      "answerIndex": 2,
+      "explanation": "집사부는 651년 진덕여왕 때 설치되어 왕명을 출납하며 왕권 강화에 기여했다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 28
+        }
+      ]
+    },
+    {
+      "id": "q715",
+      "level": "기본",
+      "era": "신라",
+      "question": "신라 초기 왕호가 바뀐 순서로 옳은 것은?",
+      "choices": [
+        "차차웅 → 거서간 → 이사금 → 마립간 → 왕",
+        "이사금 → 마립간 → 거서간 → 차차웅 → 왕",
+        "마립간 → 이사금 → 차차웅 → 거서간 → 왕",
+        "거서간 → 차차웅 → 이사금 → 마립간 → 왕"
+      ],
+      "answerIndex": 3,
+      "explanation": "신라 왕호는 거서간(혁거세) → 차차웅(남해) → 이사금(유리) → 마립간(내물) → 왕(지증왕) 순으로 바뀌었다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "q716",
+      "level": "기본",
+      "era": "삼국",
+      "question": "삼국사기에 따르면 209년 포상팔국이 가라를 공격하자 신라가 구원군을 보냈다. 이때 구원군을 이끈 신라의 인물은?",
+      "choices": [
+        "태자 우로",
+        "김유신",
+        "이사부",
+        "거칠부"
+      ],
+      "answerIndex": 0,
+      "explanation": "신라 내해왕은 태자 우로에게 군사를 주어 가라를 구원하게 했다고 삼국사기는 전한다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 10
+        },
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "posang-8guk-war"
+      ]
+    },
+    {
+      "id": "q717",
+      "level": "심화",
+      "era": "삼국",
+      "question": "포상팔국의 난에 대한 설명으로 옳은 것은?",
+      "choices": [
+        "백제가 신라를 공격하자 가야가 신라를 도왔다",
+        "남해안의 소국들이 가야를 공격하자 신라가 가야를 도왔다",
+        "고구려가 가야를 정복한 사건이다",
+        "신라 내부 귀족들의 반란이다"
+      ],
+      "answerIndex": 1,
+      "explanation": "포상팔국의 난은 남해안 일대 소국들이 가라를 공격한 사건으로, 신라가 구원군을 보냈다고 삼국사기는 기록한다.",
+      "relatedKings": [
+        {
+          "dynasty": "silla",
+          "order": 10
+        },
+        {
+          "dynasty": "geumgwangaya",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "posang-8guk-war"
+      ]
+    },
+    {
+      "id": "q718",
+      "level": "기본",
+      "era": "삼국",
+      "question": "5세기 이후 가야 연맹의 중심이 된 나라는?",
+      "choices": [
+        "금관가야",
+        "옥저",
+        "대가야",
+        "동예"
+      ],
+      "answerIndex": 2,
+      "explanation": "400년 고구려의 남정 이후 금관가야가 쇠퇴하고 고령의 대가야가 후기 가야 연맹의 중심이 되었다.",
+      "relatedKings": [
+        {
+          "dynasty": "daegaya",
+          "order": 1
+        }
+      ],
+      "relatedTopics": [
+        "gwanggaeto-southern-campaign-gaya"
+      ]
+    },
+    {
+      "id": "q719",
+      "level": "기본",
+      "era": "삼국",
+      "question": "한강 유역을 차지한 세력의 변화를 시간 순서대로 옳게 나열한 것은?",
+      "choices": [
+        "고구려 → 백제 → 신라 → 백제·신라",
+        "신라 → 백제 → 고구려 → 백제·신라",
+        "백제·신라 → 백제 → 고구려 → 신라",
+        "백제 → 고구려 → 백제·신라 → 신라"
+      ],
+      "answerIndex": 3,
+      "explanation": "4세기 백제, 475년 고구려, 551년 백제·신라 연합, 553년 신라가 한강 유역을 차지했다.",
+      "relatedKings": [
+        {
+          "dynasty": "baekje",
+          "order": 13
+        },
+        {
+          "dynasty": "goguryeo",
+          "order": 20
+        },
+        {
+          "dynasty": "silla",
+          "order": 24
+        }
+      ],
+      "relatedTopics": [
+        "han-river-contest"
       ]
     }
   ]
