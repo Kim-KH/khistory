@@ -3,7 +3,7 @@
     "title": "문제 은행 (한국사능력검정시험 대비)",
     "description": "실제 기출문제를 그대로 복제하지 않고, 한능검 출제 유형과 난이도를 반영해 새로 제작한 예상문제입니다. 정답 해설에 오답 이유까지 포함합니다.",
     "verifiedBy": "AI 작성, 앱 내 이미 검증된 왕조/주제 콘텐츠의 사실관계를 그대로 기반으로 제작 (2026-09-01).",
-    "count": 861,
+    "count": 890,
     "factCheck": {
       "method": "WebSearch 기반 agent 배치 검증 (fork 3개 + wave1 fork 7개 + 자율 확장 22개 배치, 686개 전수)",
       "verifiedCount": 686,
@@ -33,8 +33,8 @@
     },
     "supplement": {
       "date": "2026-12-02",
-      "count": 175,
-      "note": "삼국·가야, 통일신라·발해·후삼국, 고려, 조선, 개항기·대한제국기 점검에서 추가한 문항(q688~q862). 기존 factCheck 전수 검증 대상에는 포함되지 않았으나, 2026-12-02 보기·해설·정답·연결(왕·주제 항목) 전수 재검토를 마쳤고 오류를 찾지 못했다. 사실관계는 작성자 지식과 부분적 웹 검색으로 확인함."
+      "count": 204,
+      "note": "삼국·가야~일제강점기 점검에서 추가한 문항(q688~q891). 기존 factCheck 전수 검증 대상에는 포함되지 않았으나, 2026-12-02 보기·해설·정답·연결(왕·주제 항목) 전수 재검토를 마쳤고 오류를 찾지 못했다. 사실관계는 작성자 지식과 부분적 웹 검색으로 확인함."
     }
   },
   "questions": [
@@ -4354,7 +4354,9 @@
       "answerIndex": 0,
       "explanation": "봉오동전투(1920.6)는 홍범도가 이끄는 대한독립군이 주축이었고, 청산리전투(1920.10)는 김좌진의 북로군정서와 홍범도 부대 등 여러 독립군 부대가 연합해 일본군을 크게 물리쳤다.",
       "relatedTopics": [
-        "bongodong-cheongsanri"
+        "bongodong-cheongsanri",
+        "hong-beom-do",
+        "kim-jwa-jin"
       ]
     },
     {
@@ -4405,7 +4407,8 @@
       "answerIndex": 0,
       "explanation": "조선의용대(1938)는 김원봉이 중국 우한에서 결성한, 중국 관내 최초의 한인 무장부대다. 이후 일부는 한국광복군에 합류하고, 일부는 조선의용군으로 개편돼 중국 공산당과 함께 활동했다.",
       "relatedTopics": [
-        "joseon-uiyongdae"
+        "joseon-uiyongdae",
+        "kim-won-bong"
       ]
     },
     {
@@ -7007,7 +7010,8 @@
       "answerIndex": 0,
       "explanation": "임시정부는 초기 대통령제(이승만)에서 이후 국무령제·주석제 등으로 여러 차례 체제를 바꿨으며, 이승만 탄핵(1925) 등 지도부 교체도 있었다 — 단일 체제로 고정된 적이 없다.",
       "relatedTopics": [
-        "samil-imsijeongbu"
+        "samil-imsijeongbu",
+        "daehanminguk-imsijeongbu"
       ]
     },
     {
@@ -7566,7 +7570,8 @@
       "answerIndex": 0,
       "explanation": "한인애국단(1931)은 김구가 임시정부의 침체를 타개하고자 조직했으며, 이봉창·윤봉길의 의거를 계획·실행해 임시정부에 대한 국제적 지지와 관심을 끌어올렸다.",
       "relatedTopics": [
-        "kim-gu"
+        "kim-gu",
+        "uiyeoldan-hanin-aegukdan"
       ]
     },
     {
@@ -7600,7 +7605,8 @@
       "answerIndex": 0,
       "explanation": "의열단(1919)은 김원봉이 조직한 단체로, 김상옥·나석주 등이 조선총독부·동양척식주식회사 등에 폭탄을 던지는 등 개별적 의열 투쟁을 벌였다.",
       "relatedTopics": [
-        "joseon-uiyongdae"
+        "joseon-uiyongdae",
+        "uiyeoldan-hanin-aegukdan"
       ]
     },
     {
@@ -7624,7 +7630,7 @@
       "id": "q430",
       "level": "기본",
       "era": "근현대",
-      "question": "3·1운동 이후 만주로 건너가 서로군정서에서 활동하며 독립운동에 헌신한 신채호의 대표 저술로, 의열단의 행동 강령이 된 것은?",
+      "question": "신채호가 김원봉의 요청으로 지어 의열단의 행동 강령이 된, 민중의 직접 혁명과 무장 독립투쟁을 주장한 선언은?",
       "choices": [
         "조선혁명선언",
         "서유견문",
@@ -7634,7 +7640,8 @@
       "answerIndex": 0,
       "explanation": "신채호는 김원봉의 요청으로 의열단의 행동 강령인 '조선혁명선언'(1923)을 작성해, 민중 직접 혁명을 통한 무장 독립투쟁의 정당성을 논리적으로 제시했다.",
       "relatedTopics": [
-        "shin-chae-ho"
+        "shin-chae-ho",
+        "uiyeoldan-hanin-aegukdan"
       ]
     },
     {
@@ -7912,7 +7919,8 @@
       "answerIndex": 0,
       "explanation": "조선의용대의 주력 일부는 1940년대 초 화북 지방으로 이동해 조선의용군으로 개편, 중국 공산당 팔로군과 함께 항일 투쟁을 이어갔다. 나머지 병력은 한국광복군에 합류했다.",
       "relatedTopics": [
-        "joseon-uiyongdae"
+        "joseon-uiyongdae",
+        "kim-won-bong"
       ]
     },
     {
@@ -8029,7 +8037,10 @@
         "국채보상운동"
       ],
       "answerIndex": 0,
-      "explanation": "민립대학설립운동(1920년대)은 한국인 스스로 대학을 세우자는 운동이었으나, 일제가 이를 무마하기 위해 경성제국대학(1924)을 설립하면서 성과 없이 좌절됐다."
+      "explanation": "민립대학설립운동(1920년대)은 한국인 스스로 대학을 세우자는 운동이었으나, 일제가 이를 무마하기 위해 경성제국대학(1924)을 설립하면서 성과 없이 좌절됐다.",
+      "relatedTopics": [
+        "minlip-daehak-munmaeng"
+      ]
     },
     {
       "id": "q456",
@@ -8043,7 +8054,10 @@
         "신간회 운동"
       ],
       "answerIndex": 0,
-      "explanation": "브나로드 운동(1931-1934)은 '민중 속으로'라는 뜻으로, 동아일보 주도로 학생들이 방학 때 농촌에 내려가 한글을 가르치고 문맹 퇴치와 미신 타파 등을 계몽한 운동이다."
+      "explanation": "브나로드 운동(1931-1934)은 '민중 속으로'라는 뜻으로, 동아일보 주도로 학생들이 방학 때 농촌에 내려가 한글을 가르치고 문맹 퇴치와 미신 타파 등을 계몽한 운동이다.",
+      "relatedTopics": [
+        "minlip-daehak-munmaeng"
+      ]
     },
     {
       "id": "q457",
@@ -8127,7 +8141,8 @@
       "answerIndex": 0,
       "explanation": "조선태형령(1912)은 무단통치기에 시행됐으며, 정식 재판 없이 즉결로 조선인에게만 태형을 가할 수 있게 해 일제 식민 통치의 차별성과 폭력성을 잘 보여준다.",
       "relatedTopics": [
-        "joseon-chongdokbu-mudan"
+        "joseon-chongdokbu-mudan",
+        "joseon-gyoyukryeong"
       ]
     },
     {
@@ -8436,7 +8451,8 @@
       "answerIndex": 1,
       "explanation": "김상옥은 1923년 종로경찰서에 폭탄을 던진 뒤 일본 경찰과 총격전을 벌인 의열단원이다. 나석주는 이와 별개로 1926년 동양척식주식회사와 조선식산은행에 폭탄을 던졌다 — 두 사람 모두 의열단 소속으로 활동했다.",
       "relatedTopics": [
-        "joseon-uiyongdae"
+        "joseon-uiyongdae",
+        "uiyeoldan-hanin-aegukdan"
       ]
     },
     {
@@ -8453,7 +8469,8 @@
       "answerIndex": 0,
       "explanation": "나석주(1926)는 일제의 경제 수탈 기관인 동양척식주식회사와 조선식산은행에 폭탄을 던져 저항한 의열단원이다.",
       "relatedTopics": [
-        "joseon-uiyongdae"
+        "joseon-uiyongdae",
+        "uiyeoldan-hanin-aegukdan"
       ]
     },
     {
@@ -8484,7 +8501,8 @@
       "answerIndex": 0,
       "explanation": "정우회 선언(1926)은 사회주의 단체 정우회가 민족주의 세력과 손잡아야 한다고 주장한 선언으로, 이는 이듬해 민족유일당 신간회(1927) 결성으로 이어졌다.",
       "relatedTopics": [
-        "mulsan-jangnyeo-sin-gan-hoe"
+        "mulsan-jangnyeo-sin-gan-hoe",
+        "sahoejuui-chian-yujibeop"
       ]
     },
     {
@@ -8552,7 +8570,8 @@
       "answerIndex": 0,
       "explanation": "안익태는 1936년 '코리아 환상곡'을 작곡하며 그 안에 애국가 선율을 담았으며, 이 곡은 이후 대한민국 애국가로 널리 쓰이게 됐다.",
       "relatedTopics": [
-        "chogi-hanguk-yeonghwa"
+        "chogi-hanguk-yeonghwa",
+        "jeohang-munhak"
       ]
     },
     {
@@ -9062,15 +9081,15 @@
       "id": "q518",
       "level": "기본",
       "era": "근현대",
-      "question": "한국광복군이 미국 전략정보국(OSS)과 협력해 국내 진공을 위해 특수 훈련을 받은 부대를 가리키는 것은?",
+      "question": "한국광복군이 미국 전략정보국(OSS)과 협력해 추진한 국내 진공 작전의 이름은?",
       "choices": [
-        "국내정진군",
-        "조선의용군",
-        "북로군정서",
-        "독립의군부"
+        "독수리 작전",
+        "인천상륙작전",
+        "쌍성보 작전",
+        "한중연합작전"
       ],
       "answerIndex": 0,
-      "explanation": "국내정진군은 한국광복군 대원들이 미국 OSS와 협력해 국내 진공작전을 위한 특수 훈련을 받고 편성한 부대였으나, 작전 실행 직전 일본이 항복하며 실제 투입되지는 못했다.",
+      "explanation": "독수리 작전(Eagle Project)은 한국광복군 대원들이 OSS의 특수 훈련을 받고 국내 진공을 준비한 계획이었으나, 실행 직전인 1945년 8월 일본이 항복하며 실제 투입되지는 못했다.",
       "relatedTopics": [
         "hanguk-gwangbokgun"
       ]
@@ -9154,7 +9173,8 @@
       "answerIndex": 0,
       "explanation": "일제는 오히려 한국사가 자주적으로 발전하지 못하고 외세에 의존해왔다는 타율성론, 발전이 정체됐다는 정체성론, 한일 동조론 등을 내세워 식민 지배를 정당화하려 했다 — 자율성론은 이런 식민사관을 반박하는 민족주의 사학의 입장에 가깝다.",
       "relatedTopics": [
-        "geundae-yeoksahak-3heureum"
+        "geundae-yeoksahak-3heureum",
+        "sikmin-sagwan-pyeonsuhoe"
       ]
     },
     {
@@ -9304,13 +9324,16 @@
         "조선태형령"
       ],
       "answerIndex": 0,
-      "explanation": "치안유지법(1925)은 표면적으로는 사회 질서 유지를 명분으로 했지만, 실제로는 사회주의 운동뿐 아니라 각종 독립운동을 탄압하는 데 광범위하게 악용된 법령이다."
+      "explanation": "치안유지법(1925)은 표면적으로는 사회 질서 유지를 명분으로 했지만, 실제로는 사회주의 운동뿐 아니라 각종 독립운동을 탄압하는 데 광범위하게 악용된 법령이다.",
+      "relatedTopics": [
+        "sahoejuui-chian-yujibeop"
+      ]
     },
     {
       "id": "q533",
       "level": "심화",
       "era": "근현대",
-      "question": "1944년 일제가 미혼 여성을 군수공장 등에 강제로 동원하기 위해 시행한 법령으로, 일부는 일본군 '위안부'로 끌려가는 통로가 되기도 한 것은?",
+      "question": "1944년 일제가 미혼 여성을 군수공장 등에 강제로 동원하기 위해 시행한 법령은?",
       "choices": [
         "여자정신근로령",
         "학도지원병제",
@@ -9318,7 +9341,7 @@
         "치안유지법"
       ],
       "answerIndex": 0,
-      "explanation": "여자정신근로령(1944)은 미혼 여성을 군수공장 등의 노동력으로 강제 동원하기 위한 법령으로, 일부는 감언이설이나 강압에 의해 일본군 '위안부'로 끌려가는 통로가 되기도 했다.",
+      "explanation": "여자정신근로령(1944)은 미혼 여성을 군수공장 등의 노동력으로 강제 동원하기 위한 법령이다.",
       "relatedTopics": [
         "ilje-suttal-1930-40s"
       ]
@@ -9369,7 +9392,10 @@
         "동양척식주식회사"
       ],
       "answerIndex": 0,
-      "explanation": "백산상회(1914, 안희제)는 표면적으로는 무역회사였지만, 실제로는 독립운동 자금을 모아 국내외 독립운동 단체에 전달하는 비밀 자금줄 역할을 했다."
+      "explanation": "백산상회(1914, 안희제)는 표면적으로는 무역회사였지만, 실제로는 독립운동 자금을 모아 국내외 독립운동 단체에 전달하는 비밀 자금줄 역할을 했다.",
+      "relatedTopics": [
+        "mulsan-jangnyeo-sin-gan-hoe"
+      ]
     },
     {
       "id": "q537",
@@ -9419,7 +9445,8 @@
       "answerIndex": 0,
       "explanation": "경성제국대학(1924)은 민립대학설립운동이 확산되자 일제가 이를 무마하려는 목적으로 설립했으며, 실제로는 조선인 입학이 제한적이었다.",
       "relatedTopics": [
-        "mulsan-jangnyeo-sin-gan-hoe"
+        "mulsan-jangnyeo-sin-gan-hoe",
+        "minlip-daehak-munmaeng"
       ]
     },
     {
@@ -9660,7 +9687,8 @@
       "answerIndex": 0,
       "explanation": "삼균주의(조소앙)는 정치·경제·교육의 균등을 통해 개인과 개인, 민족과 민족, 국가와 국가 간의 균등을 실현하자는 사상으로, 대한민국 임시정부의 건국강령(1941)에 기초 이념으로 반영됐다.",
       "relatedTopics": [
-        "samil-imsijeongbu"
+        "samil-imsijeongbu",
+        "daehanminguk-imsijeongbu"
       ]
     },
     {
@@ -9677,7 +9705,8 @@
       "answerIndex": 0,
       "explanation": "대한민국 건국강령(1941)은 조소앙의 삼균주의를 기초 이념으로 삼아, 광복 이후 수립할 국가의 정치·경제·교육 원칙을 미리 제시한 문서다.",
       "relatedTopics": [
-        "samil-imsijeongbu"
+        "samil-imsijeongbu",
+        "daehanminguk-imsijeongbu"
       ]
     },
     {
@@ -9841,7 +9870,8 @@
       "answerIndex": 0,
       "explanation": "2·8독립선언(1919)은 도쿄 유학생들이 조선청년독립단의 이름으로 발표한 선언으로, 국내 3·1운동을 촉발하는 데 중요한 자극제가 됐다.",
       "relatedTopics": [
-        "samil-imsijeongbu"
+        "samil-imsijeongbu",
+        "daehanminguk-imsijeongbu"
       ]
     },
     {
@@ -16230,6 +16260,500 @@
       "relatedTopics": [
         "tonggambu-cheje",
         "ahn-jung-geun"
+      ]
+    },
+    {
+      "id": "q863",
+      "level": "심화",
+      "era": "근현대",
+      "question": "임시정부가 국내와 비밀리에 연락하고 독립운동 자금을 모으기 위해 둔 조직은?",
+      "choices": [
+        "신민회와 보안회",
+        "13도창의군과 의열단",
+        "연통제와 교통국",
+        "집강소와 교정청"
+      ],
+      "answerIndex": 2,
+      "explanation": "임시정부는 연통제(행정 조직)와 교통국(통신·연락 조직)을 두어 국내와 연락하고 자금을 모았다.",
+      "relatedTopics": [
+        "daehanminguk-imsijeongbu"
+      ]
+    },
+    {
+      "id": "q864",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1923년 임시정부의 진로를 논의하려 열렸으나 개조파와 창조파의 대립으로 결렬된 회의는?",
+      "choices": [
+        "만민공동회",
+        "관민공동회",
+        "민중대회",
+        "국민대표회의"
+      ],
+      "answerIndex": 3,
+      "explanation": "1923년 국민대표회의에서 임시정부를 고쳐 쓰자는 개조파와 새로 만들자는 창조파가 맞서 결렬됐고, 이후 임시정부는 침체를 겪었다.",
+      "relatedTopics": [
+        "daehanminguk-imsijeongbu"
+      ]
+    },
+    {
+      "id": "q865",
+      "level": "기본",
+      "era": "근현대",
+      "question": "1925년 임시정부에서 탄핵된 초대 대통령은?",
+      "choices": [
+        "이승만",
+        "박은식",
+        "김구",
+        "안창호"
+      ],
+      "answerIndex": 0,
+      "explanation": "이승만은 1925년 탄핵됐고 박은식이 2대 대통령이 됐다. 이후 임시정부는 국무령제 등으로 체제가 바뀌었다.",
+      "relatedTopics": [
+        "daehanminguk-imsijeongbu"
+      ]
+    },
+    {
+      "id": "q866",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1919년 파리 강화회의에 임시정부 대표로 파견된 인물은?",
+      "choices": [
+        "이승만",
+        "김규식",
+        "김구",
+        "안창호"
+      ],
+      "answerIndex": 1,
+      "explanation": "임시정부는 파리 강화회의에 김규식을 파견해 한국의 독립을 호소했다.",
+      "relatedTopics": [
+        "daehanminguk-imsijeongbu"
+      ]
+    },
+    {
+      "id": "q867",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1920년 부산경찰서에 폭탄을 던진 의열단원은?",
+      "choices": [
+        "김상옥",
+        "나석주",
+        "박재혁",
+        "김익상"
+      ],
+      "answerIndex": 2,
+      "explanation": "박재혁은 1920년 부산경찰서에 폭탄을 던졌다. 김상옥은 종로경찰서(1923), 나석주는 동양척식주식회사(1926)에 폭탄을 던졌다.",
+      "relatedTopics": [
+        "uiyeoldan-hanin-aegukdan"
+      ]
+    },
+    {
+      "id": "q868",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1921년 조선총독부 건물에 폭탄을 던진 의열단원은?",
+      "choices": [
+        "박재혁",
+        "최수봉",
+        "김지섭",
+        "김익상"
+      ],
+      "answerIndex": 3,
+      "explanation": "김익상은 1921년 조선총독부에 폭탄을 던졌다.",
+      "relatedTopics": [
+        "uiyeoldan-hanin-aegukdan"
+      ]
+    },
+    {
+      "id": "q869",
+      "level": "기본",
+      "era": "근현대",
+      "question": "의열단과 한인애국단을 각각 조직한 인물을 옳게 짝지은 것은?",
+      "choices": [
+        "의열단-김원봉, 한인애국단-김구",
+        "의열단-김구, 한인애국단-김원봉",
+        "의열단-안창호, 한인애국단-김구",
+        "의열단-김원봉, 한인애국단-이봉창"
+      ],
+      "answerIndex": 0,
+      "explanation": "의열단은 김원봉(1919), 한인애국단은 김구(1931)가 조직했다. 이봉창·윤봉길은 한인애국단의 단원이다.",
+      "relatedTopics": [
+        "uiyeoldan-hanin-aegukdan"
+      ]
+    },
+    {
+      "id": "q870",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1914년 연해주에서 이상설·이동휘 등이 세운 망명 정부 성격의 단체는?",
+      "choices": [
+        "대한국민의회",
+        "대한광복군정부",
+        "권업회",
+        "신민회"
+      ],
+      "answerIndex": 1,
+      "explanation": "1914년 연해주에서 이상설·이동휘 등이 대한광복군정부를 세웠다.",
+      "relatedTopics": [
+        "yeonhaeju-miju-dongnip"
+      ]
+    },
+    {
+      "id": "q871",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1914년 하와이에서 박용만이 군사 훈련을 위해 조직한 단체는?",
+      "choices": [
+        "한인애국단",
+        "의열단",
+        "대조선국민군단",
+        "북로군정서"
+      ],
+      "answerIndex": 2,
+      "explanation": "박용만은 1914년 하와이에서 대조선국민군단을 조직해 독립군을 양성하려 했다.",
+      "relatedTopics": [
+        "yeonhaeju-miju-dongnip"
+      ]
+    },
+    {
+      "id": "q872",
+      "level": "심화",
+      "era": "근현대",
+      "question": "국제 사회, 특히 미국에 호소해 독립을 이루자는 이승만의 노선은?",
+      "choices": [
+        "실력양성론",
+        "무장투쟁론",
+        "민족유일당운동",
+        "외교독립론"
+      ],
+      "answerIndex": 3,
+      "explanation": "이승만은 국제 사회에 호소해 독립을 이루자는 외교독립론을 펼쳤다.",
+      "relatedTopics": [
+        "yeonhaeju-miju-dongnip"
+      ]
+    },
+    {
+      "id": "q873",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1921년 조선어연구회로 출발해 1931년 이름을 바꾼 단체는?",
+      "choices": [
+        "조선어학회",
+        "국문연구소",
+        "진단학회",
+        "신간회"
+      ],
+      "answerIndex": 0,
+      "explanation": "조선어연구회(1921)는 1931년 조선어학회로 이름을 바꾸어 한글맞춤법통일안(1933) 등을 만들었다.",
+      "relatedTopics": [
+        "minlip-daehak-munmaeng",
+        "joseoneohakhoe-sageon"
+      ]
+    },
+    {
+      "id": "q874",
+      "level": "기본",
+      "era": "근현대",
+      "question": "1926년 조선어연구회가 처음 정한 '가갸날'은 오늘날 어떤 기념일의 시초인가?",
+      "choices": [
+        "어린이날",
+        "한글날",
+        "삼일절",
+        "광복절"
+      ],
+      "answerIndex": 1,
+      "explanation": "1926년 조선어연구회가 '가갸날'을 정했고, 이것이 오늘날 한글날의 시초가 됐다.",
+      "relatedTopics": [
+        "minlip-daehak-munmaeng"
+      ]
+    },
+    {
+      "id": "q875",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1925년 비밀리에 창당된 사회주의 정당은?",
+      "choices": [
+        "신간회",
+        "조선노농총동맹",
+        "조선공산당",
+        "근우회"
+      ],
+      "answerIndex": 2,
+      "explanation": "조선공산당은 1925년 비밀리에 창당됐다. 신간회와 근우회는 1927년 결성된 단체다.",
+      "relatedTopics": [
+        "sahoejuui-chian-yujibeop"
+      ]
+    },
+    {
+      "id": "q876",
+      "level": "기본",
+      "era": "근현대",
+      "question": "1923년 잡지 『어린이』를 창간하고 어린이날 제정에 앞장선 인물은?",
+      "choices": [
+        "최남선",
+        "이광수",
+        "주시경",
+        "방정환"
+      ],
+      "answerIndex": 3,
+      "explanation": "방정환은 천도교 소년회를 이끌며 어린이날 제정에 앞장섰고 1923년 잡지 『어린이』를 창간했다.",
+      "relatedTopics": [
+        "sonyeon-eorini-bangjeonghwan"
+      ]
+    },
+    {
+      "id": "q877",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1938년 3차 조선교육령에서 일제가 조선어 교육에 취한 조치는?",
+      "choices": [
+        "조선어를 선택 과목으로 바꿔 사실상 폐지했다",
+        "조선어를 필수 과목으로 지정했다",
+        "조선어 교육을 확대했다",
+        "일본어 교육을 금지했다"
+      ],
+      "answerIndex": 0,
+      "explanation": "3차 조선교육령(1938)은 황국신민화를 내세워 조선어를 선택 과목으로 돌려 사실상 폐지했고, 4차(1943)에서는 조선어·조선사 교육이 사라졌다.",
+      "relatedTopics": [
+        "joseon-gyoyukryeong"
+      ]
+    },
+    {
+      "id": "q878",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1925년 조선총독부가 한국사를 왜곡해 편찬하려고 설치한 기구는?",
+      "choices": [
+        "진단학회",
+        "조선사편수회",
+        "국문연구소",
+        "조선어학회"
+      ],
+      "answerIndex": 1,
+      "explanation": "조선사편수회(1925)는 조선총독부 아래에서 『조선사』를 편찬하며 식민사관을 퍼뜨렸다.",
+      "relatedTopics": [
+        "sikmin-sagwan-pyeonsuhoe"
+      ]
+    },
+    {
+      "id": "q879",
+      "level": "심화",
+      "era": "근현대",
+      "question": "한국 사회가 오래도록 발전하지 못하고 멈춰 있었다고 주장한 식민사관의 논리는?",
+      "choices": [
+        "타율성론",
+        "당파성론",
+        "정체성론",
+        "일선동조론"
+      ],
+      "answerIndex": 2,
+      "explanation": "정체성론은 한국 사회가 고대 사회 수준에 머물러 있었다는 식민사관이다. 타율성론은 외세 의존, 당파성론은 붕당 싸움을 강조한 논리다.",
+      "relatedTopics": [
+        "sikmin-sagwan-pyeonsuhoe"
+      ]
+    },
+    {
+      "id": "q880",
+      "level": "기본",
+      "era": "근현대",
+      "question": "1943년 미·영·중 세 나라가 한국의 독립을 처음으로 약속한 회담은?",
+      "choices": [
+        "얄타 회담",
+        "포츠담 회담",
+        "모스크바 3국 외상회의",
+        "카이로 회담"
+      ],
+      "answerIndex": 3,
+      "explanation": "1943년 카이로 회담(카이로 선언)에서 미국·영국·중국은 한국을 '적절한 절차를 거쳐' 독립시키겠다고 선언했다.",
+      "relatedTopics": [
+        "cairo-seoneon"
+      ]
+    },
+    {
+      "id": "q881",
+      "level": "심화",
+      "era": "근현대",
+      "question": "봉오동전투를 이끌고 1937년 카자흐스탄으로 강제 이주됐던 독립운동가는?",
+      "choices": [
+        "홍범도",
+        "김좌진",
+        "지청천",
+        "양세봉"
+      ],
+      "answerIndex": 0,
+      "explanation": "홍범도는 봉오동전투를 이끌었고, 1937년 소련의 강제 이주 정책으로 카자흐스탄에 옮겨졌다. 유해는 2021년 국내로 봉환됐다.",
+      "relatedTopics": [
+        "hong-beom-do"
+      ]
+    },
+    {
+      "id": "q882",
+      "level": "기본",
+      "era": "근현대",
+      "question": "북로군정서의 총사령관으로 청산리전투를 이끈 인물은?",
+      "choices": [
+        "홍범도",
+        "김좌진",
+        "이상룡",
+        "지청천"
+      ],
+      "answerIndex": 1,
+      "explanation": "김좌진은 북로군정서 총사령관으로 청산리전투를 이끌었다.",
+      "relatedTopics": [
+        "kim-jwa-jin"
+      ]
+    },
+    {
+      "id": "q883",
+      "level": "기본",
+      "era": "근현대",
+      "question": "의열단을 조직하고 조선의용대를 이끈 인물은?",
+      "choices": [
+        "김구",
+        "지청천",
+        "김원봉",
+        "조소앙"
+      ],
+      "answerIndex": 2,
+      "explanation": "김원봉은 의열단(1919)을 조직했고 조선의용대(1938)를 이끌었다.",
+      "relatedTopics": [
+        "kim-won-bong"
+      ]
+    },
+    {
+      "id": "q884",
+      "level": "기본",
+      "era": "근현대",
+      "question": "『님의 침묵』을 지은 승려이자 3·1운동 민족대표 33인 중 한 명인 인물은?",
+      "choices": [
+        "윤동주",
+        "이육사",
+        "이상화",
+        "한용운"
+      ],
+      "answerIndex": 3,
+      "explanation": "한용운은 불교계를 대표해 민족대표 33인에 참여했고 시집 『님의 침묵』(1926)을 냈다.",
+      "relatedTopics": [
+        "han-yong-un"
+      ]
+    },
+    {
+      "id": "q885",
+      "level": "심화",
+      "era": "근현대",
+      "question": "「광야」·「절정」을 지은 시인으로 의열단 활동에도 참여한 인물은?",
+      "choices": [
+        "이육사",
+        "윤동주",
+        "이상화",
+        "심훈"
+      ],
+      "answerIndex": 0,
+      "explanation": "이육사는 「광야」·「절정」 등을 남겼고 1944년 베이징에서 옥사했다.",
+      "relatedTopics": [
+        "jeohang-munhak"
+      ]
+    },
+    {
+      "id": "q886",
+      "level": "기본",
+      "era": "근현대",
+      "question": "「서시」를 지었고 1945년 일본 후쿠오카 형무소에서 옥사한 시인은?",
+      "choices": [
+        "이육사",
+        "윤동주",
+        "한용운",
+        "김소월"
+      ],
+      "answerIndex": 1,
+      "explanation": "윤동주는 「서시」·「별 헤는 밤」을 남겼고 1945년 후쿠오카 형무소에서 옥사했다.",
+      "relatedTopics": [
+        "jeohang-munhak"
+      ]
+    },
+    {
+      "id": "q887",
+      "level": "심화",
+      "era": "근현대",
+      "question": "「빼앗긴 들에도 봄은 오는가」를 지은 시인은?",
+      "choices": [
+        "김소월",
+        "심훈",
+        "이상화",
+        "한용운"
+      ],
+      "answerIndex": 2,
+      "explanation": "이상화는 1926년 「빼앗긴 들에도 봄은 오는가」를 지었다.",
+      "relatedTopics": [
+        "jeohang-munhak"
+      ]
+    },
+    {
+      "id": "q888",
+      "level": "심화",
+      "era": "근현대",
+      "question": "훈민정음 해례본을 입수해 보존하고 보화각(간송미술관)을 세운 문화재 수집가는?",
+      "choices": [
+        "오세창",
+        "안익태",
+        "김성수",
+        "전형필"
+      ],
+      "answerIndex": 3,
+      "explanation": "전형필은 재산을 들여 문화재를 지켰고, 1938년 보화각을 세웠으며 1940년 훈민정음 해례본을 입수했다.",
+      "relatedTopics": [
+        "munhwajae-suho-jeonhyeongpil"
+      ]
+    },
+    {
+      "id": "q889",
+      "level": "심화",
+      "era": "근현대",
+      "question": "1923년 도쿄 일대에서 '조선인이 우물에 독을 탔다'는 유언비어 속에 조선인이 학살된 사건의 배경이 된 재난은?",
+      "choices": [
+        "관동(간토) 대지진",
+        "도쿄 대공습",
+        "러일전쟁",
+        "2·8독립선언"
+      ],
+      "answerIndex": 0,
+      "explanation": "1923년 관동(간토) 대지진 때 유언비어가 퍼지면서 일본 군경과 자경단이 조선인을 학살했다.",
+      "relatedTopics": [
+        "gwandong-daejijin-hakssal"
+      ]
+    },
+    {
+      "id": "q890",
+      "level": "기본",
+      "era": "근현대",
+      "question": "3·1운동의 국제적 배경으로 옳은 것은?",
+      "choices": [
+        "러일전쟁에서 일본의 승리",
+        "윌슨의 민족자결주의와 러시아 혁명의 영향",
+        "청일전쟁의 종결",
+        "중일전쟁의 발발"
+      ],
+      "answerIndex": 1,
+      "explanation": "3·1운동은 윌슨 대통령의 민족자결주의, 러시아 혁명, 2·8독립선언 등의 영향 속에 일어났다.",
+      "relatedTopics": [
+        "samil-imsijeongbu"
+      ]
+    },
+    {
+      "id": "q891",
+      "level": "기본",
+      "era": "근현대",
+      "question": "문화통치 시기인 1920년에 창간된 한글 민간 신문은?",
+      "choices": [
+        "독립신문과 황성신문",
+        "대한매일신보와 제국신문",
+        "조선일보와 동아일보",
+        "한성순보와 한성주보"
+      ],
+      "answerIndex": 2,
+      "explanation": "조선일보와 동아일보는 1920년 문화통치 시기에 창간됐다. 독립신문·황성신문 등은 대한제국기 신문이다.",
+      "relatedTopics": [
+        "munhwa-tongchi-1920s"
       ]
     }
   ]
