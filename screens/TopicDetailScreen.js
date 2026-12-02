@@ -152,7 +152,7 @@ export default function TopicDetailScreen({ route, navigation }) {
                 <TouchableOpacity
                   key={rt.id}
                   style={s.chip}
-                  onPress={() => navigation.navigate('TopicDetail', { id: rt.id })}
+                  onPress={() => navigation.push('TopicDetail', { id: rt.id })}
                 >
                   <AppText style={s.chipText}>{TOPIC_CATEGORIES.find((c) => c.key === rt.category)?.icon} {rt.title}</AppText>
                 </TouchableOpacity>
